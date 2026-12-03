@@ -1,0 +1,121 @@
+{
+  "title": "Spiracle",
+  "briefCommit": "dc75c74474d13a53ea8de9660f5a71dc0d5f7a60",
+  "selectionCommit": "bf1e78c901f570d06ae363ca54f7af2fcde55dd2",
+  "selection": {
+    "readable": "v2.js",
+    "sha256": "b935b8b44f767cbfa50af325c04ea939315d9908fe450859f5c2786bace6f972",
+    "v1Grade": "C",
+    "v2Grade": "B",
+    "reviewer": "authoring agent",
+    "readableUsed": 2,
+    "compactUsed": 2,
+    "published": "attempt-2.txt"
+  },
+  "attempts": [
+    {
+      "source": "attempt-1.txt",
+      "sha256": "4dbcc1d13c5b00c2c66c24a65dfbc4d5d089c57bbea787f01447d7034adb8db8",
+      "rawCodePoints": 343,
+      "xWeightedCharacters": 347,
+      "fits280": false,
+      "ordinaryPlaybackMatchedFrames": [
+        1,
+        242,
+        340,
+        437,
+        690
+      ]
+    },
+    {
+      "source": "attempt-2.txt",
+      "sha256": "e02427b186bc824f0e36824f16fc9fbaaeebb54f20110b6b5ef43d4710e56aa7",
+      "rawCodePoints": 295,
+      "xWeightedCharacters": 299,
+      "fits280": false,
+      "ordinaryPlaybackMatchedFrames": [
+        1,
+        242,
+        340,
+        437,
+        690
+      ]
+    }
+  ],
+  "runtime": {
+    "p5": "p5.js 1.11.3",
+    "p5Sha256": "af51e6211e061b5ae463fbc5c3c1c272e5ca67fa560ed3513fde17325d837506",
+    "chromium": "153.0.8010.12",
+    "fullRenders": [
+      "v1",
+      "v2",
+      "compact1",
+      "compact2",
+      "control"
+    ],
+    "framesPerRender": 720,
+    "errors": []
+  },
+  "phaseControl": {
+    "frames": 720,
+    "marksPerFrame": 333,
+    "matchedSegmentCountPerCompactVersion": 239760,
+    "maxVectorError": 5.684341886080802e-14,
+    "comparisonFramesInclusive": [
+      180,
+      540
+    ],
+    "centreClearanceRangePx": {
+      "original": [
+        0.04127635653693432,
+        41.766520964830974
+      ],
+      "shifted": [
+        0.00701383863623938,
+        12.909200654464636
+      ]
+    },
+    "centreClearanceAtSelectedFramesPx": [
+      {
+        "frame": 242,
+        "original": 0.22397623026443197,
+        "shifted": 3.3801780377617288
+      },
+      {
+        "frame": 340,
+        "original": 34.41260415780609,
+        "shifted": 3.122445211020817
+      },
+      {
+        "frame": 437,
+        "original": 0.429127475210009,
+        "shifted": 3.550779148014915
+      }
+    ]
+  },
+  "controlSourceSha256": "3bacf60f4c5e5048f965fa785dbd3eee4763379d1b7a1fc645bc0a824a028953",
+  "raster": {
+    "framesCompared": 720,
+    "colourMatchesReadable": 720,
+    "paperMatchesReadable": 0,
+    "paperMatchesControl": 1,
+    "lastPaperAndControlFrameIdentical": true,
+    "sequenceSha256": {
+      "v2": "b40620c15d8007a403f10a46fdbc5b693a0bf25ec83b933bceb314fc331d2468",
+      "compact1": "b40620c15d8007a403f10a46fdbc5b693a0bf25ec83b933bceb314fc331d2468",
+      "compact2": "00f969520a07ecb22d88782abb6fb7a831fc69d5ce30cf5f581de2df4d3e8eb0",
+      "control": "b0924bec65158e5e6e530a08bdc603e3c1f3f2c2de041179990eeb756516eab9"
+    },
+    "sequenceMethod": "SHA-256 over the concatenated binary SHA-256 digests of PNG frames 1 through 720"
+  },
+  "video": {
+    "file": "spiracle.mp4",
+    "source": "attempt-2.txt",
+    "sha256": "9d806650043b3256946012d0c33b57e71a30404bccea0a500d3752fc76848690",
+    "width": 400,
+    "height": 400,
+    "frames": 720,
+    "fps": 60,
+    "seconds": 12
+  }
+}

@@ -1,0 +1,1 @@
+P=a=>[200+r*cos(a),200+r*sin(a+l+.37*sin(a))];setup=()=>{createCanvas(400,400);stroke('#91dbc9b0');strokeWeight(1.6)};draw=()=>{background('#0d181f');t=(f=frameCount)/31;m=3.2*max(0,cos(f*PI/360))**2;for(i=0;i<333;i++){r=88+22*(k=cos(i*.44));s=m*sin(i*1.7);l=.72+.48*sin(t+k)+s;line(...P(a=2.4*i+t/3),...P(a+.23/(1+abs(s))))}}//#つぶやきProcessing

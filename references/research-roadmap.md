@@ -6,11 +6,11 @@ Finished animations are concrete evidence of this capability. A successful disco
 
 Discovery means finding an original program whose behavior serves the brief. Work in p5.js and aim for 280 characters including the hashtag. Select the artwork from rendered motion, verify the compressed sketch, and report its raw and X-weighted lengths. A worthwhile longer sketch can succeed. Historical studies retain the delivery rules they registered.
 
-## Active priority — can many marks read as one body?
+## Active priority — can one local disturbance travel through a body?
 
-Give the agent a fresh visual intent. **Scattered marks gather into one breathing form, then disperse.** Leave the material and mathematics open. Thirst found a cause for an open brief, but its faithful sketch took 634 weighted characters. This time look for a relationship that shapes both the individual marks and their collective motion.
+**One touch at an edge sets a resting form in motion. The disturbance travels through it and fades.** Let the agent choose the material, the marks, and what carries the motion. Spiracle used a shared clock to coordinate its whole rim. This brief asks what a local event can do to the rest of a form.
 
-Allow up to two readable sketches and two compact attempts. Select from rendered motion before counting. Then disturb the relationship credited with bringing the marks together and inspect the same interval. Record whether the body still reads as a whole, the exact length of the version worth keeping, and any visual cost of compression.
+Allow up to two readable sketches and two compact attempts. Select from motion before counting. After selection, interrupt transmission at one interior location, replay the same touch, and compare the motion on either side. Record what reached the far side, what it looked like, and the cost of the version worth keeping.
 
 ## Simplest autonomous baseline
 
@@ -96,6 +96,10 @@ In **Pearl and silk**, moving the pearl 40 pixels moved a 64-pixel-deep pocket t
 **Borrowed spin** tested whether an interaction could outlast contact. Two whorls share one drawing rule. After separation the receiver turned 76.4° in the first second and 29.0° in the next. Removing the contact torque left it still with the driver's path and spin intact. The first compact version used 375 weighted characters and matched all 720 readable frames. The author graded the selected sketch B. These two cases used prescribed encounters and self-assessment. [Animation, control, and selection](../experiments/borrowed-spin-v1/README.md)
 
 **Thirst** left the material and mechanism open. The agent chose ink uptake in a feather. Equal incoming drops left 0 and 32 ink units beyond the tip. Clearing the first stain restored the first encounter on all 360 matched frames. Retaining 48 of the 64 wet pairs let 16 units escape. The author selected the revised feather at provisional B. The faithful sketch used 634 weighted characters. The 543-character alternative kept the motion and lost the shaft that made the route legible. This is one open-brief result with a large cost in code. [Film, replay, and compression comparison](../experiments/second-encounter-v1/README.md)
+
+## Completed case — many marks as one body
+
+**Spiracle** gathered 333 strokes into a breathing rim. Restoring the strokes' dispersed vertical positions preserved their vectors and broke the visible enclosure. At the chosen open frame the distance from canvas centre to the nearest stroke fell from 34.4 to 3.1 pixels. The 347-weighted-character version matched all 720 colour frames. The published 299-character ink version matched all 239,760 segments and changed the surface. The author graded the selected motion B. Local interactions between strokes remain an open question. [Animation, matched control, and sources](../experiments/breathing-form-v1/README.md)
 
 ## Bottleneck discipline
 
