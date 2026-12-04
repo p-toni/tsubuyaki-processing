@@ -1,0 +1,215 @@
+{
+  "study": "physarum-plasmodium-v1",
+  "title": "Physarum",
+  "briefCommit": "f310364",
+  "selectionCommit": "600a696e9c65b02b6d18361e6a7ba55ccbb6b728",
+  "runtime": {
+    "p5Version": "1.11.3",
+    "canvas": [400, 400],
+    "fps": 60,
+    "horizonFrames": 720,
+    "horizonSec": 12
+  },
+  "budget": {
+    "readableUsed": 2,
+    "readableCap": 2,
+    "compactUsed": 1,
+    "compactCap": 2,
+    "strict280Cap": false,
+    "lengthPolicy": "280 as elegance benchmark; publish verified compact winner preserving exact Kirchhoff/Hagen-Poiseuille vascular adaptation, peristaltic shuttle streaming, and dark-field wet-agar materiality without regression"
+  },
+  "sources": {
+    "brief": {
+      "file": "brief.md",
+      "sha256": "4e9472e50e2d541b151e87d07ca74423cfbab5fb46c260c4ce25ae719355bc4a"
+    },
+    "selection": {
+      "file": "selection.md",
+      "sha256": "db0b3bdd55d17f41b680a8d74dea8587bd11db5a39099b6df58c943c7fd13f22"
+    },
+    "v1": {
+      "file": "v1.js",
+      "selected": false,
+      "sha256": "ac9abcce286b504f5c06bdf6e7635ac3c25d0e7235bcca369a70ab0660eaf151",
+      "sequenceSha256": "7d2f99c64739a40af8c8e4b1058dd1da608ccc10115be4d553377869dcd0c7fa",
+      "drawMsMedian": 27.8,
+      "drawMsMax": 83.8,
+      "errors": []
+    },
+    "v2": {
+      "file": "v2.js",
+      "selected": true,
+      "sha256": "96855ec1f8e0aaf4b12c98d9f6aad142f44ff0a840c2df45ecbca4a9637a9d24",
+      "sequenceSha256": "c3b26f62dd54514780f048e12a654fd6ad88013252ff7ede5c9e5370fd79215a",
+      "drawMsMedian": 31.3,
+      "drawMsMax": 108.3,
+      "errors": []
+    },
+    "attempt1": {
+      "file": "attempt-1.txt",
+      "published": true,
+      "sha256": "911163420b600c8ee57a2aadb4016b44399a97aab015fa0c90e7036eac6786b1",
+      "rawCodePoints": 10952,
+      "xWeightedLength": 10956,
+      "fits280": false,
+      "sequenceSha256": "c3b26f62dd54514780f048e12a654fd6ad88013252ff7ede5c9e5370fd79215a",
+      "byteIdenticalToV2Frames": 720,
+      "maxEdgeDErr": 0,
+      "maxEdgeQErr": 0,
+      "maxBiomassErr": 0,
+      "maxChemoErr": 0,
+      "drawMsMedian": 38.8,
+      "drawMsMax": 107.7,
+      "ordinaryPlaybackMatchedFrames": [1, 97, 193, 360, 540, 720],
+      "ordinaryPlaybackMismatchedFrames": [],
+      "errors": []
+    }
+  },
+  "artifacts": {
+    "mp4": {
+      "file": "physarum.mp4",
+      "sha256": "6a5d56d753853b4d426b9b3162fda364024c2358a8fbd6702c9278a63e456a50"
+    },
+    "comparison": {
+      "file": "comparison.jpg",
+      "sha256": "387bd0341ecb3d692473b85a64d3a0e3904569ee1c903ebc79b8849bc5935d76"
+    },
+    "verifier": {
+      "file": "check-physarum.mjs",
+      "sha256": "613126691c65db91f7e7f9b6b07513523f7749087ed8e5fdd3ad6f5bf72631e8"
+    }
+  },
+  "vascularInvariants": {
+    "dishRadiusPx": 183,
+    "meshNodes": 1950,
+    "meshEdges": 5688,
+    "foodIslands": 5,
+    "teroExponentMu": 1.92,
+    "sorOmega": 1.68,
+    "sorIterations": 84,
+    "frame1ControlByteIdentical": true,
+    "intact": {
+      "finalActiveEdges": 5688,
+      "finalPrunedEdges": 4504,
+      "finalPrunedFrac": 0.7918,
+      "finalThickArteries": 849,
+      "finalMaxD": 3.247,
+      "initialGiniConductivity": 0.1403,
+      "finalGiniConductivity": 0.8659,
+      "peakTop10FluxShare": 0.877,
+      "finalTop10FluxShare": 0.8471,
+      "finalKirchhoffRel": 0.00446,
+      "maxSampledKirchhoffRel": 0.02517,
+      "foodReachedFrames": [131, 136, 172, 328, 257]
+    },
+    "severedFeedbackControl": {
+      "sequenceSha256": "fce148a9bf35842dc5b31add24d2bfa3b4d4000364d6569c99b0025c3a2a7b79",
+      "finalActiveEdges": 5688,
+      "finalPrunedEdges": 0,
+      "finalPrunedFrac": 0,
+      "finalThickArteries": 0,
+      "finalMaxD": 0.2,
+      "initialGiniConductivity": 0.1403,
+      "finalGiniConductivity": 0,
+      "finalTop10FluxShare": 0.3744,
+      "finalKirchhoffRel": 0.00492,
+      "maxSampledKirchhoffRel": 0.01843,
+      "foodReachedFrames": [154, 166, 224, 359, 313]
+    },
+    "matchedRgbL1IntactVsControl": [
+      { "frame": 1, "meanRgbL1": 0 },
+      { "frame": 97, "meanRgbL1": 0.01729 },
+      { "frame": 193, "meanRgbL1": 0.05901 },
+      { "frame": 360, "meanRgbL1": 0.09945 },
+      { "frame": 540, "meanRgbL1": 0.11218 },
+      { "frame": 720, "meanRgbL1": 0.1084 }
+    ]
+  },
+  "layer1Vitality": {
+    "v1Rejected": {
+      "overallL1": 0.02755,
+      "earlyL1": 0.01383,
+      "midL1": 0.03031,
+      "lateL1": 0.03606,
+      "lateToPeakRatio": 1,
+      "motionSpikiness": 1.53,
+      "secondHalfNoveltyL1": 0.09675,
+      "varianceRetention4xTo1x": 0.893,
+      "warnings": [],
+      "pass": true
+    },
+    "physarumIntact": {
+      "overallL1": 0.0381,
+      "earlyL1": 0.01962,
+      "midL1": 0.0507,
+      "lateL1": 0.04267,
+      "lateToPeakRatio": 0.842,
+      "motionSpikiness": 1.43,
+      "secondHalfNoveltyL1": 0.05963,
+      "varianceRetention4xTo1x": 0.839,
+      "warnings": [],
+      "pass": true
+    },
+    "severedFeedbackControl": {
+      "overallL1": 0.03113,
+      "earlyL1": 0.01801,
+      "midL1": 0.04176,
+      "lateL1": 0.03306,
+      "lateToPeakRatio": 0.792,
+      "motionSpikiness": 1.54,
+      "secondHalfNoveltyL1": 0.05555,
+      "varianceRetention4xTo1x": 0.762,
+      "warnings": [],
+      "pass": true
+    }
+  },
+  "blindSwapPairEvaluation": {
+    "judgeFamily": "built-in Gemini (qualified 21/21 in video-judge-qualification-v1; single-family pending /swarm Claude seat)",
+    "pairs": [
+      {
+        "id": "selection_v1_vs_v2",
+        "clipX": "v1",
+        "clipY": "v2",
+        "fwdThread": "9021c39a433c9f66ff2d200394ac6304",
+        "revThread": "f558beaece74e5abfeee64b649fecc88",
+        "fwdWinner": "v2 (clear)",
+        "revWinner": "v2 (clear)",
+        "consensus": "v2",
+        "axes": { "felt_physics": "v2", "temporal_arc": "v2", "materiality": "v2", "visual_poise": "v2" }
+      },
+      {
+        "id": "causal_intact_vs_severed_feedback_control",
+        "clipX": "physarum_intact",
+        "clipY": "severed_feedback_control",
+        "fwdThread": "658b46f1e4e6b05816dd482473c32fe1",
+        "revThread": "af9b38a09e3d05eb21fd47de0ab69a1b",
+        "fwdWinner": "physarum_intact (clear)",
+        "revWinner": "physarum_intact (clear)",
+        "consensus": "physarum_intact",
+        "axes": { "felt_physics": "physarum_intact", "temporal_arc": "physarum_intact", "materiality": "physarum_intact", "visual_poise": "physarum_intact" }
+      },
+      {
+        "id": "benchmark_physarum_vs_pelagia",
+        "clipX": "physarum_intact",
+        "clipY": "pelagia_intact",
+        "fwdThread": "3987f90094ccdbe18911386ca199454c",
+        "revThread": "9f467f3848f1b5d5af593f6f3210e417",
+        "fwdWinner": "physarum_intact (clear)",
+        "revWinner": "pelagia_intact (slight)",
+        "consensus": "conflict (physarum_clear / pelagia_slight)",
+        "axes": { "felt_physics": "physarum_intact", "temporal_arc": "physarum_intact", "materiality": "split (tie / pelagia)", "visual_poise": "split (physarum / pelagia)" }
+      },
+      {
+        "id": "benchmark_physarum_vs_suminagashi",
+        "clipX": "physarum_intact",
+        "clipY": "suminagashi_intact",
+        "fwdThread": "6859b813ea9d6bd66e8fa40c43912bcf",
+        "revThread": "3234e72324b4f8a89dfef79debc57949",
+        "fwdWinner": "suminagashi_intact (clear)",
+        "revWinner": "suminagashi_intact (clear)",
+        "consensus": "suminagashi_intact",
+        "axes": { "felt_physics": "suminagashi_intact", "temporal_arc": "physarum_intact", "materiality": "suminagashi_intact", "visual_poise": "suminagashi_intact" }
+      }
+    ]
+  }
+}
