@@ -1,0 +1,198 @@
+{
+  "schema": "swap-pair-sealed-predictions-v1",
+  "family": "gemini",
+  "predictions": [
+    {
+      "id": "C01",
+      "set": "calibration_tradeoff",
+      "label": "Agar dark luminous (358) vs Agar white bubbles (280)",
+      "clipX": "agar_c1_dark",
+      "clipY": "agar_pub",
+      "canonicalWinner": "X",
+      "swapStatus": "consistent_win",
+      "strength": "clear",
+      "canonicalAxes": {
+        "felt_physics": "X",
+        "temporal_arc": "X",
+        "materiality": "X",
+        "visual_poise": "X"
+      }
+    },
+    {
+      "id": "C02",
+      "set": "calibration_tradeoff",
+      "label": "Shoal 280 ink wakes vs Shoal warm sumi-e (1133)",
+      "clipX": "shoal_pub",
+      "clipY": "shoal_c1_sumi",
+      "canonicalWinner": "Y",
+      "swapStatus": "consistent_win",
+      "strength": "clear",
+      "canonicalAxes": {
+        "felt_physics": "Y",
+        "temporal_arc": "Y",
+        "materiality": "Y",
+        "visual_poise": "Y"
+      }
+    },
+    {
+      "id": "C03",
+      "set": "calibration_tradeoff",
+      "label": "Calyx dark gold (708) vs Calyx ink etching (527)",
+      "clipX": "calyx_c1_dark",
+      "clipY": "calyx_pub",
+      "canonicalWinner": "X",
+      "swapStatus": "consistent_win",
+      "strength": "clear",
+      "canonicalAxes": {
+        "felt_physics": "tie",
+        "temporal_arc": "tie",
+        "materiality": "X",
+        "visual_poise": "X"
+      }
+    },
+    {
+      "id": "C04",
+      "set": "calibration_tradeoff",
+      "label": "Chorus ink (280) vs Chorus dark silk (307)",
+      "clipX": "chorus_pub",
+      "clipY": "chorus_c1_dark",
+      "canonicalWinner": "Y",
+      "swapStatus": "consistent_win",
+      "strength": "clear",
+      "canonicalAxes": {
+        "felt_physics": "Y",
+        "temporal_arc": "tie",
+        "materiality": "Y",
+        "visual_poise": "Y"
+      }
+    },
+    {
+      "id": "C05",
+      "set": "calibration_revision",
+      "label": "Mantle v1 vs v2",
+      "clipX": "mantle_v1",
+      "clipY": "mantle_v2",
+      "canonicalWinner": "X",
+      "swapStatus": "consistent_win",
+      "strength": "clear",
+      "canonicalAxes": {
+        "felt_physics": "X",
+        "temporal_arc": "X",
+        "materiality": "X",
+        "visual_poise": "X"
+      }
+    },
+    {
+      "id": "C06",
+      "set": "calibration_revision",
+      "label": "Agar v2 circular colony vs v1 square strokes",
+      "clipX": "agar_v2",
+      "clipY": "agar_v1",
+      "canonicalWinner": "X",
+      "swapStatus": "consistent_win",
+      "strength": "clear",
+      "canonicalAxes": {
+        "felt_physics": "X",
+        "temporal_arc": "conflict",
+        "materiality": "X",
+        "visual_poise": "X"
+      }
+    },
+    {
+      "id": "C07",
+      "set": "calibration_revision",
+      "label": "Shoal v1 dark brick vs v2 warm sumi-e",
+      "clipX": "shoal_v1",
+      "clipY": "shoal_v2",
+      "canonicalWinner": "Y",
+      "swapStatus": "consistent_win",
+      "strength": "clear",
+      "canonicalAxes": {
+        "felt_physics": "Y",
+        "temporal_arc": "Y",
+        "materiality": "Y",
+        "visual_poise": "Y"
+      }
+    },
+    {
+      "id": "C08",
+      "set": "calibration_revision",
+      "label": "Chorus v2 vs v1",
+      "clipX": "chorus_v2",
+      "clipY": "chorus_v1",
+      "canonicalWinner": "X",
+      "swapStatus": "consistent_win",
+      "strength": "clear",
+      "canonicalAxes": {
+        "felt_physics": "X",
+        "temporal_arc": "X",
+        "materiality": "X",
+        "visual_poise": "X"
+      }
+    },
+    {
+      "id": "C09",
+      "set": "calibration_archive",
+      "label": "Spiracle vs Chorus",
+      "clipX": "spiracle_pub",
+      "clipY": "chorus_pub",
+      "canonicalWinner": "Y",
+      "swapStatus": "consistent_win",
+      "strength": "clear",
+      "canonicalAxes": {
+        "felt_physics": "Y",
+        "temporal_arc": "Y",
+        "materiality": "Y",
+        "visual_poise": "Y"
+      }
+    },
+    {
+      "id": "C10",
+      "set": "calibration_archive",
+      "label": "Mantle vs Calyx",
+      "clipX": "mantle_pub",
+      "clipY": "calyx_pub",
+      "canonicalWinner": "X",
+      "swapStatus": "consistent_win",
+      "strength": "clear",
+      "canonicalAxes": {
+        "felt_physics": "X",
+        "temporal_arc": "X",
+        "materiality": "X",
+        "visual_poise": "X"
+      }
+    },
+    {
+      "id": "C11",
+      "set": "calibration_archive",
+      "label": "Thirst vs Calyx",
+      "clipX": "thirst_pub",
+      "clipY": "calyx_pub",
+      "canonicalWinner": "X",
+      "swapStatus": "consistent_win",
+      "strength": "clear",
+      "canonicalAxes": {
+        "felt_physics": "X",
+        "temporal_arc": "X",
+        "materiality": "X",
+        "visual_poise": "X"
+      }
+    },
+    {
+      "id": "C12",
+      "set": "calibration_archive",
+      "label": "Agar dark spirals (358) vs Shoal sumi-e (1133)",
+      "clipX": "agar_c1_dark",
+      "clipY": "shoal_c1_sumi",
+      "canonicalWinner": "Y",
+      "swapStatus": "consistent_win",
+      "strength": "slight",
+      "canonicalAxes": {
+        "felt_physics": "conflict",
+        "temporal_arc": "X",
+        "materiality": "Y",
+        "visual_poise": "conflict"
+      }
+    }
+  ]
+}

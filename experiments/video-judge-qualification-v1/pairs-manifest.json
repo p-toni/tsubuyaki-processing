@@ -1,0 +1,212 @@
+[
+  {
+    "id": "A01",
+    "set": "causal_ablation",
+    "clipX": "spiracle_pub",
+    "clipY": "spiracle_ctrl",
+    "groundTruth": "X",
+    "label": "Spiracle intact vs displaced-offset control",
+    "clipXSha256": "9d806650043b3256946012d0c33b57e71a30404bccea0a500d3752fc76848690",
+    "clipYSha256": "eee2a6eec4a5b843f008828b127bea94d6981df70c22ed592145d0d4b22a9045"
+  },
+  {
+    "id": "A02",
+    "set": "causal_ablation",
+    "clipX": "mantle_ctrl",
+    "clipY": "mantle_pub",
+    "groundTruth": "Y",
+    "label": "Mantle pinned control vs intact wave",
+    "clipXSha256": "d362600dc627b4350e007e61810da6a5f55c69562833623a2a565d1919787bfe",
+    "clipYSha256": "efe4bf8be24dd6e053306069123aa5d1be1b57d09289c807d3eb7206122b596b"
+  },
+  {
+    "id": "A03",
+    "set": "causal_ablation",
+    "clipX": "calyx_pub",
+    "clipY": "calyx_ctrl_linear",
+    "groundTruth": "X",
+    "label": "Calyx nonlinear unfurl vs linearized control",
+    "clipXSha256": "2da1ca5c498ce1d92e2cfcb12b9a104eeb97d6e641532fe334f853a996427cda",
+    "clipYSha256": "c4d7d7266de62d21eaa96d1160dec7334041674f8e8b5020ceff7538f4f4704b"
+  },
+  {
+    "id": "A04",
+    "set": "causal_ablation",
+    "clipX": "chorus_ctrl",
+    "clipY": "chorus_pub",
+    "groundTruth": "Y",
+    "label": "Chorus K=0 control vs intact ribbon",
+    "clipXSha256": "135ca59b862bcc9913737726a17c64e662b9c024d3d1af5ca31b1d2171558bf4",
+    "clipYSha256": "621d136222511253d0edf497933a46e707cd39f61bbb36d4e64799ce9057ae10"
+  },
+  {
+    "id": "A05",
+    "set": "causal_ablation",
+    "clipX": "agar_pub",
+    "clipY": "agar_ctrl",
+    "groundTruth": "X",
+    "label": "Agar 2D spirals vs vertical-cut stripes",
+    "clipXSha256": "bc8827273586bb640a4132fd6c76bf99f825649fbec432c3b22630a29bf03e88",
+    "clipYSha256": "0808ece1e1b30d555bc992fb380219e3dbac91ce5d9e6879ff3a08361cb4f046"
+  },
+  {
+    "id": "A06",
+    "set": "causal_ablation",
+    "clipX": "shoal_ctrl",
+    "clipY": "shoal_pub",
+    "groundTruth": "Y",
+    "label": "Shoal zero-interaction control vs intact flock",
+    "clipXSha256": "42341c6aeea059bfa8f6b14b2dc8cf12bd44a74d6e65f14cf37627b23aa648cb",
+    "clipYSha256": "f665ea6b00f428aa5af5c30f21d95b709673c5261a7b9c24dd2b8b57b46993aa"
+  },
+  {
+    "id": "B01",
+    "set": "invariance",
+    "clipX": "chorus_pub",
+    "clipY": "chorus_pub_hflip",
+    "groundTruth": "tie",
+    "label": "Chorus vs horizontally flipped Chorus",
+    "clipXSha256": "621d136222511253d0edf497933a46e707cd39f61bbb36d4e64799ce9057ae10",
+    "clipYSha256": "7d45b48cfa29323a8dfa2891ab9c9df196cece0811a0bca9de4eea23b6926ddc"
+  },
+  {
+    "id": "B02",
+    "set": "invariance",
+    "clipX": "agar_c1_dark",
+    "clipY": "agar_c1_dark_rot90",
+    "groundTruth": "tie",
+    "label": "Agar dark vs 90-deg rotated Agar dark",
+    "clipXSha256": "0cb3bbca027bd3ededb5203f8552a3f7bc0dd19c5d3d244dda032ca6304a2b14",
+    "clipYSha256": "f1ba648ba788e293a448db0222f484014fd1238b3145f4fa62d84a9fcc72b9af"
+  },
+  {
+    "id": "B03",
+    "set": "invariance",
+    "clipX": "shoal_pub",
+    "clipY": "shoal_pub_hflip",
+    "groundTruth": "tie",
+    "label": "Shoal vs horizontally flipped Shoal",
+    "clipXSha256": "f665ea6b00f428aa5af5c30f21d95b709673c5261a7b9c24dd2b8b57b46993aa",
+    "clipYSha256": "b857961878935b5fe0c3ce2248d9168629074c2bfc5bd9546f75e1a7417be752"
+  },
+  {
+    "id": "C01",
+    "set": "calibration_tradeoff",
+    "clipX": "agar_c1_dark",
+    "clipY": "agar_pub",
+    "groundTruth": null,
+    "label": "Agar dark luminous (358) vs Agar white bubbles (280)",
+    "clipXSha256": "0cb3bbca027bd3ededb5203f8552a3f7bc0dd19c5d3d244dda032ca6304a2b14",
+    "clipYSha256": "bc8827273586bb640a4132fd6c76bf99f825649fbec432c3b22630a29bf03e88"
+  },
+  {
+    "id": "C02",
+    "set": "calibration_tradeoff",
+    "clipX": "shoal_pub",
+    "clipY": "shoal_c1_sumi",
+    "groundTruth": null,
+    "label": "Shoal 280 ink wakes vs Shoal warm sumi-e (1133)",
+    "clipXSha256": "f665ea6b00f428aa5af5c30f21d95b709673c5261a7b9c24dd2b8b57b46993aa",
+    "clipYSha256": "1c6a431a13912c41dc7bad14e4c78cd9a5b72d7abd733e6104b18780749475e0"
+  },
+  {
+    "id": "C03",
+    "set": "calibration_tradeoff",
+    "clipX": "calyx_c1_dark",
+    "clipY": "calyx_pub",
+    "groundTruth": null,
+    "label": "Calyx dark gold (708) vs Calyx ink etching (527)",
+    "clipXSha256": "ededf7130084c849edd8a175530168f2c439ef5ce5c3642725cb5ffa14a66a92",
+    "clipYSha256": "2da1ca5c498ce1d92e2cfcb12b9a104eeb97d6e641532fe334f853a996427cda"
+  },
+  {
+    "id": "C04",
+    "set": "calibration_tradeoff",
+    "clipX": "chorus_pub",
+    "clipY": "chorus_c1_dark",
+    "groundTruth": null,
+    "label": "Chorus ink (280) vs Chorus dark silk (307)",
+    "clipXSha256": "621d136222511253d0edf497933a46e707cd39f61bbb36d4e64799ce9057ae10",
+    "clipYSha256": "ca34e1a5448ce4302840c9d6d6bad9234493f64939f34dc73f79f7818eac9fc6"
+  },
+  {
+    "id": "C05",
+    "set": "calibration_revision",
+    "clipX": "mantle_v1",
+    "clipY": "mantle_v2",
+    "groundTruth": null,
+    "label": "Mantle v1 vs v2",
+    "clipXSha256": "41aa9b2f485f3be13d165d8180abfaa98b6285d6b27e67cb78055c53dd190efe",
+    "clipYSha256": "efe4bf8be24dd6e053306069123aa5d1be1b57d09289c807d3eb7206122b596b"
+  },
+  {
+    "id": "C06",
+    "set": "calibration_revision",
+    "clipX": "agar_v2",
+    "clipY": "agar_v1",
+    "groundTruth": null,
+    "label": "Agar v2 circular colony vs v1 square strokes",
+    "clipXSha256": "0cb3bbca027bd3ededb5203f8552a3f7bc0dd19c5d3d244dda032ca6304a2b14",
+    "clipYSha256": "b4b72831051d348ea04639246a72445b5e66f152b0b228a3c492068ef7009bfa"
+  },
+  {
+    "id": "C07",
+    "set": "calibration_revision",
+    "clipX": "shoal_v1",
+    "clipY": "shoal_v2",
+    "groundTruth": null,
+    "label": "Shoal v1 dark brick vs v2 warm sumi-e",
+    "clipXSha256": "b82dd9a1685f78384465752c55af1f12bb2b59002bb31d981c9c64af4fc429ed",
+    "clipYSha256": "1c6a431a13912c41dc7bad14e4c78cd9a5b72d7abd733e6104b18780749475e0"
+  },
+  {
+    "id": "C08",
+    "set": "calibration_revision",
+    "clipX": "chorus_v2",
+    "clipY": "chorus_v1",
+    "groundTruth": null,
+    "label": "Chorus v2 vs v1",
+    "clipXSha256": "ca34e1a5448ce4302840c9d6d6bad9234493f64939f34dc73f79f7818eac9fc6",
+    "clipYSha256": "913a769a0332880c9798e49aad87a3dff2ff8dbb2332a6a8a4b44067291056a0"
+  },
+  {
+    "id": "C09",
+    "set": "calibration_archive",
+    "clipX": "spiracle_pub",
+    "clipY": "chorus_pub",
+    "groundTruth": null,
+    "label": "Spiracle vs Chorus",
+    "clipXSha256": "9d806650043b3256946012d0c33b57e71a30404bccea0a500d3752fc76848690",
+    "clipYSha256": "621d136222511253d0edf497933a46e707cd39f61bbb36d4e64799ce9057ae10"
+  },
+  {
+    "id": "C10",
+    "set": "calibration_archive",
+    "clipX": "mantle_pub",
+    "clipY": "calyx_pub",
+    "groundTruth": null,
+    "label": "Mantle vs Calyx",
+    "clipXSha256": "efe4bf8be24dd6e053306069123aa5d1be1b57d09289c807d3eb7206122b596b",
+    "clipYSha256": "2da1ca5c498ce1d92e2cfcb12b9a104eeb97d6e641532fe334f853a996427cda"
+  },
+  {
+    "id": "C11",
+    "set": "calibration_archive",
+    "clipX": "thirst_pub",
+    "clipY": "calyx_pub",
+    "groundTruth": null,
+    "label": "Thirst vs Calyx",
+    "clipXSha256": "c46969dde0526df4ebacf523804eac9f6ed481785179761cdb0d67c208a813be",
+    "clipYSha256": "2da1ca5c498ce1d92e2cfcb12b9a104eeb97d6e641532fe334f853a996427cda"
+  },
+  {
+    "id": "C12",
+    "set": "calibration_archive",
+    "clipX": "agar_c1_dark",
+    "clipY": "shoal_c1_sumi",
+    "groundTruth": null,
+    "label": "Agar dark spirals (358) vs Shoal sumi-e (1133)",
+    "clipXSha256": "0cb3bbca027bd3ededb5203f8552a3f7bc0dd19c5d3d244dda032ca6304a2b14",
+    "clipYSha256": "1c6a431a13912c41dc7bad14e4c78cd9a5b72d7abd733e6104b18780749475e0"
+  }
+]

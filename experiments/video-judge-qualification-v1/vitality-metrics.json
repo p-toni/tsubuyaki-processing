@@ -1,0 +1,762 @@
+{
+  "agar_c1_dark": {
+    "input": "agar_c1_dark.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.03438,
+      "earlyL1": 0.03794,
+      "midL1": 0.0316,
+      "lateL1": 0.03378,
+      "lateToPeakRatio": 0.89,
+      "motionSpikiness": 1.86
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.02675,
+      "firstToLastDeltaL1": 0.02947
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.1414,
+      "scale2x": 0.1613,
+      "scale4x": 0.1957,
+      "scaleRetention4xTo1x": 1.384,
+      "varianceRetention4xTo1x": 0.793
+    },
+    "vetoes": [],
+    "warnings": [],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "agar_c1_dark_rot90": {
+    "input": "agar_c1_dark_rot90.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.03446,
+      "earlyL1": 0.03803,
+      "midL1": 0.03164,
+      "lateL1": 0.03387,
+      "lateToPeakRatio": 0.891,
+      "motionSpikiness": 1.86
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.02675,
+      "firstToLastDeltaL1": 0.02943
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.1469,
+      "scale2x": 0.1642,
+      "scale4x": 0.196,
+      "scaleRetention4xTo1x": 1.335,
+      "varianceRetention4xTo1x": 0.799
+    },
+    "vetoes": [],
+    "warnings": [],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "agar_ctrl": {
+    "input": "agar_ctrl.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.06334,
+      "earlyL1": 0.06293,
+      "midL1": 0.06339,
+      "lateL1": 0.06364,
+      "lateToPeakRatio": 1,
+      "motionSpikiness": 1.02
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.00554,
+      "firstToLastDeltaL1": 0.01658
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.1312,
+      "scale2x": 0.1552,
+      "scale4x": 0.1881,
+      "scaleRetention4xTo1x": 1.434,
+      "varianceRetention4xTo1x": 0.359
+    },
+    "vetoes": [],
+    "warnings": [],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "agar_pub": {
+    "input": "agar_pub.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.05327,
+      "earlyL1": 0.05199,
+      "midL1": 0.05514,
+      "lateL1": 0.05281,
+      "lateToPeakRatio": 0.958,
+      "motionSpikiness": 1.13
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.02097,
+      "firstToLastDeltaL1": 0.02509
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.1351,
+      "scale2x": 0.1646,
+      "scale4x": 0.2082,
+      "scaleRetention4xTo1x": 1.541,
+      "varianceRetention4xTo1x": 0.359
+    },
+    "vetoes": [],
+    "warnings": [],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "agar_v1": {
+    "input": "agar_v1.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.05828,
+      "earlyL1": 0.05965,
+      "midL1": 0.05992,
+      "lateL1": 0.05595,
+      "lateToPeakRatio": 0.934,
+      "motionSpikiness": 1.12
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.02302,
+      "firstToLastDeltaL1": 0.02504
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.2608,
+      "scale2x": 0.2778,
+      "scale4x": 0.3053,
+      "scaleRetention4xTo1x": 1.17,
+      "varianceRetention4xTo1x": 0.379
+    },
+    "vetoes": [],
+    "warnings": [],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "agar_v2": {
+    "input": "agar_v2.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.03438,
+      "earlyL1": 0.03794,
+      "midL1": 0.0316,
+      "lateL1": 0.03378,
+      "lateToPeakRatio": 0.89,
+      "motionSpikiness": 1.86
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.02675,
+      "firstToLastDeltaL1": 0.02947
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.1414,
+      "scale2x": 0.1613,
+      "scale4x": 0.1957,
+      "scaleRetention4xTo1x": 1.384,
+      "varianceRetention4xTo1x": 0.793
+    },
+    "vetoes": [],
+    "warnings": [],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "calyx_c1_dark": {
+    "input": "calyx_c1_dark.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.04698,
+      "earlyL1": 0.00959,
+      "midL1": 0.07746,
+      "lateL1": 0.05236,
+      "lateToPeakRatio": 0.676,
+      "motionSpikiness": 1.53
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.00749,
+      "firstToLastDeltaL1": 0.06325
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.1487,
+      "scale2x": 0.1407,
+      "scale4x": 0.1257,
+      "scaleRetention4xTo1x": 0.845,
+      "varianceRetention4xTo1x": 0.525
+    },
+    "vetoes": [],
+    "warnings": [],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "calyx_ctrl_linear": {
+    "input": "calyx_ctrl_linear.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.0039,
+      "earlyL1": 0.00757,
+      "midL1": 0.00402,
+      "lateL1": 0.00095,
+      "lateToPeakRatio": 0.126,
+      "motionSpikiness": 3.97
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.00045,
+      "firstToLastDeltaL1": 0.0002
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.0225,
+      "scale2x": 0.0259,
+      "scale4x": 0.0366,
+      "scaleRetention4xTo1x": 1.623,
+      "varianceRetention4xTo1x": 0.912
+    },
+    "vetoes": [],
+    "warnings": [
+      "TIGHT_LOOP_OR_PLATEAU: second-half frames closely repeat first-half states"
+    ],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "calyx_pub": {
+    "input": "calyx_pub.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.07233,
+      "earlyL1": 0.02231,
+      "midL1": 0.11422,
+      "lateL1": 0.07866,
+      "lateToPeakRatio": 0.689,
+      "motionSpikiness": 1.48
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.01012,
+      "firstToLastDeltaL1": 0.09725
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.1704,
+      "scale2x": 0.1631,
+      "scale4x": 0.1522,
+      "scaleRetention4xTo1x": 0.893,
+      "varianceRetention4xTo1x": 0.531
+    },
+    "vetoes": [],
+    "warnings": [],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "chorus_c1_dark": {
+    "input": "chorus_c1_dark.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.04899,
+      "earlyL1": 0.04937,
+      "midL1": 0.04904,
+      "lateL1": 0.04864,
+      "lateToPeakRatio": 0.985,
+      "motionSpikiness": 1.04
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.01548,
+      "firstToLastDeltaL1": 0.02868
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.1738,
+      "scale2x": 0.1782,
+      "scale4x": 0.193,
+      "scaleRetention4xTo1x": 1.11,
+      "varianceRetention4xTo1x": 0.731
+    },
+    "vetoes": [],
+    "warnings": [],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "chorus_ctrl": {
+    "input": "chorus_ctrl.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.12283,
+      "earlyL1": 0.12333,
+      "midL1": 0.12282,
+      "lateL1": 0.12245,
+      "lateToPeakRatio": 0.993,
+      "motionSpikiness": 1.04
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.03165,
+      "firstToLastDeltaL1": 0.03512
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.2157,
+      "scale2x": 0.2563,
+      "scale4x": 0.2993,
+      "scaleRetention4xTo1x": 1.387,
+      "varianceRetention4xTo1x": 0.583
+    },
+    "vetoes": [],
+    "warnings": [],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "chorus_pub": {
+    "input": "chorus_pub.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.11646,
+      "earlyL1": 0.12015,
+      "midL1": 0.1139,
+      "lateL1": 0.11558,
+      "lateToPeakRatio": 0.962,
+      "motionSpikiness": 1.09
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.03778,
+      "firstToLastDeltaL1": 0.06894
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.1634,
+      "scale2x": 0.1859,
+      "scale4x": 0.2107,
+      "scaleRetention4xTo1x": 1.29,
+      "varianceRetention4xTo1x": 0.683
+    },
+    "vetoes": [],
+    "warnings": [],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "chorus_pub_hflip": {
+    "input": "chorus_pub_hflip.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.11586,
+      "earlyL1": 0.11986,
+      "midL1": 0.11326,
+      "lateL1": 0.11477,
+      "lateToPeakRatio": 0.957,
+      "motionSpikiness": 1.09
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.03771,
+      "firstToLastDeltaL1": 0.06891
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.1673,
+      "scale2x": 0.1891,
+      "scale4x": 0.2134,
+      "scaleRetention4xTo1x": 1.275,
+      "varianceRetention4xTo1x": 0.689
+    },
+    "vetoes": [],
+    "warnings": [],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "chorus_v1": {
+    "input": "chorus_v1.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.05286,
+      "earlyL1": 0.05358,
+      "midL1": 0.05384,
+      "lateL1": 0.05154,
+      "lateToPeakRatio": 0.957,
+      "motionSpikiness": 1.08
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.01638,
+      "firstToLastDeltaL1": 0.02986
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.1829,
+      "scale2x": 0.1857,
+      "scale4x": 0.2005,
+      "scaleRetention4xTo1x": 1.096,
+      "varianceRetention4xTo1x": 0.584
+    },
+    "vetoes": [],
+    "warnings": [],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "chorus_v2": {
+    "input": "chorus_v2.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.04899,
+      "earlyL1": 0.04937,
+      "midL1": 0.04904,
+      "lateL1": 0.04864,
+      "lateToPeakRatio": 0.985,
+      "motionSpikiness": 1.04
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.01548,
+      "firstToLastDeltaL1": 0.02868
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.1738,
+      "scale2x": 0.1782,
+      "scale4x": 0.193,
+      "scaleRetention4xTo1x": 1.11,
+      "varianceRetention4xTo1x": 0.731
+    },
+    "vetoes": [],
+    "warnings": [],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "mantle_ctrl": {
+    "input": "mantle_ctrl.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.00971,
+      "earlyL1": 0.00951,
+      "midL1": 0.01058,
+      "lateL1": 0.00917,
+      "lateToPeakRatio": 0.867,
+      "motionSpikiness": 1.61
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.00161,
+      "firstToLastDeltaL1": 0.00157
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.0987,
+      "scale2x": 0.0881,
+      "scale4x": 0.0899,
+      "scaleRetention4xTo1x": 0.911,
+      "varianceRetention4xTo1x": 0.578
+    },
+    "vetoes": [],
+    "warnings": [
+      "TIGHT_LOOP_OR_PLATEAU: second-half frames closely repeat first-half states"
+    ],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "mantle_pub": {
+    "input": "mantle_pub.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.01512,
+      "earlyL1": 0.01176,
+      "midL1": 0.01792,
+      "lateL1": 0.01556,
+      "lateToPeakRatio": 0.868,
+      "motionSpikiness": 1.2
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.00247,
+      "firstToLastDeltaL1": 0.00243
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.0989,
+      "scale2x": 0.0881,
+      "scale4x": 0.0894,
+      "scaleRetention4xTo1x": 0.904,
+      "varianceRetention4xTo1x": 0.578
+    },
+    "vetoes": [],
+    "warnings": [],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "mantle_v1": {
+    "input": "mantle_v1.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.01626,
+      "earlyL1": 0.01518,
+      "midL1": 0.01803,
+      "lateL1": 0.01572,
+      "lateToPeakRatio": 0.872,
+      "motionSpikiness": 1.36
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.00564,
+      "firstToLastDeltaL1": 0.00463
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.1092,
+      "scale2x": 0.1003,
+      "scale4x": 0.102,
+      "scaleRetention4xTo1x": 0.934,
+      "varianceRetention4xTo1x": 0.698
+    },
+    "vetoes": [],
+    "warnings": [],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "mantle_v2": {
+    "input": "mantle_v2.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.01512,
+      "earlyL1": 0.01176,
+      "midL1": 0.01792,
+      "lateL1": 0.01556,
+      "lateToPeakRatio": 0.868,
+      "motionSpikiness": 1.2
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.00247,
+      "firstToLastDeltaL1": 0.00243
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.0989,
+      "scale2x": 0.0881,
+      "scale4x": 0.0894,
+      "scaleRetention4xTo1x": 0.904,
+      "varianceRetention4xTo1x": 0.578
+    },
+    "vetoes": [],
+    "warnings": [],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "shoal_c1_sumi": {
+    "input": "shoal_c1_sumi.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.04955,
+      "earlyL1": 0.04703,
+      "midL1": 0.05022,
+      "lateL1": 0.05098,
+      "lateToPeakRatio": 1,
+      "motionSpikiness": 1.04
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.02467,
+      "firstToLastDeltaL1": 0.03563
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.1109,
+      "scale2x": 0.136,
+      "scale4x": 0.1744,
+      "scaleRetention4xTo1x": 1.572,
+      "varianceRetention4xTo1x": 0.56
+    },
+    "vetoes": [],
+    "warnings": [],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "shoal_ctrl": {
+    "input": "shoal_ctrl.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.04788,
+      "earlyL1": 0.04777,
+      "midL1": 0.04848,
+      "lateL1": 0.04752,
+      "lateToPeakRatio": 0.98,
+      "motionSpikiness": 1.03
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.0301,
+      "firstToLastDeltaL1": 0.03603
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.2112,
+      "scale2x": 0.2493,
+      "scale4x": 0.289,
+      "scaleRetention4xTo1x": 1.368,
+      "varianceRetention4xTo1x": 0.349
+    },
+    "vetoes": [],
+    "warnings": [],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "shoal_pub": {
+    "input": "shoal_pub.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.04827,
+      "earlyL1": 0.05002,
+      "midL1": 0.04786,
+      "lateL1": 0.04722,
+      "lateToPeakRatio": 0.944,
+      "motionSpikiness": 1.11
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.02286,
+      "firstToLastDeltaL1": 0.04641
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.1802,
+      "scale2x": 0.2139,
+      "scale4x": 0.247,
+      "scaleRetention4xTo1x": 1.37,
+      "varianceRetention4xTo1x": 0.568
+    },
+    "vetoes": [],
+    "warnings": [],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "shoal_pub_hflip": {
+    "input": "shoal_pub_hflip.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.04861,
+      "earlyL1": 0.05041,
+      "midL1": 0.04819,
+      "lateL1": 0.04755,
+      "lateToPeakRatio": 0.943,
+      "motionSpikiness": 1.11
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.02293,
+      "firstToLastDeltaL1": 0.04671
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.1828,
+      "scale2x": 0.2153,
+      "scale4x": 0.2483,
+      "scaleRetention4xTo1x": 1.359,
+      "varianceRetention4xTo1x": 0.571
+    },
+    "vetoes": [],
+    "warnings": [],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "shoal_v1": {
+    "input": "shoal_v1.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.07421,
+      "earlyL1": 0.09643,
+      "midL1": 0.0798,
+      "lateL1": 0.05257,
+      "lateToPeakRatio": 0.545,
+      "motionSpikiness": 1.43
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.08581,
+      "firstToLastDeltaL1": 0.0887
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.1863,
+      "scale2x": 0.217,
+      "scale4x": 0.2685,
+      "scaleRetention4xTo1x": 1.441,
+      "varianceRetention4xTo1x": 0.804
+    },
+    "vetoes": [],
+    "warnings": [],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "shoal_v2": {
+    "input": "shoal_v2.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.04955,
+      "earlyL1": 0.04703,
+      "midL1": 0.05022,
+      "lateL1": 0.05098,
+      "lateToPeakRatio": 1,
+      "motionSpikiness": 1.04
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.02467,
+      "firstToLastDeltaL1": 0.03563
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.1109,
+      "scale2x": 0.136,
+      "scale4x": 0.1744,
+      "scaleRetention4xTo1x": 1.572,
+      "varianceRetention4xTo1x": 0.56
+    },
+    "vetoes": [],
+    "warnings": [],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "spiracle_ctrl": {
+    "input": "spiracle_ctrl.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.04865,
+      "earlyL1": 0.04333,
+      "midL1": 0.05664,
+      "lateL1": 0.04656,
+      "lateToPeakRatio": 0.822,
+      "motionSpikiness": 1.09
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.01496,
+      "firstToLastDeltaL1": 0.01011
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.13,
+      "scale2x": 0.1428,
+      "scale4x": 0.1731,
+      "scaleRetention4xTo1x": 1.332,
+      "varianceRetention4xTo1x": 0.362
+    },
+    "vetoes": [],
+    "warnings": [],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "spiracle_pub": {
+    "input": "spiracle_pub.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.04203,
+      "earlyL1": 0.03872,
+      "midL1": 0.04546,
+      "lateL1": 0.04193,
+      "lateToPeakRatio": 0.922,
+      "motionSpikiness": 1.17
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.01134,
+      "firstToLastDeltaL1": 0.01058
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.0962,
+      "scale2x": 0.1076,
+      "scale4x": 0.1324,
+      "scaleRetention4xTo1x": 1.377,
+      "varianceRetention4xTo1x": 0.437
+    },
+    "vetoes": [],
+    "warnings": [],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  },
+  "thirst_pub": {
+    "input": "thirst_pub.mp4",
+    "sampledFrames": 24,
+    "motion": {
+      "overallL1": 0.00351,
+      "earlyL1": 0.00503,
+      "midL1": 0.0031,
+      "lateL1": 0.00265,
+      "lateToPeakRatio": 0.527,
+      "motionSpikiness": 1.82
+    },
+    "temporalEvolution": {
+      "secondHalfNoveltyL1": 0.00542,
+      "firstToLastDeltaL1": 0.03906
+    },
+    "multiscaleComplexity": {
+      "scale1x": 0.086,
+      "scale2x": 0.0896,
+      "scale4x": 0.0972,
+      "scaleRetention4xTo1x": 1.131,
+      "varianceRetention4xTo1x": 0.784
+    },
+    "vetoes": [],
+    "warnings": [],
+    "pass": true,
+    "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+  }
+}
