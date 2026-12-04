@@ -1,0 +1,264 @@
+{
+  "study": "shared-wake-v1",
+  "title": "Aurelia",
+  "briefCommit": "2cd2c05a5af19c3440fa4655c42cce2f92e9bf9e",
+  "selectionCommit": "7956cf8b1b2ed6d5fe89fbf66f87c58cc3afeb5c",
+  "runtime": {
+    "p5Version": "1.11.3",
+    "canvas": [400, 400],
+    "fps": 60,
+    "horizonFrames": 720,
+    "horizonSec": 12
+  },
+  "budget": {
+    "readableUsed": 2,
+    "readableCap": 2,
+    "compactUsed": 1,
+    "compactCap": 2,
+    "strict280Cap": false,
+    "lengthPolicy": "280 as elegance benchmark; publish verified compact winner preserving exact circular-basin Kirchhoff-Routh incompressibility, multi-organism shared-wake fluid-structure coupling, and native 400x400 clamped MacCormack marbling + translucent organism craft without regression"
+  },
+  "sources": {
+    "brief": {
+      "file": "brief.md",
+      "sha256": "ea2b722733e33ad517761bd8fe2ef199fb5d8a89a33c0c0f657f5c578ab715f4"
+    },
+    "selection": {
+      "file": "selection.md",
+      "sha256": "7799f383762f5d6a07ae01b18e01515fb9be487c44ad65a5877883e2ce29d446"
+    },
+    "v1": {
+      "file": "v1.js",
+      "selected": false,
+      "sha256": "3c26dadd3a6144a24db0254ee6894d2e4a6f7f8604ab11cf10708095053035b4",
+      "sequenceSha256": "72879370db145d847adde2db5c711c0d29e4571e209b1ac02176c8db1c17d187",
+      "drawMsMedian": 36.7,
+      "drawMsMax": 156.7,
+      "errors": []
+    },
+    "v2": {
+      "file": "v2.js",
+      "selected": true,
+      "sha256": "ea3f51ab686f03c6d23418b47497a2c4bf7a1dd5d61d3fec0fc6b68a2b293504",
+      "sequenceSha256": "9eb952f545a128f716bf2d6755a4af3e4b39710486762bee4358e0dfef305fa3",
+      "drawMsMedian": 35.0,
+      "drawMsMax": 270.7,
+      "errors": []
+    },
+    "attempt1": {
+      "file": "attempt-1.txt",
+      "published": true,
+      "sha256": "8ef5a9f375fe6c37de2fa095ba4db23376efda1768689c68a5f6d84b9debaca3",
+      "rawCodePoints": 13009,
+      "xWeightedLength": 13013,
+      "fits280": false,
+      "sequenceSha256": "9eb952f545a128f716bf2d6755a4af3e4b39710486762bee4358e0dfef305fa3",
+      "byteIdenticalToV2Frames": 720,
+      "maxOrgErrCompact": 0,
+      "maxVortexErrCompact": 0,
+      "maxPigmentErrCompact": 0,
+      "drawMsMedian": 58.2,
+      "drawMsMax": 183.5,
+      "ordinaryPlaybackMatchedFrames": [1, 97, 193, 360, 540, 720],
+      "ordinaryPlaybackMismatchedFrames": [],
+      "errors": []
+    }
+  },
+  "artifacts": {
+    "mp4": {
+      "file": "aurelia.mp4",
+      "sha256": "1d58d3ffc573f5db2db15c7e19686b62390b1dd9e35b233874d6aec9b78c7bec"
+    },
+    "comparison": {
+      "file": "comparison.jpg",
+      "sha256": "5f49ad9572682f3e8fbe9d837d88fa7ffead42404c7811e8e0f9150afdc7b3d6"
+    },
+    "verifier": {
+      "file": "check-ecosystem.mjs",
+      "sha256": "3ef5ad0823fc51c8a028c157dfa4af58322880a0399e9826e87e06bcf7414e6e"
+    }
+  },
+  "ecosystemInvariants": {
+    "basinRadiusPx": 182,
+    "organismCount": 4,
+    "maxVortices": 36,
+    "vortexCoreD2Start": 820,
+    "advectionGrid": [400, 400],
+    "velocityCacheGrid": [64, 64],
+    "frame1ControlByteIdentical": true,
+    "maxDivergence4thOrder": 2.172e-12,
+    "maxWallNormalVel": 9.992e-16,
+    "maxVortexRadiusPx": 179.041,
+    "minInterOrganismDistPx": 42.41,
+    "maxOrganismRadiusPx": [108.81, 150.17, 118.56, 92.86],
+    "intactSwim": {
+      "pathLenPx": [428.02, 509.25, 450.27, 462.84],
+      "totalPathLenPx": 1850.36,
+      "finalNetRotRad": [6.43, 1.903, 9.097, 6.18],
+      "peakMeanTentacleTurnRad": [7.003, 5.062, 5.23, 7.947]
+    },
+    "crossOrganismWakeDeflection": {
+      "diagnostic": "INTER_WAKE=1 (shared fluid) vs INTER_WAKE=0 (solo self-wake)",
+      "finalDistPx": [52.25, 147.15, 40.93, 41.33],
+      "maxDistPx": [86.12, 178.98, 51.2, 98.21],
+      "meanMaxDeflectPx": 103.63,
+      "finalHeadingDiffRad": [1.344, 3.119, 0.92, 2.265]
+    },
+    "severedCouplingControl": {
+      "sequenceSha256": "b65d35f9b831c4a03a27a6f5a9a94442cae54f9d5fca4b45563c5503fb709a17",
+      "maxBellRadiusDiffVsIntact": 0,
+      "pathLenPx": [0, 0, 0, 0],
+      "finalNetRotRad": [0, 0, 0, 0],
+      "peakMeanTentacleTurnRad": [0.774, 0.751, 0.786, 0.647],
+      "vorticesMax": 0,
+      "pigmentBasinDrift": 0
+    },
+    "matchedRgbL1IntactVsControl": [
+      { "frame": 1, "meanRgbL1": 0 },
+      { "frame": 97, "meanRgbL1": 0.13722 },
+      { "frame": 193, "meanRgbL1": 0.1466 },
+      { "frame": 360, "meanRgbL1": 0.1532 },
+      { "frame": 540, "meanRgbL1": 0.14736 },
+      { "frame": 720, "meanRgbL1": 0.15174 }
+    ]
+  },
+  "layer1Vitality": {
+    "v1Rejected": {
+      "overallL1": 0.07658,
+      "earlyL1": 0.09816,
+      "midL1": 0.07318,
+      "lateL1": 0.06245,
+      "lateToPeakRatio": 0.636,
+      "motionSpikiness": 1.49,
+      "secondHalfNoveltyL1": 0.05581,
+      "firstToLastDeltaL1": 0.08532,
+      "varianceRetention4xTo1x": 0.925,
+      "warnings": [],
+      "pass": true
+    },
+    "aureliaIntact": {
+      "overallL1": 0.0905,
+      "earlyL1": 0.11518,
+      "midL1": 0.09557,
+      "lateL1": 0.06735,
+      "lateToPeakRatio": 0.585,
+      "motionSpikiness": 1.42,
+      "secondHalfNoveltyL1": 0.06179,
+      "firstToLastDeltaL1": 0.11373,
+      "varianceRetention4xTo1x": 0.919,
+      "warnings": [],
+      "pass": true
+    },
+    "severedCouplingControl": {
+      "overallL1": 0.00625,
+      "earlyL1": 0.0063,
+      "midL1": 0.00638,
+      "lateL1": 0.00612,
+      "lateToPeakRatio": 0.959,
+      "motionSpikiness": 1.23,
+      "secondHalfNoveltyL1": 0.00114,
+      "firstToLastDeltaL1": 0.00253,
+      "varianceRetention4xTo1x": 0.922,
+      "warnings": [
+        "TIGHT_LOOP_OR_PLATEAU: second-half frames closely repeat first-half states"
+      ],
+      "pass": true
+    }
+  },
+  "blindSwapPairEvaluation": {
+    "judgeFamilies": {
+      "gemini": "built-in Gemini (native .mp4 00:00-00:11; qualified 21/21 in video-judge-qualification-v1)",
+      "claude": "built-in Claude claude-sonnet-5-5-medium (12-frame 1 fps 00:00-00:11 contact strips via @claude-jury; qualified 19/21, 6/6 Set A, 3/3 Set B in video-judge-qualification-v1)"
+    },
+    "pairs": [
+      {
+        "id": "selection_v1_vs_v2",
+        "clipX": "v1",
+        "clipY": "v2",
+        "gemini": {
+          "fwdThread": "b18ef7f916a30c9732d4d14863f31bf4",
+          "revThread": "6d54039b5719e8b570653c91997e78cf",
+          "fwdWinner": "v2 (clear)",
+          "revWinner": "v2 (clear)",
+          "consensus": "v2",
+          "axes": { "felt_physics": "v2", "temporal_arc": "v2", "materiality": "v2", "visual_poise": "v2" }
+        },
+        "claude": {
+          "fwdThread": "6df6df064995cd70f4ac72d6cfed0443",
+          "revThread": "97ad3d00760613ee3da900e1bdb131ee",
+          "fwdWinner": "v1 (slight)",
+          "revWinner": "v1 (slight)",
+          "consensus": "v1",
+          "axes": { "felt_physics": "split (v1 / tie)", "temporal_arc": "v1", "materiality": "split (tie / v1)", "visual_poise": "tie" }
+        },
+        "crossFamilySummary": "inter_family_split (Gemini clear v2 on native video vs Claude slight v1 on 1 fps strips; v2 promoted on decisive full-motion consensus + exact physics/vitality)"
+      },
+      {
+        "id": "causal_intact_vs_severed_coupling_control",
+        "clipX": "aurelia_intact",
+        "clipY": "severed_coupling_control",
+        "gemini": {
+          "fwdThread": "f93df12b4c7397bf841b6768d2895455",
+          "revThread": "0369c75055b313f93b3b92d89f3493a0",
+          "fwdWinner": "aurelia_intact (clear)",
+          "revWinner": "aurelia_intact (clear)",
+          "consensus": "aurelia_intact",
+          "axes": { "felt_physics": "aurelia_intact", "temporal_arc": "aurelia_intact", "materiality": "aurelia_intact", "visual_poise": "aurelia_intact" }
+        },
+        "claude": {
+          "fwdThread": "272d5ce2c21f52a075babaaebbc6a769",
+          "revThread": "54ad5dcbe0b248270cbb926dc0d8c57f",
+          "fwdWinner": "aurelia_intact (clear)",
+          "revWinner": "aurelia_intact (clear)",
+          "consensus": "aurelia_intact",
+          "axes": { "felt_physics": "aurelia_intact", "temporal_arc": "aurelia_intact", "materiality": "aurelia_intact", "visual_poise": "split (aurelia / tie)" }
+        },
+        "crossFamilySummary": "unanimous_consensus: aurelia_intact (clear/clear on both Gemini and Claude, 0 flips)"
+      },
+      {
+        "id": "benchmark_aurelia_vs_opalia",
+        "clipX": "aurelia_intact",
+        "clipY": "opalia_intact",
+        "gemini": {
+          "fwdThread": "d3222238c17cf61356441fecbd9aac07",
+          "revThread": "1fc6e510ed5414a5dd48b05521855055",
+          "fwdWinner": "aurelia_intact (clear)",
+          "revWinner": "aurelia_intact (clear)",
+          "consensus": "aurelia_intact",
+          "axes": { "felt_physics": "aurelia_intact", "temporal_arc": "aurelia_intact", "materiality": "aurelia_intact", "visual_poise": "aurelia_intact" }
+        },
+        "claude": {
+          "fwdThread": "6ed96272bee22d79cad1289a87db8bc0",
+          "revThread": "9b6651229ec774f1e270c084b6b1ae0b",
+          "fwdWinner": "aurelia_intact (slight)",
+          "revWinner": "aurelia_intact (slight)",
+          "consensus": "aurelia_intact",
+          "axes": { "felt_physics": "aurelia_intact", "temporal_arc": "aurelia_intact", "materiality": "opalia_intact", "visual_poise": "opalia_intact" }
+        },
+        "crossFamilySummary": "unanimous_consensus: aurelia_intact (Gemini clear/clear 4/4 axes + Claude slight/slight, 0 flips)"
+      },
+      {
+        "id": "benchmark_aurelia_vs_suminagashi",
+        "clipX": "aurelia_intact",
+        "clipY": "suminagashi_intact",
+        "gemini": {
+          "fwdThread": "1b17ca06fbd31786be7654237c9c187e",
+          "revThread": "01a6357e424fdfedd59f832705a3275b",
+          "fwdWinner": "aurelia_intact (clear)",
+          "revWinner": "aurelia_intact (clear)",
+          "consensus": "aurelia_intact",
+          "axes": { "felt_physics": "aurelia_intact", "temporal_arc": "aurelia_intact", "materiality": "aurelia_intact", "visual_poise": "split (aurelia / tie)" }
+        },
+        "claude": {
+          "fwdThread": "ea79963e2559f890ab6bf97d50d5a613",
+          "revThread": "b244f20cb10d3e5fed689cc134a3e585",
+          "fwdWinner": "aurelia_intact (clear)",
+          "revWinner": "aurelia_intact (slight)",
+          "consensus": "aurelia_intact",
+          "axes": { "felt_physics": "aurelia_intact", "temporal_arc": "aurelia_intact", "materiality": "aurelia_intact", "visual_poise": "split (aurelia / suminagashi)" }
+        },
+        "crossFamilySummary": "unanimous_consensus: aurelia_intact (Gemini clear/clear + Claude clear/slight, 0 flips; first living-organism study to beat Suminagashi unanimously across both independent model families)"
+      }
+    ]
+  }
+}
