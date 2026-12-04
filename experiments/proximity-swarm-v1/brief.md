@@ -1,0 +1,7 @@
+# Proximity swarm
+
+**Freely moving marks scattered in continuous two-dimensional space self-organize into coherent collective motion or spatial structure — streams, mills, flocks, swarms, or phase-sorted clusters — solely through dynamic spatial-proximity interactions between whichever marks happen to be near each other, with no fixed index topology (`i ± 1`, `i ± 32`) and no shared global attractor or clock.** The agent chooses the material, marks, and continuous-space proximity law. [Roadmap at the start of the study](https://github.com/p-toni/tsubuyaki-processing/blob/26b16ca8d28a3ca1125f48bf873c79aaa7d62f17/references/research-roadmap.md)
+
+Allow up to two readable sketches and two compact attempts. Choose from rendered motion before counting characters. A provisional B means a piece worth keeping for its visual qualities and adherence to the brief. An A means distinctive finished work. A clear mechanism alone earns at most C. The authoring agent supplies the grade.
+
+Review 720 consecutive frames at 400 × 400, encoded at 60 fps in p5.js 1.11.3. After visual selection is recorded, zero the pairwise spatial-proximity interaction while keeping initial positions, headings or phases, self-propulsion, boundary rules, and drawing law fixed. Compare collective heading alignment, local neighborhood coherence, or spatial clustering across matched moments. Verify the complete compact sketch in ordinary p5 playback and against the readable frames. Aim for 280 characters including the hashtag and report both lengths.
