@@ -1,0 +1,191 @@
+{
+  "study": "continuum-flow-v1",
+  "title": "Suminagashi",
+  "briefCommit": "cc8ab69",
+  "selectionCommit": "be39b2355644f2237d89b519bc382056b2c8c5a8",
+  "runtime": {
+    "p5Version": "1.11.3",
+    "canvas": [400, 400],
+    "fps": 60,
+    "horizonFrames": 720,
+    "horizonSec": 12
+  },
+  "budget": {
+    "readableUsed": 2,
+    "readableCap": 2,
+    "compactUsed": 2,
+    "compactCap": 2,
+    "strict280Cap": false,
+    "lengthPolicy": "280 as elegance benchmark; publish verified compact winner preserving full physical causality and optical materiality without regression"
+  },
+  "sources": {
+    "brief": {
+      "file": "brief.md",
+      "sha256": "4f29234860c8c95c9a1dcf9ec7d256a5ce64b4ca5147210eaedaf2d46308be54"
+    },
+    "v1": {
+      "file": "v1.js",
+      "sha256": "23b549ca53bcb322ab648b7301c92c77fa40e85f79ba7f34a1df026175b53b27",
+      "sequenceSha256": "532f6afc39b20edd9f6ede1f1c9c78b8f7407c689259ea403ef00a6726c2e9bd",
+      "drawMsMedian": 30.1,
+      "drawMsMax": 61.1,
+      "errors": []
+    },
+    "v2": {
+      "file": "v2.js",
+      "sha256": "fc7588ca2907fa4cc4ec37d7f00815d045e0ff8129d74566510eb8f0ce7946c2",
+      "sequenceSha256": "614f726159af92fcfdd5a2b6527a1c41a102154154d1219506c7b1efba068fc1",
+      "drawMsMedian": 53.9,
+      "drawMsMax": 184.6,
+      "errors": []
+    },
+    "attempt1": {
+      "file": "attempt-1.txt",
+      "published": true,
+      "sha256": "5f5c79bc8bb4682cc875871b3c142f74df60374b6b9cc0b594842ef97aee5bbe",
+      "rawCodePoints": 3255,
+      "xWeightedLength": 3259,
+      "fits280": false,
+      "sequenceSha256": "614f726159af92fcfdd5a2b6527a1c41a102154154d1219506c7b1efba068fc1",
+      "byteIdenticalToV2Frames": 720,
+      "drawMsMedian": 59.8,
+      "drawMsMax": 105.4,
+      "ordinaryPlaybackMatchedFrames": [1, 97, 193, 360, 540, 720],
+      "ordinaryPlaybackMismatchedFrames": [],
+      "errors": []
+    },
+    "attempt2": {
+      "file": "attempt-2.txt",
+      "published": false,
+      "sha256": "b02ab71e88a6d2d2c4b94b89112aaf0cc39e82e4aea9725740d6933a7f9e4b48",
+      "rawCodePoints": 3052,
+      "xWeightedLength": 3056,
+      "fits280": false,
+      "sequenceSha256": "ebfe9a5407b9a3e4b026d443de137093bcc29241653663844467de178bb39502",
+      "sampledMaxRgbDiffVsV2": 1,
+      "sampledExactFramesVsV2": "6/7 (1 single byte by 1/255 at frame 540)",
+      "drawMsMedian": 250.1,
+      "drawMsMax": 332.3,
+      "note": "203 weighted characters shorter than attempt-1 via hex-packed palette and p5 global math wrappers, but 4.2x slower in Chromium due to per-pixel p5 wrapper overhead; attempt-1 promoted for exact 720/720 byte match and 4.2x faster live draw.",
+      "errors": []
+    }
+  },
+  "artifacts": {
+    "mp4": {
+      "file": "suminagashi.mp4",
+      "sha256": "6208f9a4315246163896e838c10eb49d43990cd70d704e750a01c948aaf04eab"
+    },
+    "comparison": {
+      "file": "comparison.jpg",
+      "sha256": "4e79a4486b0f8c58384df920b30094a8684eceea9e3b0e8c094044bf6cf809bd"
+    }
+  },
+  "physicsInvariants": {
+    "vortexCount": 16,
+    "basinRadiusPx": 182,
+    "krasnyCorePx": 28,
+    "totalCirculation": 6.200609,
+    "maxVortexTrajectoryErrC1Px": 0,
+    "maxVortexTrajectoryErrC2Px": 4.52e-12,
+    "maxWallNormalVel": 4.996e-16,
+    "maxDivergence": 3.331e-12,
+    "maxVortexRadiusPx": 181.304,
+    "frame1ControlByteIdentical": true,
+    "samples": [
+      { "frame": 1, "timeSec": 0.02, "rmsVortexDispPx": 0, "maxVortexDispPx": 0, "relVelocityFieldShift": 0, "meanRgbL1VsControl": 0 },
+      { "frame": 49, "timeSec": 0.82, "rmsVortexDispPx": 25.51, "maxVortexDispPx": 35.93, "relVelocityFieldShift": 0.3489, "meanRgbL1VsControl": 0.0481 },
+      { "frame": 97, "timeSec": 1.62, "rmsVortexDispPx": 50.93, "maxVortexDispPx": 74.96, "relVelocityFieldShift": 0.6186, "meanRgbL1VsControl": 0.12376 },
+      { "frame": 193, "timeSec": 3.22, "rmsVortexDispPx": 97.58, "maxVortexDispPx": 171.28, "relVelocityFieldShift": 0.7848, "meanRgbL1VsControl": 0.17119 },
+      { "frame": 289, "timeSec": 4.82, "rmsVortexDispPx": 130.89, "maxVortexDispPx": 195.3, "relVelocityFieldShift": 0.9145, "meanRgbL1VsControl": 0.17264 },
+      { "frame": 360, "timeSec": 6.0, "rmsVortexDispPx": 146.69, "maxVortexDispPx": 194.09, "relVelocityFieldShift": 0.9654, "meanRgbL1VsControl": 0.16956 },
+      { "frame": 480, "timeSec": 8.0, "rmsVortexDispPx": 163.93, "maxVortexDispPx": 243.92, "relVelocityFieldShift": 1.0066, "meanRgbL1VsControl": 0.16459 },
+      { "frame": 600, "timeSec": 10.0, "rmsVortexDispPx": 176.17, "maxVortexDispPx": 287.75, "relVelocityFieldShift": 0.9982, "meanRgbL1VsControl": 0.16267 },
+      { "frame": 720, "timeSec": 12.0, "rmsVortexDispPx": 187.31, "maxVortexDispPx": 304.72, "relVelocityFieldShift": 0.962, "meanRgbL1VsControl": 0.15583 }
+    ]
+  },
+  "layer1Vitality": {
+    "v1": {
+      "overallL1": 0.15889,
+      "earlyL1": 0.15505,
+      "midL1": 0.1754,
+      "lateL1": 0.14903,
+      "lateToPeakRatio": 0.85,
+      "motionSpikiness": 1.15,
+      "secondHalfNoveltyL1": 0.11827,
+      "varianceRetention4xTo1x": 0.815,
+      "pass": true
+    },
+    "suminagashiIntact": {
+      "overallL1": 0.0906,
+      "earlyL1": 0.08933,
+      "midL1": 0.09097,
+      "lateL1": 0.0913,
+      "lateToPeakRatio": 1.0,
+      "motionSpikiness": 1.06,
+      "secondHalfNoveltyL1": 0.08796,
+      "varianceRetention4xTo1x": 0.928,
+      "pass": true
+    },
+    "frozenVortexControl": {
+      "sequenceSha256": "925d0a8a980a9d37a7b90351f5ca2f81cd44ff9cb7e6ccbbbd1585d9c3d3b9fb",
+      "overallL1": 0.05396,
+      "earlyL1": 0.0714,
+      "midL1": 0.05386,
+      "lateL1": 0.04046,
+      "lateToPeakRatio": 0.567,
+      "motionSpikiness": 1.53,
+      "secondHalfNoveltyL1": 0.0545,
+      "varianceRetention4xTo1x": 0.908,
+      "pass": true
+    }
+  },
+  "blindSwapPairEvaluation": {
+    "judgeFamily": "built-in Gemini (qualified 21/21 in video-judge-qualification-v1; single-family pending /swarm Claude seat)",
+    "pairs": [
+      {
+        "id": "selection_v1_vs_v2",
+        "clipX": "v1",
+        "clipY": "v2",
+        "fwdThread": "46f95f0fa5d3447930f6beca2a5e002a",
+        "revThread": "217da8b25876f55b37d56715d95fe777",
+        "fwdWinner": "v2 (clear)",
+        "revWinner": "v2 (clear)",
+        "consensus": "v2",
+        "axes": { "felt_physics": "v2", "temporal_arc": "v2", "materiality": "v2", "visual_poise": "v2" }
+      },
+      {
+        "id": "causal_intact_vs_frozen_control",
+        "clipX": "suminagashi_intact",
+        "clipY": "frozen_vortex_control",
+        "fwdThread": "5485d4ac17eb0294dd50daef15ff5482",
+        "revThread": "5f06d203d2d84a0912ddb71ce7403263",
+        "fwdWinner": "suminagashi_intact (clear)",
+        "revWinner": "suminagashi_intact (clear)",
+        "consensus": "suminagashi_intact",
+        "axes": { "felt_physics": "suminagashi_intact", "temporal_arc": "suminagashi_intact", "materiality": "suminagashi_intact", "visual_poise": "suminagashi_intact" }
+      },
+      {
+        "id": "benchmark_suminagashi_vs_thirst",
+        "clipX": "suminagashi_intact",
+        "clipY": "thirst_pub",
+        "fwdThread": "abafbc12ac35e0e4479bfdc01850ec4d",
+        "revThread": "88a26fe30f8a1ba947a7c7087b5c9d5b",
+        "fwdWinner": "suminagashi_intact (clear)",
+        "revWinner": "suminagashi_intact (clear)",
+        "consensus": "suminagashi_intact",
+        "axes": { "felt_physics": "suminagashi_intact", "temporal_arc": "suminagashi_intact", "materiality": "suminagashi_intact", "visual_poise": "suminagashi_intact" }
+      },
+      {
+        "id": "benchmark_suminagashi_vs_shoal_sumi",
+        "clipX": "suminagashi_intact",
+        "clipY": "shoal_c1_sumi",
+        "fwdThread": "32d38d8fa8ea8b7129a2705d33621cbf",
+        "revThread": "b857fdf8f21398e089e87f1ef2403cf7",
+        "fwdWinner": "suminagashi_intact (clear)",
+        "revWinner": "suminagashi_intact (clear)",
+        "consensus": "suminagashi_intact",
+        "axes": { "felt_physics": "suminagashi_intact", "temporal_arc": "suminagashi_intact", "materiality": "suminagashi_intact", "visual_poise": "suminagashi_intact" }
+      }
+    ]
+  }
+}
