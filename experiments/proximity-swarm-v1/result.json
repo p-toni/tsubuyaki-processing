@@ -1,0 +1,346 @@
+{
+  "title": "Shoal",
+  "briefCommit": "14ff1e5bfdb8b8991d262b120b9fb3636d6c0139",
+  "selectionCommit": "41ca0f50b7b108ee362b7ca5b29bbe063160226f",
+  "selection": {
+    "readable": "v2.js",
+    "sha256": "8a2a25b3db6f3e76107e0bb4d0839ed285970301fba8ec4e32d32fc520a390b1",
+    "v1Grade": "C",
+    "v2Grade": "B",
+    "reviewer": "authoring agent",
+    "readableUsed": 2,
+    "compactUsed": 2,
+    "published": "attempt-2.txt"
+  },
+  "attempts": [
+    {
+      "source": "attempt-1.txt",
+      "sha256": "6de1c1fc3b211ad576d056d29ebef978efc9308c9fa80337ea27608ee29e6028",
+      "rawCodePoints": 1129,
+      "xWeightedCharacters": 1133,
+      "fits280": false,
+      "ordinaryPlaybackMatchedFrames": [
+        1,
+        45,
+        150,
+        360,
+        690
+      ]
+    },
+    {
+      "source": "attempt-2.txt",
+      "sha256": "c0af80f6ee5bdbd38eb2d703a5fa65e4a84248e015873617b162109d6769cf56",
+      "rawCodePoints": 276,
+      "xWeightedCharacters": 280,
+      "fits280": true,
+      "ordinaryPlaybackMatchedFrames": [
+        1,
+        45,
+        150,
+        360,
+        690
+      ]
+    }
+  ],
+  "runtime": {
+    "p5": "p5.js 1.11.3",
+    "p5Sha256": "af51e6211e061b5ae463fbc5c3c1c272e5ca67fa560ed3513fde17325d837506",
+    "chromium": "158.0.8127.36",
+    "fullRenders": [
+      "v1",
+      "v2",
+      "compact1",
+      "compact2",
+      "control"
+    ],
+    "framesPerRender": 720,
+    "errors": []
+  },
+  "swarmControl": {
+    "frames": 720,
+    "swimmers": 160,
+    "senseRadiusPx": 54,
+    "attempt1": {
+      "matchedLinesVsReadable": 909694,
+      "matchedCirclesVsReadable": 115200,
+      "maxLineErrorVsReadablePx": 0,
+      "maxCircleErrorVsReadablePx": 0,
+      "controlMaxAbsLocalAlignment": 0.08324636316707373,
+      "controlMaxGlobalPolarization": 0.07448644353247216,
+      "selectedFrames": [
+        {
+          "frame": 1,
+          "fullSwarm": {
+            "globalPolarization": 0.07781551285283889,
+            "localAlignment": -0.024295229084516902,
+            "meanNeighbors": 7.2875,
+            "meanNearestPx": 26.743367283267453
+          },
+          "noInteraction": {
+            "globalPolarization": 0.07448644353247216,
+            "localAlignment": -0.03622217321808642,
+            "meanNeighbors": 7.275,
+            "meanNearestPx": 26.71779417940424
+          }
+        },
+        {
+          "frame": 45,
+          "fullSwarm": {
+            "globalPolarization": 0.3185043104323375,
+            "localAlignment": 0.39419377459259175,
+            "meanNeighbors": 11.5625,
+            "meanNearestPx": 15.70182968062112
+          },
+          "noInteraction": {
+            "globalPolarization": 0.07448644353247216,
+            "localAlignment": -0.01165977889965725,
+            "meanNeighbors": 8.8875,
+            "meanNearestPx": 16.5871621350924
+          }
+        },
+        {
+          "frame": 90,
+          "fullSwarm": {
+            "globalPolarization": 0.4806979006883285,
+            "localAlignment": 0.7479663513684777,
+            "meanNeighbors": 19.1,
+            "meanNearestPx": 15.355661563391791
+          },
+          "noInteraction": {
+            "globalPolarization": 0.07448644353247216,
+            "localAlignment": 0.005316106592727848,
+            "meanNeighbors": 9.3,
+            "meanNearestPx": 16.01081885513107
+          }
+        },
+        {
+          "frame": 150,
+          "fullSwarm": {
+            "globalPolarization": 0.9453858383848477,
+            "localAlignment": 0.9794840793203236,
+            "meanNeighbors": 35.2875,
+            "meanNearestPx": 12.104904103128224
+          },
+          "noInteraction": {
+            "globalPolarization": 0.07448644353247216,
+            "localAlignment": -0.01013983214494884,
+            "meanNeighbors": 8.85,
+            "meanNearestPx": 16.147456952484976
+          }
+        },
+        {
+          "frame": 240,
+          "fullSwarm": {
+            "globalPolarization": 0.9660107765420329,
+            "localAlignment": 0.996476163977519,
+            "meanNeighbors": 33.95,
+            "meanNearestPx": 13.457188581943303
+          },
+          "noInteraction": {
+            "globalPolarization": 0.07448644353247216,
+            "localAlignment": -0.026968639068964437,
+            "meanNeighbors": 8.925,
+            "meanNearestPx": 16.346307602746897
+          }
+        },
+        {
+          "frame": 360,
+          "fullSwarm": {
+            "globalPolarization": 0.9922222635098956,
+            "localAlignment": 0.9990429904747387,
+            "meanNeighbors": 29.8125,
+            "meanNearestPx": 14.45032047349917
+          },
+          "noInteraction": {
+            "globalPolarization": 0.07448644353247216,
+            "localAlignment": -0.01007185071187645,
+            "meanNeighbors": 8.6,
+            "meanNearestPx": 16.49701594004757
+          }
+        },
+        {
+          "frame": 540,
+          "fullSwarm": {
+            "globalPolarization": 0.9947291423509228,
+            "localAlignment": 0.9975464328845263,
+            "meanNeighbors": 30.4375,
+            "meanNearestPx": 14.439910292272526
+          },
+          "noInteraction": {
+            "globalPolarization": 0.07448644353247216,
+            "localAlignment": -0.011470742721194551,
+            "meanNeighbors": 8.9375,
+            "meanNearestPx": 16.879100514075933
+          }
+        },
+        {
+          "frame": 720,
+          "fullSwarm": {
+            "globalPolarization": 0.9978264039845979,
+            "localAlignment": 0.9993153985945571,
+            "meanNeighbors": 28.975,
+            "meanNearestPx": 14.95380603589023
+          },
+          "noInteraction": {
+            "globalPolarization": 0.07448644353247216,
+            "localAlignment": -0.027015518915173158,
+            "meanNeighbors": 9.025,
+            "meanNearestPx": 17.11169734462286
+          }
+        }
+      ]
+    },
+    "attempt2": {
+      "controlMaxAbsLocalAlignment": 0.07457474576548169,
+      "controlMaxGlobalPolarization": 0.012956765100803994,
+      "selectedFrames": [
+        {
+          "frame": 1,
+          "fullSwarm": {
+            "globalPolarization": 0.012956765100803994,
+            "localAlignment": -0.02719998656259385,
+            "meanNeighbors": 8.0875,
+            "meanNearestPx": 16.75891709811979
+          },
+          "noInteraction": {
+            "globalPolarization": 0.012956765100803994,
+            "localAlignment": -0.02719998656259385,
+            "meanNeighbors": 8.0875,
+            "meanNearestPx": 16.75891709811979
+          }
+        },
+        {
+          "frame": 45,
+          "fullSwarm": {
+            "globalPolarization": 0.4116833676472186,
+            "localAlignment": 0.8190568996218384,
+            "meanNeighbors": 11.5125,
+            "meanNearestPx": 14.066863047644276
+          },
+          "noInteraction": {
+            "globalPolarization": 0.012956765100803994,
+            "localAlignment": -0.04006472962079264,
+            "meanNeighbors": 7.825,
+            "meanNearestPx": 16.84850439510644
+          }
+        },
+        {
+          "frame": 90,
+          "fullSwarm": {
+            "globalPolarization": 0.2854311291791003,
+            "localAlignment": 0.9219700361710421,
+            "meanNeighbors": 16.625,
+            "meanNearestPx": 11.199922617324262
+          },
+          "noInteraction": {
+            "globalPolarization": 0.012956765100803994,
+            "localAlignment": 0.024332239991448314,
+            "meanNeighbors": 7.75,
+            "meanNearestPx": 16.828301473740154
+          }
+        },
+        {
+          "frame": 150,
+          "fullSwarm": {
+            "globalPolarization": 0.5688912949990639,
+            "localAlignment": 0.9938577199578535,
+            "meanNeighbors": 27.275,
+            "meanNearestPx": 9.64015716226058
+          },
+          "noInteraction": {
+            "globalPolarization": 0.012956765100803994,
+            "localAlignment": -0.025413953295233944,
+            "meanNeighbors": 7.775,
+            "meanNearestPx": 16.525301521959754
+          }
+        },
+        {
+          "frame": 240,
+          "fullSwarm": {
+            "globalPolarization": 0.8214373741815129,
+            "localAlignment": 0.9925714483273002,
+            "meanNeighbors": 26.2875,
+            "meanNearestPx": 9.236703121117873
+          },
+          "noInteraction": {
+            "globalPolarization": 0.012956765100803994,
+            "localAlignment": -0.014227761355567095,
+            "meanNeighbors": 7.65,
+            "meanNearestPx": 15.684936816938162
+          }
+        },
+        {
+          "frame": 360,
+          "fullSwarm": {
+            "globalPolarization": 0.8920203317622049,
+            "localAlignment": 0.9965361623183966,
+            "meanNeighbors": 29.7125,
+            "meanNearestPx": 8.439893077032792
+          },
+          "noInteraction": {
+            "globalPolarization": 0.012956765100803994,
+            "localAlignment": -0.03747191124366537,
+            "meanNeighbors": 8.7625,
+            "meanNearestPx": 16.861906031352994
+          }
+        },
+        {
+          "frame": 540,
+          "fullSwarm": {
+            "globalPolarization": 0.815434156384705,
+            "localAlignment": 0.9942088907652958,
+            "meanNeighbors": 29.525,
+            "meanNearestPx": 7.389530468819776
+          },
+          "noInteraction": {
+            "globalPolarization": 0.012956765100803994,
+            "localAlignment": -0.0197112646195609,
+            "meanNeighbors": 8.5125,
+            "meanNearestPx": 16.978721402028064
+          }
+        },
+        {
+          "frame": 720,
+          "fullSwarm": {
+            "globalPolarization": 0.5788902235289766,
+            "localAlignment": 0.9870459043907056,
+            "meanNeighbors": 36.425,
+            "meanNearestPx": 6.5393005002494835
+          },
+          "noInteraction": {
+            "globalPolarization": 0.012956765100803994,
+            "localAlignment": -0.038834967511698376,
+            "meanNeighbors": 7.9,
+            "meanNearestPx": 16.82607588876598
+          }
+        }
+      ]
+    }
+  },
+  "controlSourceSha256": "49a59c7f8c945651ca13be850d9d89f3d975175acc661a618e384f6729b3c55b",
+  "raster": {
+    "framesCompared": 720,
+    "faithfulMatchesReadable": 720,
+    "postMatchesReadable": 0,
+    "postMatchesZeroInteractionControl": 1,
+    "firstDifferingFrameAgainstControl": 2,
+    "sequenceSha256": {
+      "v1": "2165ce03c64ad3e8806e002a94cd67e150474b253fc2735e4e760186dc2f0542",
+      "v2": "f0f140d209709602c21356b5e9ee98757c97933c4a1b9862759846148bdc2cbb",
+      "compact1": "f0f140d209709602c21356b5e9ee98757c97933c4a1b9862759846148bdc2cbb",
+      "compact2": "b4a0edfe79698f8b1ea177582f049ad123af02d2c4447892b290b5e3c5a4b148",
+      "control": "709c3bdc15748f9083a41aff0e5e141c07285a7be5c31349e513107aa561ff6c"
+    },
+    "sequenceMethod": "SHA-256 over the concatenated binary SHA-256 digests of PNG frames 1 through 720"
+  },
+  "video": {
+    "file": "shoal.mp4",
+    "source": "attempt-2.txt",
+    "sha256": "f665ea6b00f428aa5af5c30f21d95b709673c5261a7b9c24dd2b8b57b46993aa",
+    "width": 400,
+    "height": 400,
+    "frames": 720,
+    "fps": 60,
+    "seconds": 12
+  }
+}

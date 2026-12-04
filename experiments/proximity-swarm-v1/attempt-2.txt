@@ -1,0 +1,1 @@
+w=400;for(p=[],i=160;i--;)p[i]=[i*97%w,i*i*.7%w,i];draw=_=>{background(w,++i?50:(createCanvas(w,w),w));p=p.map(([x,y,a])=>(line(x,y,x-5*(c=2*cos(a)),y-5*(s=2*sin(a))),t=a,p.map(([u,v,b])=>(d=mag(u-x,v-y))&&d<54&&(t+=sin(b-a-.1)/45)),[(x+w+c)%w,(y+w+s)%w,t]))}//#つぶやきProcessing
