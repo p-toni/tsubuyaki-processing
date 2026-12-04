@@ -1,15 +1,17 @@
 # Adaptive Compression-Survival Promotion
 
-Use 280 characters as a compactness target. A longer verified sketch is eligible when its defining motion justifies the code. Apply a strict size gate only to a brief that requires a standard post. The experiments below used that stricter format.
+Use 280 characters as an elegance benchmark, never a hard truncation cap that overrides visual beauty, materiality, or sustained physical dynamics. A longer verified sketch (e.g., 300–900 weighted characters) is the rightful primary delivery whenever its defining physics or surface craft would be visibly flattened at 280. Apply a strict 280-character size gate only when a brief explicitly requires a standard `#つぶやきProcessing` post. The earlier historical studies below used that stricter format.
 
 The description-length experiments support this order:
 
 ```text
 expanded discovery
--> visual + temporal ranking
+-> Layer-1 temporal vitality veto (scripts/check-vitality.mjs)
+-> Layer-2 full-video visual + temporal ranking (blinded Swap-Pair)
 -> preflight the current best candidate
--> if compression survival passes: promote to deployment finalist
--> if it fails: preserve the artistic discovery and preflight the next visually ranked candidate
+-> if compression survival passes WITHOUT materiality/dynamics regression: promote compact finalist
+-> if 280 strips beauty/craft (and 280 is not a hard brief requirement): publish the richer compact winner
+-> if a strict 280 cap applies and it fails: preserve the artistic discovery and preflight the next visually ranked candidate
 -> full golf
 -> exact runtime / length / phenotype verification
 ```

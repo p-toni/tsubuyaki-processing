@@ -2,7 +2,7 @@
 
 An Agent Skill and research project for **autonomous discovery of compact mathematical animations**, expressed as original **#つぶやきProcessing**.
 
-Given a fresh visual brief and an attempt budget, can an agent choose the mathematics, inspect what it made, and decide what to keep, revise, or abandon? A successful run delivers a worthwhile p5.js sketch without human creative intervention and verifies that its defining behavior survives compression. Aim for 280 characters including the hashtag. Keep a longer version when the extra code earns its place in the animation. Report its exact length and whether it fits a standard post.
+Given a fresh visual brief and an attempt budget, can an agent choose the mathematics, inspect what it made, and decide what to keep, revise, or abandon? A successful run turns compact math into beautiful, sustained physical motion without human creative intervention and verifies that its defining behavior survives compression. Treat 280 characters as an elegance benchmark rather than a hard truncation cap: keep a longer verified version whenever extra code preserves materiality or dynamics that 280 would flatten. Report its exact length and whether it fits a standard post.
 
 For **Shoal**, the brief asked whether freely moving marks in continuous two-dimensional space can self-organize solely through dynamic spatial proximity within 280 characters, with no fixed index neighbors (`i ± 1`, `i ± 32`) and no global attractor. The agent chose 160 chiral ink swimmers on a periodic 400 × 400 torus. Starting from disordered scatter (`-0.03` local alignment, `8.1` mean peers within 54 px at frame 1), purely local chiral alignment (`sin(b - a - 0.1) / 45` for `d < 54`) gathers them into feathery wheeling flocks (`0.99` local alignment, `36.4` mean peers by frame 720) in **280 X-weighted characters** (`276` raw). Zeroing only the proximity turn keeps frame 1 identical and leaves every mark gliding straight in permanent disorder (`-0.04` local alignment, `7.9` peers, `0.013` polarization). [Watch the 12-second film](experiments/proximity-swarm-v1/shoal.mp4?raw=1) · [280-character post, control, and self-grade](experiments/proximity-swarm-v1/README.md)
 
@@ -54,6 +54,8 @@ The [description-length study](experiments/description-length-pressure/results.m
 
 Mechanical gains do not establish artistic gains. The [family projected-spectral review](research-results/family-projected-spectral-artistic-v1/results.md) found 18 equivalent pairs and only six decisive judgments, with two favoring projected-spectral. Artistic support was not demonstrated; that runtime remains opt-in and default-off.
 
+To replace unreliable static-still self-grading, [`video-judge-qualification-v1`](experiments/video-judge-qualification-v1/README.md) pairs a deterministic temporal vitality & multi-scale structure veto ([`scripts/check-vitality.mjs`](scripts/check-vitality.mjs)) with a blinded bidirectional `Swap-Pair` full-video judge across 21 archived MP4 pairs (42 isolated blind threads). On the built-in Gemini half, the judge achieved **6/6 (100%)** on causal physics ablations, **3/3 (100%)** exact ties on horizontal-flip / 90°-rotation invariance, and **21/21 (100%)** both-order consistency with **0% order flips** (`clip_1 = 18`, `clip_2 = 18`, `tie = 6`), with 12 prospective human-calibration predictions SHA-256 sealed before rating; the built-in Claude half (via `/swarm`) and human ballot remain to complete the cross-family jury.
+
 Research protocols, code and results remain in [experiments](experiments/), [research-results](research-results/) and [research-commitments](research-commitments/). Their results apply to their tested surfaces. Model self-assessment is provisional evidence and must not be presented as independent human validation. These records support evaluation and reproduction; they are not prerequisites for running the skill.
 
 ## Local checks
@@ -63,6 +65,8 @@ The skill's JavaScript tools use Node.js built-ins:
 ```sh
 node scripts/test-discovery-state.mjs
 node --test scripts/test-png.mjs
+node --test scripts/test-vitality.mjs
+node --test experiments/video-judge-qualification-v1/test-score-swap-pair.mjs
 ```
 
 Python prototype setup and tests are documented in its own README.
