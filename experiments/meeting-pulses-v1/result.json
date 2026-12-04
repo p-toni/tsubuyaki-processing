@@ -1,0 +1,229 @@
+{
+  "title": "Calyx",
+  "briefCommit": "15cc0413533dac717e5af65bd034def2a0fc9488",
+  "selectionCommit": "11fbf826298972016013df895a8de2f05b395ef",
+  "selection": {
+    "readable": "v2.js",
+    "sha256": "eb09aa3b4e5a27e51a0a01a4b1f09fae6b4de47abb478903742fb70f7761b245",
+    "v1Grade": "C",
+    "v2Grade": "B",
+    "reviewer": "authoring agent",
+    "readableUsed": 2,
+    "compactUsed": 2,
+    "published": "attempt-2.txt"
+  },
+  "attempts": [
+    {
+      "source": "attempt-1.txt",
+      "sha256": "620e9ec2b41ea3a600a840b0eb187aef051d5228d4fd4c243693d9a729f012e2",
+      "rawCodePoints": 704,
+      "xWeightedCharacters": 708,
+      "fits280": false,
+      "ordinaryPlaybackMatchedFrames": [
+        1,
+        48,
+        165,
+        230,
+        690
+      ]
+    },
+    {
+      "source": "attempt-2.txt",
+      "sha256": "7f55ae3cddd3ef589c172e0603b3f3c634010608c55a673ac3cd6d6773e31514",
+      "rawCodePoints": 523,
+      "xWeightedCharacters": 527,
+      "fits280": false,
+      "ordinaryPlaybackMatchedFrames": [
+        1,
+        48,
+        165,
+        230,
+        690
+      ]
+    }
+  ],
+  "runtime": {
+    "p5": "p5.js 1.11.3",
+    "p5Sha256": "af51e6211e061b5ae463fbc5c3c1c272e5ca67fa560ed3513fde17325d837506",
+    "chromium": "158.0.8127.36",
+    "fullRenders": [
+      "v1",
+      "v2",
+      "compact1",
+      "compact2",
+      "controlLeft",
+      "controlRight",
+      "controlLinear"
+    ],
+    "framesPerRender": 720,
+    "errors": []
+  },
+  "collisionControl": {
+    "frames": 720,
+    "curvesPerFrame": 192,
+    "matchedCurveCountPerCompactVersion": 138240,
+    "maxCurveErrorAttempt1": 0,
+    "maxCurveErrorAttempt2": 0,
+    "attempt1StrokeDiffFrames": [
+      72,
+      94
+    ],
+    "attempt1MaxStrokeErrorOther718Frames": 2.842170943040401e-14,
+    "restFramesBeforeFirstTouch": 23,
+    "ignitionFrame": 211,
+    "ignitionIndex": 50,
+    "interiorPeakState": {
+      "combined": 3.0934545559022806,
+      "left": 0.7315735955378899,
+      "right": 0.7315735955378899,
+      "linearSum": 0.9567293952474294,
+      "linearBoth": 0.6144938655669294
+    },
+    "finalMeanStateAtFrame720": {
+      "combined": 2.2091371976486607,
+      "leftOnly": -0.0010868676423621867,
+      "rightOnly": -0.00048801611876851013,
+      "linearSum": -0.001574883761130697,
+      "linearizedBoth": 0.0007899255594320705
+    },
+    "maxDepartureFromLinearSuperposition": 3.1218519718883893,
+    "maxDepartureFrame": 248,
+    "selectedFrames": [
+      {
+        "frame": 48,
+        "combinedMean": 0.05188463053798426,
+        "combinedMax": 0.75,
+        "leftOnlyMean": 0.0517044086274713,
+        "leftOnlyMax": 0.75,
+        "rightOnlyMean": 0.00018022191051296336,
+        "rightOnlyMax": 0.012777815141599388,
+        "linearSumMean": 0.05188463053798426,
+        "linearSumMax": 0.75,
+        "linearizedBothMean": 0.04995447042013786,
+        "linearizedBothMax": 0.75,
+        "maxDepartureFromSuperposition": 0
+      },
+      {
+        "frame": 70,
+        "combinedMean": 0.1384043566091995,
+        "combinedMax": 0.75,
+        "leftOnlyMean": 0.08669994798172825,
+        "leftOnlyMax": 0.7083972447795112,
+        "rightOnlyMean": 0.0517044086274713,
+        "rightOnlyMax": 0.75,
+        "linearSumMean": 0.1384043566091995,
+        "linearSumMax": 0.75,
+        "linearizedBothMean": 0.10571973184348048,
+        "linearizedBothMax": 0.75,
+        "maxDepartureFromSuperposition": 0
+      },
+      {
+        "frame": 140,
+        "combinedMean": 0.18756240741240718,
+        "combinedMax": 0.5924485894628185,
+        "leftOnlyMean": 0.09074130549932767,
+        "leftOnlyMax": 0.5164529044939138,
+        "rightOnlyMean": 0.09676987237126278,
+        "rightOnlyMax": 0.592402996221144,
+        "linearSumMean": 0.18751117787059046,
+        "linearSumMax": 0.5924470388681726,
+        "linearizedBothMean": -0.03348475390013839,
+        "linearizedBothMax": 0.20288649021089758,
+        "maxDepartureFromSuperposition": 0.0007457809680312677
+      },
+      {
+        "frame": 165,
+        "combinedMean": 0.1850948071572772,
+        "combinedMax": 1.0689828806204438,
+        "leftOnlyMean": 0.06622239614138326,
+        "leftOnlyMax": 0.41590227806282926,
+        "rightOnlyMean": 0.08880453232604496,
+        "rightOnlyMax": 0.5069796500339164,
+        "linearSumMean": 0.1550269284674282,
+        "linearSumMax": 0.8683285981315192,
+        "linearizedBothMean": -0.011253542630905085,
+        "linearizedBothMax": 0.10226860287466727,
+        "maxDepartureFromSuperposition": 0.20065428248892458
+      },
+      {
+        "frame": 230,
+        "combinedMean": 1.0848806577205083,
+        "combinedMax": 2.297433735544015,
+        "leftOnlyMean": -0.008137651011181442,
+        "leftOnlyMax": 0.15923495594844037,
+        "rightOnlyMean": 0.007718637998191076,
+        "rightOnlyMax": 0.23801912071952225,
+        "linearSumMean": -0.00041901301299037373,
+        "linearSumMax": 0.23943540586918954,
+        "linearizedBothMean": 0.00239375252294589,
+        "linearizedBothMax": 0.07883929543226666,
+        "maxDepartureFromSuperposition": 2.3823063290014015
+      },
+      {
+        "frame": 350,
+        "combinedMean": 2.2156994319541465,
+        "combinedMax": 2.835918359080717,
+        "leftOnlyMean": -0.010500505940148655,
+        "leftOnlyMax": 0.05861321670625813,
+        "rightOnlyMean": -0.0035442029911341238,
+        "rightOnlyMax": 0.0760802911276883,
+        "linearSumMean": -0.014044708931282783,
+        "linearSumMax": 0.06417989463665129,
+        "linearizedBothMean": 0.01050437416221246,
+        "linearizedBothMax": 0.0478342263236098,
+        "maxDepartureFromSuperposition": 2.8915158156007887
+      },
+      {
+        "frame": 720,
+        "combinedMean": 2.2091371976486607,
+        "combinedMax": 2.6377349814691775,
+        "leftOnlyMean": -0.0010868676423621867,
+        "leftOnlyMax": 0.004311822299994949,
+        "rightOnlyMean": -0.00048801611876851013,
+        "rightOnlyMax": 0.001303620438321915,
+        "linearSumMean": -0.001574883761130697,
+        "linearSumMax": 0.004232390432370042,
+        "linearizedBothMean": 0.0007899255594320705,
+        "linearizedBothMax": 0.004497658335055975,
+        "maxDepartureFromSuperposition": 2.63640258620218
+      }
+    ]
+  },
+  "controlSourcesSha256": {
+    "left": "1561787232e3dfb8a6152cc6c3959715253574e638b82d94782fcaf0ae448b47",
+    "right": "a39ea96793a9f1d9fd49eb92751771cf84808959297bb187eb6b0d24ceadf5e8",
+    "linear": "3600eec9749aa8e81f36dd9763f96c032d4085978483c7497cba3d785b1ee99a"
+  },
+  "raster": {
+    "framesCompared": 720,
+    "colourMatchesReadable": 718,
+    "colourDifferingFramesVsReadable": [
+      72,
+      94
+    ],
+    "inkMatchesReadable": 0,
+    "inkMatchesLeftControl": 46,
+    "inkMatchesRightControl": 24,
+    "inkMatchesLinearControl": 29,
+    "sequenceSha256": {
+      "v1": "127e5b268656052ad8e68de7020cbdc3d682fef369f067905d1a517e273a8777",
+      "v2": "39cc12a52e7470a784665cf911a1a9b46fc3fdad1cdeddd66e3c65fbc0cd5051",
+      "compact1": "30a65aa78f42731b747be6c9751a1bec2a6799db719f5be3c29dc69cc9cb4e3d",
+      "compact2": "a76dc1fbfd3fc8e87e77163cff8032a9a714d9d7f044d602ee0ac8d667407319",
+      "controlLeft": "e3bf7db0a3f3348149cb6eda6469113196b6b55588b40a08068eb3d526da91ae",
+      "controlRight": "9f2a42ba6374ac2790215055974d9ee94dac09dced37f405432ee041c33820ac",
+      "controlLinear": "e69d24e30dad3a958ff7ecf3b0f8e2b04cacad7b323a4d2ee83000fc08681485"
+    },
+    "sequenceMethod": "SHA-256 over the concatenated binary SHA-256 digests of PNG frames 1 through 720"
+  },
+  "video": {
+    "file": "calyx.mp4",
+    "source": "attempt-2.txt",
+    "sha256": "2da1ca5c498ce1d92e2cfcb12b9a104eeb97d6e641532fe334f853a996427cda",
+    "width": 400,
+    "height": 400,
+    "frames": 720,
+    "fps": 60,
+    "seconds": 12
+  }
+}

@@ -6,11 +6,11 @@ Finished animations are concrete evidence of this capability. A successful disco
 
 Discovery means finding an original program whose behavior serves the brief. Work in p5.js and aim for 280 characters including the hashtag. Select the artwork from rendered motion, verify the compressed sketch, and report its raw and X-weighted lengths. A worthwhile longer sketch can succeed. Historical studies retain the delivery rules they registered.
 
-## Active priority — can two local disturbances alter each other when they meet inside a compact body?
+## Active priority — can disordered marks self-organize into one moving body through local coupling alone, within 280 characters?
 
-**Two touches at separate edges send disturbances into one resting form. Where they meet, the encounter changes what happens next in a way that neither touch produces alone.** Let the agent choose the material, marks, and local coupling. Mantle proved one local pulse can cross a resting body without a shared clock, but its linear coupling cost 874 weighted characters (714 monochrome). Look for a tighter, genuinely local nonlinear law where both touches matter and economy moves decisively back toward 280 characters.
+**Many elements start disordered in phase, each moving at its own pace. Purely local coupling to immediate neighbors pulls them into a coherent collective wave or breathing form — with no shared clock and no external trigger.** Spiracle gathered 333 strokes via a shared clock in 299 characters and left local interactions between marks open. Mantle (874/714) and Calyx (708/527) demonstrated local linear transmission and nonlinear collision ignition, but both depended on boundary touches and exceeded 280 characters. Aim directly for a representation whose local coupling is concise enough to deliver a verified standard post (`<= 280` X-weighted characters) without giving up organic form.
 
-Allow up to two readable sketches and two compact attempts. Select from rendered motion before counting. After selection, replay each touch alone and compare the combined run against the linear sum of the two separate responses (and against disabling only the nonlinear interaction). Record how the meeting departs from linear superposition, what it looked like, and the exact length of the version worth keeping.
+Allow up to two readable sketches and two compact attempts. Select from rendered motion before counting. After selection, zero only the local neighbor-coupling term while keeping every element's exact initial phase, intrinsic pace, mark count, and drawing rule unchanged. Compare phase coherence and rendered structure at matched moments, and report both character counts.
 
 ## Simplest autonomous baseline
 
@@ -104,6 +104,10 @@ In **Pearl and silk**, moving the pearl 40 pixels moved a 64-pixel-deep pocket t
 ## Completed case — one local disturbance traveling through a body
 
 **Mantle** coupled 112 curved ribs strictly to their immediate neighbors. A single bead touch at the left edge launched a fold across the resting body, reaching a 31.0-pixel peak at the far tip on frame 299 before returning softly and subsiding to 17.4% of peak whole-body RMS by frame 720. Pinning one interior rib at the midpoint (`i = 56`) kept the first 143 rendered frames byte-identical, reflected the wave back into the near half, and held all 55 far-side ribs strictly at 0 pixels across all 720 frames. The faithful colour sketch used 874 weighted characters (720/720 PNGs); a monochrome halo-free variant matched all 2,016,000 vertices in 714 weighted characters. Both far exceeded 280 characters. The author graded the selected motion B. [Animation, interior-pin control, and sources](../experiments/local-disturbance-v1/README.md)
+
+## Completed case — two local disturbances meeting inside a body
+
+**Calyx** coupled 96 paired curved filaments with nearest-neighbor elasticity and a golden-ratio cubic bistable potential (`0.0024 * d * (d * (3 - d) - 1)`). Two equal, staggered edge touches each stayed sub-threshold when replayed alone (`|mean| < 0.002` at frame 720, interior peak `0.732`), and disabling only the nonlinear term left both touches settling back to rest (`mean = 0.001`, peak `0.614`). Together, the nonlinear collision off-center at `i = 50` crossed threshold (passing `u > 1.2` on frame 211) and unfurled the entire closed spindle into an open leaf (`mean = 2.209` at frame 720, max departure `3.122` from linear superposition `u_L + u_R`). The colour version took 708 weighted characters (718/720 PNGs, all 138,240 curves exact); the published black-ink etching kept all 138,240 curves exact in 527 weighted characters. Both remained over 280 characters. The author graded the selected motion B. [Animation, superposition controls, and sources](../experiments/meeting-pulses-v1/README.md)
 
 ## Bottleneck discipline
 
