@@ -1,0 +1,229 @@
+{
+  "study": "rft-swimmer-v1",
+  "title": "Nishikigoi",
+  "briefCommit": "da26b09",
+  "selectionCommit": "53477de367422adb9a94f5a4480787ce8465b418",
+  "runtime": {
+    "p5Version": "1.11.3",
+    "canvas": [400, 400],
+    "fps": 60,
+    "horizonFrames": 720,
+    "horizonSec": 12
+  },
+  "budget": {
+    "readableUsed": 2,
+    "readableCap": 2,
+    "compactUsed": 2,
+    "compactCap": 2,
+    "strict280Cap": false,
+    "lengthPolicy": "280 as elegance benchmark; publish verified compact winner preserving full Gray & Hancock RFT propulsion causality, 2D wave-PDE coupling, and biological materiality without regression"
+  },
+  "sources": {
+    "brief": {
+      "file": "brief.md",
+      "sha256": "5d752582ef1122dcabf65f51be082df90d776bd88e14d5e657484622aed0cba6"
+    },
+    "selection": {
+      "file": "selection.md",
+      "sha256": "1f8c23b00007d7963bdf79868538df381c716c73af68fd30554ae19d30975b6f"
+    },
+    "v1": {
+      "file": "v1.js",
+      "selected": true,
+      "sha256": "8e567f5660df38206d0bd921f18dafac3526f476e5c44ce52347269a246ac0e0",
+      "sequenceSha256": "24df186d15726bcc3559016897592c24f1c15436139f7f3f35e86e6a00c678ab",
+      "drawMsMedian": 1.5,
+      "drawMsMax": 34.4,
+      "errors": []
+    },
+    "v2": {
+      "file": "v2.js",
+      "selected": false,
+      "sha256": "c29b2404e324509c19402e30615aa96b7975fce443cff07a5c71760ef7c551fb",
+      "sequenceSha256": "d76f792a278c4c523aa95f9c9ab0a0b8f39985debf7e9591a64aea247fd359b8",
+      "drawMsMedian": 3.1,
+      "drawMsMax": 53.5,
+      "errors": []
+    },
+    "attempt1": {
+      "file": "attempt-1.txt",
+      "published": false,
+      "sha256": "caef565ceceae11573d0ebca59eff7866fe67c518adbbfaa2f850e25aae65d68",
+      "rawCodePoints": 8535,
+      "xWeightedLength": 8539,
+      "fits280": false,
+      "sequenceSha256": null,
+      "errors": ["ReferenceError: SG is not defined (uninitialized identifier in top-level comma expression before setup() registered)"],
+      "note": "Failed compact attempt preserved transparently against the 2-attempt compact budget."
+    },
+    "attempt2": {
+      "file": "attempt-2.txt",
+      "published": true,
+      "sha256": "6dd5a309b7c9092649904ca6ba0864774af7ebd49d5cf54c3561bd8a5c951e77",
+      "rawCodePoints": 8537,
+      "xWeightedLength": 8541,
+      "fits280": false,
+      "sequenceSha256": "24df186d15726bcc3559016897592c24f1c15436139f7f3f35e86e6a00c678ab",
+      "byteIdenticalToV1Frames": 720,
+      "maxComErrPx": 3.5612299842971617e-13,
+      "maxSpineErrPx": 4.138263357890832e-13,
+      "maxWaveErr": 0,
+      "maxPetalErrPx": 0,
+      "drawMsMedian": 1.4,
+      "drawMsMax": 51.6,
+      "ordinaryPlaybackMatchedFrames": [1, 97, 193, 360, 540, 720],
+      "ordinaryPlaybackMismatchedFrames": [],
+      "errors": []
+    }
+  },
+  "artifacts": {
+    "mp4": {
+      "file": "nishikigoi.mp4",
+      "sha256": "af59816d6baf6b4c7792d02837abc97ecc5aa325e5c5c382f172f0c8122c65a9"
+    },
+    "comparison": {
+      "file": "comparison.jpg",
+      "sha256": "f724fa9e6e2327fa57d53567a158f624ef6e625a605b516597e9f93286d20f94"
+    },
+    "verifier": {
+      "file": "check-swimmer.mjs",
+      "sha256": "d26528835f9a3b935a9234d49f101e49fd0c68ea1e5d06855c972fa0677a1ef8"
+    }
+  },
+  "biomechanicsInvariants": {
+    "segments": 18,
+    "bodyLengthPx": 124,
+    "cPar": 0.016,
+    "cPerpIntact": 0.136,
+    "dragAnisotropyRatio": 8.5,
+    "cpgLockedPhaseLagRadPerSeg": 0.310016,
+    "cpgWaveSpeedPxPerFrame": 3.482,
+    "maxCpgPhaseDiffVsControl": 0,
+    "frame1ControlByteIdentical": true,
+    "intact": {
+      "cumulativeSwimPathPx": 626.39,
+      "maxDistFromStartPx": 246.64,
+      "minPostWarmupSpeedPxPerFrame": 0.524,
+      "meanSpeedPxPerFrame": 0.87,
+      "peakSpeedPxPerFrame": 1.305,
+      "meanSlipRatio": 0.25,
+      "peakSlipRatio": 0.375,
+      "netHeadingChangeRad": 5.404,
+      "meanWaveRms": 0.0955,
+      "peakWaveActivePondFrac": 0.732,
+      "petalCumulativeDriftPx": {
+        "total": 296.92,
+        "perPetal": [121.19, 14.64, 161.1]
+      },
+      "comBoundsPx": { "minX": 96.0, "maxX": 337.3, "minY": 132.7, "maxY": 320.4 },
+      "spineBoundsPx": { "minX": 51.1, "maxX": 356.5, "minY": 111.1, "maxY": 339.9 }
+    },
+    "isotropicDragControl": {
+      "sequenceSha256": "ab58ece659dc7532e60c93ac538ba6b3f9edf7eaf84c7ffdd3e09e26828f8f34",
+      "cumulativeSwimPathPx": 0,
+      "maxDistFromStartPx": 0,
+      "netHeadingChangeRad": 0.346,
+      "meanWaveRms": 0.2184,
+      "peakWaveActivePondFrac": 0.768,
+      "petalCumulativeDriftPx": {
+        "total": 64.98,
+        "perPetal": [10.37, 25.94, 28.67]
+      }
+    },
+    "matchedRgbL1IntactVsControl": [
+      { "frame": 1, "meanRgbL1": 0 },
+      { "frame": 97, "meanRgbL1": 0.03438 },
+      { "frame": 193, "meanRgbL1": 0.03984 },
+      { "frame": 360, "meanRgbL1": 0.0422 },
+      { "frame": 540, "meanRgbL1": 0.04084 },
+      { "frame": 720, "meanRgbL1": 0.03809 }
+    ]
+  },
+  "layer1Vitality": {
+    "nishikigoiIntact": {
+      "overallL1": 0.02485,
+      "earlyL1": 0.02317,
+      "midL1": 0.02549,
+      "lateL1": 0.02566,
+      "lateToPeakRatio": 1,
+      "motionSpikiness": 1.11,
+      "secondHalfNoveltyL1": 0.02618,
+      "varianceRetention4xTo1x": 0.901,
+      "warnings": [],
+      "pass": true
+    },
+    "v2Rejected": {
+      "overallL1": 0.0156,
+      "earlyL1": 0.0148,
+      "midL1": 0.01619,
+      "lateL1": 0.01576,
+      "lateToPeakRatio": 0.974,
+      "motionSpikiness": 1.23,
+      "secondHalfNoveltyL1": 0.01954,
+      "varianceRetention4xTo1x": 0.876,
+      "warnings": [],
+      "pass": true
+    },
+    "isotropicDragControl": {
+      "overallL1": 0.03592,
+      "earlyL1": 0.03105,
+      "midL1": 0.03639,
+      "lateL1": 0.03933,
+      "lateToPeakRatio": 1,
+      "motionSpikiness": 1.34,
+      "secondHalfNoveltyL1": 0.01938,
+      "varianceRetention4xTo1x": 0.919,
+      "warnings": [],
+      "pass": true
+    }
+  },
+  "blindSwapPairEvaluation": {
+    "judgeFamily": "built-in Gemini (qualified 21/21 in video-judge-qualification-v1; single-family pending /swarm Claude seat)",
+    "pairs": [
+      {
+        "id": "selection_v1_vs_v2",
+        "clipX": "v1",
+        "clipY": "v2",
+        "fwdThread": "ce18f3e5c47c56138b3416eec3e0520e",
+        "revThread": "c345b5aaa69d1734b3c0256d3b23b7c1",
+        "fwdWinner": "v1 (clear)",
+        "revWinner": "v1 (clear)",
+        "consensus": "v1",
+        "axes": { "felt_physics": "v1", "temporal_arc": "v1", "materiality": "split (tie / v1)", "visual_poise": "v1" }
+      },
+      {
+        "id": "causal_intact_vs_isotropic_control",
+        "clipX": "nishikigoi_intact",
+        "clipY": "isotropic_drag_control",
+        "fwdThread": "ac65dc11b6c0780649938cb17f212622",
+        "revThread": "e0a31a212a18d3124a9322a4c8d66ac3",
+        "fwdWinner": "nishikigoi_intact (clear)",
+        "revWinner": "nishikigoi_intact (clear)",
+        "consensus": "nishikigoi_intact",
+        "axes": { "felt_physics": "nishikigoi_intact", "temporal_arc": "nishikigoi_intact", "materiality": "nishikigoi_intact", "visual_poise": "nishikigoi_intact" }
+      },
+      {
+        "id": "benchmark_nishikigoi_vs_pelagia",
+        "clipX": "nishikigoi_intact",
+        "clipY": "pelagia_intact",
+        "fwdThread": "096313785646c834e2bb789edea10ac1",
+        "revThread": "e7db0e24a8fae0254a8bb9cae9c997fa",
+        "fwdWinner": "pelagia_intact (slight)",
+        "revWinner": "pelagia_intact (clear)",
+        "consensus": "pelagia_intact",
+        "axes": { "felt_physics": "pelagia_intact", "temporal_arc": "pelagia_intact", "materiality": "pelagia_intact", "visual_poise": "split (nishikigoi / tie)" }
+      },
+      {
+        "id": "benchmark_nishikigoi_vs_suminagashi",
+        "clipX": "nishikigoi_intact",
+        "clipY": "suminagashi_intact",
+        "fwdThread": "a6af0ae9542b0c785eae369d0a7bc76b",
+        "revThread": "73f5ccbefac3960f440dd55bbd3b0d41",
+        "fwdWinner": "suminagashi_intact (clear)",
+        "revWinner": "suminagashi_intact (clear)",
+        "consensus": "suminagashi_intact",
+        "axes": { "felt_physics": "suminagashi_intact", "temporal_arc": "suminagashi_intact", "materiality": "suminagashi_intact", "visual_poise": "suminagashi_intact" }
+      }
+    ]
+  }
+}
