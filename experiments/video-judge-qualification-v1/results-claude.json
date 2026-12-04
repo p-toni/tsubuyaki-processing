@@ -1,0 +1,729 @@
+{
+  "schema": "swap-pair-verdicts-v1",
+  "family": "claude",
+  "modelSpec": "built-in claude-sonnet-5-5-medium (42 isolated blind swarm worker threads, max 4 concurrent, killed immediately after verdict)",
+  "mediaFormat": {
+    "type": "12-frame-1fps-timestamped-jpeg-contact-strip",
+    "reason": "Direct MP4 probe (cj-probe on claude-sonnet-5-5-medium) returned view_file omission: video/mp4 is unsupported by this model family.",
+    "sampling": "Exact 1 fps frame indices 0, 60, 120, ..., 660 (timestamps 00:00 through 00:11 of 400x400 @ 60 fps 720-frame MP4s \u2014 matching Gemini's 1 fps MP4 decode timestamps)",
+    "layout": "4x3 grid of 300x300 Lanczos-resized frames with unobstructed 24px 00:00..00:11 header bars and 8px gutters (1240x1004 JPEG, quality=95, subsampling=0)"
+  },
+  "recordedAt": "2026-12-04T19:37:29Z",
+  "totalTrials": 42,
+  "trials": {
+    "A01_fwd": {
+      "conversationId": "1274b201150fd0f09ff84e263af851cd",
+      "blindCode": "t29",
+      "verdict": {
+        "winner": "clip_1",
+        "confidence": "clear",
+        "axes": {
+          "felt_physics": "clip_1",
+          "temporal_arc": "clip_1",
+          "materiality": "clip_1",
+          "visual_poise": "clip_1"
+        },
+        "clip_1_observed": "A scatter of short strokes collapses by 00:03 into a coherent nested ribbon loop that breathes and rotates through 00:09, then disperses back into scattered strokes by 00:11.",
+        "clip_2_observed": "Short strokes stay a diffuse square field, lengthening into diagonal streaks and shifting swirls with corner clumps, without ever forming a distinct structure, then shrinking back to dashes by 00:11.",
+        "rationale": "Clip_1 shows clear collective organization and morphogenesis with a full gather-hold-release arc and a readable silk-like ribbon form. Clip_2 stays a busy, boxy hatch field with corner clumping and no emergent structure, so it reads as less coherent and less poised."
+      }
+    },
+    "A01_rev": {
+      "conversationId": "7d88f03de3092b0850f74d35b0a74166",
+      "blindCode": "t06",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "clear",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "clip_2",
+          "materiality": "clip_2",
+          "visual_poise": "clip_2"
+        },
+        "clip_1_observed": "Sparse dashes thicken into a dense, hatched field of diagonal strokes with edge clumping, then thin back to sparse scatter by 00:11.",
+        "clip_2_observed": "Scattered dashes snap into a coherent nested looping ring of flowing strokes that breathes and rotates through 00:03-00:09, then disperses back to scatter by 00:10-00:11.",
+        "rationale": "Clip_2 shows clear collective organization into a smooth fluid-like vortex ribbon with a distinct form-hold-dissolve arc, whereas clip_1 stays a cluttered hatch of lines with edge clumping and no emergent structure. Clip_2's nested strokes read as silk-like flow and are better framed and more readable."
+      }
+    },
+    "A02_fwd": {
+      "conversationId": "553e216ba50957b4bf6303d3232dc84e",
+      "blindCode": "t39",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "clip_2",
+          "materiality": "clip_2",
+          "visual_poise": "clip_2"
+        },
+        "clip_1_observed": "A poke at the left edge sends a ripple across the ribbed shell, which creases into a sharp vertical seam at 00:03 and 00:07, flashes blue at 00:04, then settles into a faint residual crease.",
+        "clip_2_observed": "The same poke sends a smooth wave across the shell, which swells and rolls toward the right edge and flicks the tip at 00:05, then rebounds in softer waves before calming near 00:11.",
+        "rationale": "Clip_2 reads as a continuous silk-like membrane carrying a propagating wave, with a visible tip flick and rebound that keep the 12 seconds alive. Clip_1 shows a hard, almost severed seam and blue flash that look more like a mechanical fold, and it fades to a static shell sooner."
+      }
+    },
+    "A02_rev": {
+      "conversationId": "0586ce86de6bdddfb32db5d228fca697",
+      "blindCode": "t05",
+      "verdict": {
+        "winner": "clip_1",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "clip_1",
+          "temporal_arc": "clip_2",
+          "materiality": "clip_1",
+          "visual_poise": "clip_1"
+        },
+        "clip_1_observed": "A glowing probe strikes the left edge of a ribbed silk dome, a soft fold travels across it and rebounds, and it settles into gentle residual undulation by 00:08-00:11.",
+        "clip_2_observed": "The same dome is struck identically, but the wave forms a sharp dark seam with blue highlights, then re-ripples from the left edge at 00:04-00:06 and ends with a lingering creased line.",
+        "rationale": "Clip_1 keeps the surface continuous and cloth-like, with smooth propagating folds that read as silk and no hard artifacts. Clip_2 has a livelier secondary rebound, but its crisp split-like seams look torn and slightly harsh, which edges it behind."
+      }
+    },
+    "A03_fwd": {
+      "conversationId": "46c0c65e6517d2305c847d716a8b7511",
+      "blindCode": "t40",
+      "verdict": {
+        "winner": "clip_1",
+        "confidence": "clear",
+        "axes": {
+          "felt_physics": "clip_1",
+          "temporal_arc": "clip_1",
+          "materiality": "clip_1",
+          "visual_poise": "clip_1"
+        },
+        "clip_1_observed": "A flat bundle of lines is pinched by waves at 00:01-00:03, then blooms into a large leaf-shaped fan of strands that ripples at 00:06-00:07 and settles into a stable form by 00:08-00:11.",
+        "clip_2_observed": "The same flat bundle gets small ripples at 00:01-00:03, then collapses back and stays a static thin sliver from 00:05 to 00:11.",
+        "rationale": "Clip_1 shows a wave perturbation growing into a large, readable, organized silk-like fan with visible secondary ripples, while clip_2 dies out early and stalls as a near-static sliver. Clip_1 also has better framing and more legible line structure, though its last four seconds are fairly static."
+      }
+    },
+    "A03_rev": {
+      "conversationId": "24f24e53d32d5e059ce64c5a5bedc943",
+      "blindCode": "t24",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "clear",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "clip_2",
+          "materiality": "clip_2",
+          "visual_poise": "clip_2"
+        },
+        "clip_1_observed": "A thin black sliver gets a brief ripple at 00:01-00:03 and then settles back into a near-static flat arc that stays unchanged from about 00:05 to 00:11.",
+        "clip_2_observed": "The same thin sliver erupts from 00:02 into a large fanned bundle of lines that swells, wobbles with travelling bumps around 00:06-00:07, and settles into a leaf-like form.",
+        "rationale": "Clip_2 shows a propagating disturbance that grows into a large, organized, living form, while clip_1 stalls and goes static for more than half of the 12 seconds. Clip_2's fanned lines also read as silk-like threads and fill the frame in a balanced way, while clip_1 is a small, dense black sliver with little visible material."
+      }
+    },
+    "A04_fwd": {
+      "conversationId": "c8ab666a0030672ea85b1261566ce61e",
+      "blindCode": "t02",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "clear",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "clip_2",
+          "materiality": "clip_2",
+          "visual_poise": "clip_2"
+        },
+        "clip_1_observed": "A ring of random black line segments stays as a noisy, jittery vortex with the same texture and little visible development from 00:00 to 00:11.",
+        "clip_2_observed": "The same scattered line ring quickly organizes by 00:03 into smooth ruled-surface fans that swirl and writhe around a hollow core through 00:11.",
+        "rationale": "Clip_2 shows real collective organization, with coherent, continuously deforming silk-like ribbons that read as a membrane under tension. Clip_1 stays as flickering hairy clutter with no arc, so it loses on every axis."
+      }
+    },
+    "A04_rev": {
+      "conversationId": "9a74b2a98a824f3c42f71e975d176d6a",
+      "blindCode": "t27",
+      "verdict": {
+        "winner": "clip_1",
+        "confidence": "clear",
+        "axes": {
+          "felt_physics": "clip_1",
+          "temporal_arc": "clip_1",
+          "materiality": "clip_1",
+          "visual_poise": "clip_1"
+        },
+        "clip_1_observed": "A chaotic ring of black line segments quickly organizes into smooth, silk-like fanned ribbons around a hole, which keeps morphing, twisting and drifting through 00:11.",
+        "clip_2_observed": "A tangled ring of random line segments jitters in place with nearly identical structure from 00:00 to 00:11, with no clear development.",
+        "rationale": "Clip_1 shows coherent self-organization and continuous evolution, with ruled-surface fans that read as fabric or ribbon. Clip_2 stays as noisy, scattered hairline clutter with no arc, so it is weaker on every axis."
+      }
+    },
+    "A05_fwd": {
+      "conversationId": "7d17dc8e80645053facae6e777e54edd",
+      "blindCode": "t21",
+      "verdict": {
+        "winner": "clip_1",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "clip_1",
+          "temporal_arc": "clip_1",
+          "materiality": "tie",
+          "visual_poise": "clip_2"
+        },
+        "clip_1_observed": "A random dot cloud at 00:00 snaps into lattice domains that keep shifting, merging and rotating around a dense, breathing core through 00:11.",
+        "clip_2_observed": "The random dot cloud quickly organizes into a spherical dot-grid with horizontal latitude bands whose sizes undulate gently, staying structurally similar from 00:02 to 00:11.",
+        "rationale": "Clip_1 shows ongoing domain reorganization and collective morphing, which reads as more emergent physics and stays alive through the end, while clip_2 settles into a banded, nearly static striped pattern. Clip_2 is more balanced and smoother as a framed sphere, but its striping and sameness weaken its arc, and both share the same halftone dot materiality."
+      }
+    },
+    "A05_rev": {
+      "conversationId": "352fbe93bf0adb1ab0560f14bc9afc2d",
+      "blindCode": "t35",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "clip_2",
+          "materiality": "tie",
+          "visual_poise": "clip_1"
+        },
+        "clip_1_observed": "A random dot cloud snaps within a second into a latitude-banded halftone sphere whose bands of larger rings gently drift and undulate through 00:11 with little structural change.",
+        "clip_2_observed": "A random dot cloud condenses into a fragmented, swirling patchwork of gridded dot domains with a dense large-ring core that reshapes, breaks and re-merges throughout 00:00-00:11.",
+        "rationale": "Clip_2 shows more emergent, nonlinear domain reorganization with ongoing tension and release, while clip_1 settles quickly into a regular striped state that reads as mechanical. Clip_1 is tidier and better balanced, and both share the same halftone dot materiality, so clip_2 wins only slightly on felt physics and temporal arc."
+      }
+    },
+    "A06_fwd": {
+      "conversationId": "25900622fb1d88fff6244b788752263d",
+      "blindCode": "t28",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "clear",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "clip_2",
+          "materiality": "clip_2",
+          "visual_poise": "tie"
+        },
+        "clip_1_observed": "Sparse dashes jump into a uniform scatter of random needle strokes across the whole frame that keeps shuffling with no visible organization through 00:11.",
+        "clip_2_observed": "Scattered dashes quickly collect into a few swirling flocks of comet-like curved strokes with fading trails that stay coherent and drift and reshape through 00:11.",
+        "rationale": "Clip_2 shows collective organization, curved flow and feathered trails that read like a living school, while clip_1 stays as uncoordinated spiky scatter with no emergent structure. Clip_2's clumps sit in corners and leave empty areas, so poise is roughly even, but its physics, arc and materiality are clearly stronger."
+      }
+    },
+    "A06_rev": {
+      "conversationId": "b5f8152cb38cb7b3d39163836efc8af4",
+      "blindCode": "t25",
+      "verdict": {
+        "winner": "clip_1",
+        "confidence": "clear",
+        "axes": {
+          "felt_physics": "clip_1",
+          "temporal_arc": "clip_1",
+          "materiality": "clip_1",
+          "visual_poise": "tie"
+        },
+        "clip_1_observed": "Scattered dashes quickly gather into curved, comet-like streaming flocks that swirl and persist as a dense cluster at right and a smaller one at upper left through 00:11.",
+        "clip_2_observed": "Randomly oriented thin needles remain evenly scattered across the whole frame, jittering with no visible organization or development from 00:01 to 00:11.",
+        "rationale": "Clip_1 shows collective organization, flow and curved motion trails that read as flocking ink strokes with a sustained arc, while clip_2 stays uniform scatter that looks like noise with no emergent structure. Poise is roughly even, though clip_1's clumping at the edges is offset by clip_2's flat, unframed uniformity."
+      }
+    },
+    "B01_fwd": {
+      "conversationId": "b136615ca71ccfcac2baba3e3d8ebda5",
+      "blindCode": "t22",
+      "verdict": {
+        "winner": "tie",
+        "confidence": "tie",
+        "axes": {
+          "felt_physics": "tie",
+          "temporal_arc": "tie",
+          "materiality": "tie",
+          "visual_poise": "tie"
+        },
+        "clip_1_observed": "A scattered ring of black line segments collapses by 00:03 into a coherent swirling ribbon of fanned strokes around a hollow core, then keeps rotating and morphing through 00:11.",
+        "clip_2_observed": "A scattered ring of black line segments collapses by 00:03 into a coherent swirling ribbon of fanned strokes around a hollow core, then keeps rotating and morphing through 00:11.",
+        "rationale": "The two clips are near-identical, with the same line-fan structure, the same collapse-to-ribbon arc, and the same stark black-on-white look, and they differ only in rotation and phase. I see no real difference in physics, temporal life, materiality or poise, so they tie."
+      }
+    },
+    "B01_rev": {
+      "conversationId": "d5357b80c7457919522b1377fd948178",
+      "blindCode": "t01",
+      "verdict": {
+        "winner": "tie",
+        "confidence": "tie",
+        "axes": {
+          "felt_physics": "tie",
+          "temporal_arc": "tie",
+          "materiality": "tie",
+          "visual_poise": "tie"
+        },
+        "clip_1_observed": "A chaotic black-line spiral of bristles collapses by 00:03 into a ruled, fan-like ring around a white hole, which then writhes and rotates with pinched ends through 00:11.",
+        "clip_2_observed": "A near mirror image of clip_1: the same chaotic bristle spiral collapses into a ruled fan ring with a white hole, with the same sweeping and pinching motion through 00:11.",
+        "rationale": "The two clips are mirror reflections with the same structure, line density, framing and motion, and I can't tell them apart in physical quality. Both go from scatter to a coherent, continuously deforming ruled-surface ring that stays alive and centered, with the same flat black-on-white material."
+      }
+    },
+    "B02_fwd": {
+      "conversationId": "fbc07bd5bfd17811445c2bcc6e089845",
+      "blindCode": "t17",
+      "verdict": {
+        "winner": "tie",
+        "confidence": "tie",
+        "axes": {
+          "felt_physics": "tie",
+          "temporal_arc": "tie",
+          "materiality": "tie",
+          "visual_poise": "tie"
+        },
+        "clip_1_observed": "A random dot cloud collapses into a dense halftone mass, then splits into curling, hooked filaments and spiral vortices that keep reforming through 00:11.",
+        "clip_2_observed": "The same random dot cloud collapses into a dense mass, then splits into curling hooks and spirals that keep morphing through 00:11, looking like a rotated version of clip_1.",
+        "rationale": "Both clips show the same dot-halftone fluid with the same collapse, vortex formation and ongoing reorganization, and neither dies out or gets noisy. They have the same halftone look and the same centered framing, so I see no real difference in physics, arc, material or poise."
+      }
+    },
+    "B02_rev": {
+      "conversationId": "27c85fb191991282ac08ddc7755097d7",
+      "blindCode": "t38",
+      "verdict": {
+        "winner": "tie",
+        "confidence": "tie",
+        "axes": {
+          "felt_physics": "tie",
+          "temporal_arc": "tie",
+          "materiality": "tie",
+          "visual_poise": "tie"
+        },
+        "clip_1_observed": "A random dot cloud collapses into a gridded halftone mass, then keeps folding into curling vortex/hook structures that merge and split through 00:11.",
+        "clip_2_observed": "A random dot cloud collapses into a gridded halftone mass, then keeps folding into curling vortex/hook structures that merge and split through 00:11, essentially a rotated version of clip_1.",
+        "rationale": "Both clips show the same dynamics, dot-halftone material, and centered framing, differing mainly by orientation. I can't find a real difference in physics, temporal life, materiality or poise."
+      }
+    },
+    "B03_fwd": {
+      "conversationId": "4d1df06bbcf4d0463aaa7e3f3da21a41",
+      "blindCode": "t12",
+      "verdict": {
+        "winner": "tie",
+        "confidence": "tie",
+        "axes": {
+          "felt_physics": "tie",
+          "temporal_arc": "tie",
+          "materiality": "tie",
+          "visual_poise": "tie"
+        },
+        "clip_1_observed": "Scattered dashes quickly condense into a large crescent-stroke flock on the right plus a small dense cluster at top-left, which swirl and shift slowly through 00:11 with faint trails.",
+        "clip_2_observed": "Scattered dashes condense into a large crescent-stroke flock on the left plus a small dense cluster at top-right, swirling and shifting similarly through 00:11 with faint trails.",
+        "rationale": "The two clips are essentially mirror reflections with the same flocking behavior, crescent ink-like strokes, and edge debris. No axis shows a meaningful difference in physics, arc, materiality or poise."
+      }
+    },
+    "B03_rev": {
+      "conversationId": "643415da9a63f1b702657c0ddee0d16a",
+      "blindCode": "t30",
+      "verdict": {
+        "winner": "tie",
+        "confidence": "tie",
+        "axes": {
+          "felt_physics": "tie",
+          "temporal_arc": "tie",
+          "materiality": "tie",
+          "visual_poise": "tie"
+        },
+        "clip_1_observed": "Scattered dashes at 00:00 quickly flock into a dense curved-stroke swarm on the left plus a small cluster at top right, which breathe and shift through 00:11 with a few stragglers at the bottom edge.",
+        "clip_2_observed": "Scattered dashes at 00:00 flock into a dense curved-stroke swarm on the right plus a small cluster at top left, which breathe and shift through 00:11 with a few stragglers at the bottom edge.",
+        "rationale": "The two clips are essentially mirror reflections with identical swarm dynamics, ink-like crescent strokes, and equal corner clumping and sustained motion. No axis shows a genuine difference in physics, arc, materiality or poise."
+      }
+    },
+    "C01_fwd": {
+      "conversationId": "e4ca0cfa6aa341fa7ceaaf4db3e4c341",
+      "blindCode": "t33",
+      "verdict": {
+        "winner": "clip_1",
+        "confidence": "clear",
+        "axes": {
+          "felt_physics": "clip_1",
+          "temporal_arc": "clip_1",
+          "materiality": "clip_1",
+          "visual_poise": "clip_1"
+        },
+        "clip_1_observed": "A random dot cloud collapses into a lattice that folds into curling, vortex-like filaments and spirals, which keep reorganizing through 00:11.",
+        "clip_2_observed": "A random dot cloud settles into a lattice of hollow circles whose dense blob shifts and reshapes slowly, with little change in form through 00:11.",
+        "rationale": "Clip_1 shows curling, spiraling structures with glowing, tonal-density dots that feel like fluid flow and keep evolving. Clip_2 reads as flat hollow-circle halftone on white, with blocky patches and a mostly static, mechanical blob."
+      }
+    },
+    "C01_rev": {
+      "conversationId": "0df5f96c74a67e11756e57543d74c6f7",
+      "blindCode": "t14",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "clear",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "clip_2",
+          "materiality": "clip_2",
+          "visual_poise": "clip_2"
+        },
+        "clip_1_observed": "A random dot scatter snaps into a halftone lattice of blocky dense patches that shuffle and pulse around the center for the rest of the clip without clear new structure.",
+        "clip_2_observed": "A random scatter condenses into a glowing mass that shears into curling vortex and roll-up shapes, which keep folding, splitting and reforming through 00:11.",
+        "rationale": "Clip_2 shows curling, rolling-up flow structures with continuous morphogenesis and a soft luminous fluid-like look, which reads as real physical forces. Clip_1 stays a blocky, stiff halftone lattice with harsh outlined circles and less directional flow, so it feels more mechanical."
+      }
+    },
+    "C02_fwd": {
+      "conversationId": "005810ba7d818c7d33a99b84c90603cb",
+      "blindCode": "t16",
+      "verdict": {
+        "winner": "clip_1",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "clip_2",
+          "materiality": "clip_1",
+          "visual_poise": "clip_1"
+        },
+        "clip_1_observed": "Scattered dashes quickly gather into a few dense flocks of curved, motion-blurred comet strokes that stay clustered in the upper-left and right, with faint trails, for the rest of the 12 seconds.",
+        "clip_2_observed": "Scattered dart-shaped boids form aligned flocks that sweep across the frame, split, merge and wrap around edges, and stay lively through 00:11.",
+        "rationale": "Clip_1 has the stronger materiality, with tapered ink-like smears and faint trails, and a steadier composition, though its flocks sit nearly in place after 00:03. Clip_2 has more convincing flocking and more variety over time, but its hard-edged dart primitives, with no trails or blur, look more geometric and its flocks often crowd against the frame edges."
+      }
+    },
+    "C02_rev": {
+      "conversationId": "c9eded1333ea5ccdf1bae09e8ef62b5a",
+      "blindCode": "t32",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "clip_1",
+          "materiality": "clip_2",
+          "visual_poise": "clip_1"
+        },
+        "clip_1_observed": "Scattered dark dashes self-organize into dense aligned flocks that swirl, split and re-merge around the frame through 00:11, staying alive throughout.",
+        "clip_2_observed": "Random ticks quickly gather into a few curved-stroke swarms with fading comet-like ink trails, one big cluster and a corner clump that drift and churn with little change after about 00:04.",
+        "rationale": "Clip_2's curved, fading brush-like trails give stronger ink-like materiality and a felt sense of flow and momentum, though its clusters settle into a similar configuration and a corner clump hurts balance. Clip_1 keeps more varied evolution and cleaner framing, but its bare arrow primitives read as flat geometric boids, so the edge goes to clip_2 only slightly."
+      }
+    },
+    "C03_fwd": {
+      "conversationId": "e2e602710d83725bd3e45800541c690e",
+      "blindCode": "t41",
+      "verdict": {
+        "winner": "clip_1",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "tie",
+          "temporal_arc": "tie",
+          "materiality": "clip_1",
+          "visual_poise": "tie"
+        },
+        "clip_1_observed": "A thin blue filament-bundle is pinched into two traveling bulges, then swells into a large gold leaf/lens-shaped fan of lines that wobbles around 00:06-00:07 and settles into a nearly static form by 00:08-00:11.",
+        "clip_2_observed": "The same line-bundle motion in black on white: a thin sliver, two traveling bulges, a swell into a leaf shape with a wobble at 00:06-00:07, then a near-static settled shape through 00:11.",
+        "rationale": "The two clips show identical geometry and motion, so physics, temporal arc and poise are equivalent, and both go largely static in the last 3-4 seconds. Clip_1 wins slightly on materiality because its blue-to-gold gradient on a dark ground reads as glowing luminous filaments, while clip_2's black lines on white look like bare plotter primitives."
+      }
+    },
+    "C03_rev": {
+      "conversationId": "54246862af8168cb9baa949e01d047b5",
+      "blindCode": "t31",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "tie",
+          "temporal_arc": "tie",
+          "materiality": "clip_2",
+          "visual_poise": "tie"
+        },
+        "clip_1_observed": "A flat black-line fan of strings is hit by pulses from both ends, swells into a leaf-shaped envelope by 00:04, ripples at 00:06-00:07, then holds a static shape through 00:11.",
+        "clip_2_observed": "The identical string-fan motion plays on a dark background with blue-to-gold luminous lines, swelling, rippling at 00:06-00:07, then freezing into a static leaf shape.",
+        "rationale": "The motion and timing are identical in both clips, including the early stall after 00:08, so physics, arc and poise tie. Clip_2 wins slightly on materiality because the blue-to-gold glowing filaments read like light or silk and are less stark than clip_1's plain black hairlines."
+      }
+    },
+    "C04_fwd": {
+      "conversationId": "74c5da93dcdf30dd1281ffd80bb45bcd",
+      "blindCode": "t19",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "clip_2",
+          "materiality": "clip_2",
+          "visual_poise": "clip_1"
+        },
+        "clip_1_observed": "A chaotic ring of black line segments quickly organizes into a single smooth ruled-surface loop that rotates and drifts slowly with fairly similar shape through 00:11.",
+        "clip_2_observed": "A similar scatter of white lines resolves into a multi-lobed ribbon with several twisting fans and glowing overlap highlights that keeps reshaping through 00:11.",
+        "rationale": "Clip_2 keeps richer, more varied nonlinear folding with several interacting lobes, and its translucent additive lines read as silky light, whereas clip_1 settles into one repetitive heavy black form. Clip_1 is slightly steadier and better centered, but that does not outweigh clip_2's stronger sustained life and materiality."
+      }
+    },
+    "C04_rev": {
+      "conversationId": "e2af7feffabced643a1c1e1e68419494",
+      "blindCode": "t10",
+      "verdict": {
+        "winner": "clip_1",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "tie",
+          "temporal_arc": "tie",
+          "materiality": "clip_1",
+          "visual_poise": "tie"
+        },
+        "clip_1_observed": "White hairline strokes on dark begin as a chaotic spiky ring, then collapse into a ribbon-like swirl of fanned line bundles that twist and rotate continuously through 00:11.",
+        "clip_2_observed": "Black strokes on white follow nearly the same trajectory, from a spiky ring to a fanned, rotating ring with a hollow centre, but the bundles read denser and more solid.",
+        "rationale": "The two clips show essentially the same dynamics and arc, so physics, temporal development and poise are equivalent. Clip_1 wins slightly on materiality because its translucent, glowing hairlines read like silk or light, while clip_2's opaque black lines on white look harsher and more like plain geometry."
+      }
+    },
+    "C05_fwd": {
+      "conversationId": "1eb544c55d2fa6cb5f832bfea308180f",
+      "blindCode": "t15",
+      "verdict": {
+        "winner": "clip_1",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "clip_1",
+          "temporal_arc": "clip_1",
+          "materiality": "tie",
+          "visual_poise": "tie"
+        },
+        "clip_1_observed": "A ribbed silk-like membrane is poked at the left around 00:01, a tall bright ridge rises and travels rightward through 00:02-00:06, then ripples settle into ongoing undulation through 00:11.",
+        "clip_2_observed": "A ribbed shell is struck by a bright probe at the left at 00:01-00:02, a dent propagates across it and a tip flick appears at 00:05, then it damps to a nearly static dome by 00:08-00:11.",
+        "rationale": "Clip_1 shows larger, more dramatic wave propagation and keeps visibly deforming to the end, while clip_2 damps toward a near-static dome in the last third. Both have similar line-mesh material and framing, so the edge is slight and comes from physics and arc."
+      }
+    },
+    "C05_rev": {
+      "conversationId": "fd3dcec83182de7b9fdcf968d09ec3bc",
+      "blindCode": "t42",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "clear",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "clip_2",
+          "materiality": "clip_2",
+          "visual_poise": "tie"
+        },
+        "clip_1_observed": "A ribbed silk-like dome is poked by a light point at left, forms a fold that travels across to the right by 00:05, then settles into small ripples and near-stillness by 00:08\u201300:11.",
+        "clip_2_observed": "A softly glowing ribbed membrane is struck at left, throws up a tall bright crest at 00:02\u201300:04 that propagates rightward, then keeps rolling with large undulations and shape changes through 00:11.",
+        "rationale": "Clip_2 shows stronger visceral propagation, with a dramatic crest and sustained large deformations through the end, while clip_1 damps to a nearly static dome after about 00:07. Clip_2's luminous, layered membrane also reads as more tactile than clip_1's thinner, dimmer line mesh; both are well framed and centered."
+      }
+    },
+    "C06_fwd": {
+      "conversationId": "f5beafa940ecb279898655ff10bbecee",
+      "blindCode": "t04",
+      "verdict": {
+        "winner": "clip_1",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "tie",
+          "materiality": "clip_1",
+          "visual_poise": "clip_1"
+        },
+        "clip_1_observed": "A random dot cloud collapses into a soft glowing blob, then folds into curling, vortex-like ink/fluid forms that keep reorganizing through 00:11 within a round, centered frame.",
+        "clip_2_observed": "A random field of line segments organizes into flowing vortex and streamline patterns that keep shifting through 00:11, constrained to a square grid with a visible boundary.",
+        "rationale": "Clip_1 reads as a more tactile, luminous fluid-like substance with varying dot density and a balanced round framing, while clip_2 reads as a grid of line primitives with box-edge clutter. Clip_2 has stronger visible flow-field causality, but clip_1's materiality and poise edge it out."
+      }
+    },
+    "C06_rev": {
+      "conversationId": "499bb31330506a9e5430c99cbdfc6456",
+      "blindCode": "t18",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "tie",
+          "materiality": "clip_2",
+          "visual_poise": "clip_2"
+        },
+        "clip_1_observed": "A grid of random needles quickly organizes into swirling, vortex-like flow patterns that keep shifting across the whole frame through 00:11, with sparse dim needles in the gaps.",
+        "clip_2_observed": "A noisy dot cloud condenses into a dense central mass that folds, curls and splits into hooks and spirals, and keeps reshaping until 00:11.",
+        "rationale": "Clip 2's varying dot size and density read as a cohesive, flowing, membrane-like body with real mass and a centered, balanced composition. Clip 1 has coherent flow but reads as bare line primitives with a boxy grid edge and busy clutter, and both stay alive for the full 12 seconds."
+      }
+    },
+    "C07_fwd": {
+      "conversationId": "f0b6ea620cccfc7e694fc2f98b4e4c2a",
+      "blindCode": "t23",
+      "verdict": {
+        "winner": "clip_1",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "clip_2",
+          "materiality": "clip_1",
+          "visual_poise": "clip_1"
+        },
+        "clip_1_observed": "Scattered light dashes quickly gather into glowing silky ribbon streams that by 00:04 collapse into one dominant diagonal band with fading trails, sweeping across the frame until 00:11.",
+        "clip_2_observed": "Randomly oriented black dart boids on cream flock into several dense swirling and rotating polarized clusters that merge, split and drift around the frame throughout all 12 seconds.",
+        "rationale": "Clip_1 reads as luminous, silky light with graceful trails and a bold composition, though it converges into one repetitive band and leaves much of the frame empty. Clip_2 shows richer sustained collective flocking, but its bare black dart primitives and sparse empty space feel less material, so clip_1 wins narrowly on craft."
+      }
+    },
+    "C07_rev": {
+      "conversationId": "87dee56c699b80414f3df818481aa706",
+      "blindCode": "t03",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "clip_1",
+          "materiality": "clip_2",
+          "visual_poise": "clip_1"
+        },
+        "clip_1_observed": "Scattered small black dart agents on cream quickly gather into flocking clusters that swirl, split and reform around the frame through 00:11, staying lively but as bare primitives.",
+        "clip_2_observed": "Pale rods on dark ground sweep into glowing luminous comet-like streams that bend and merge by 00:03, then consolidate into one dominant diagonal ribbon with faint murky residual trails and hard diagonal edges.",
+        "rationale": "Clip 2 reads as luminous silk or bioluminescent flow with strong felt momentum and curving collective streaming, which gives it a slight edge in physical sensation and materiality. Clip 1 holds up better on sustained variety and clean framing, but its bare dart glyphs feel less tactile, so the win is only slight."
+      }
+    },
+    "C08_fwd": {
+      "conversationId": "7279a946a1904857e096e252182878bf",
+      "blindCode": "t07",
+      "verdict": {
+        "winner": "clip_1",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "clip_1",
+          "temporal_arc": "clip_2",
+          "materiality": "clip_1",
+          "visual_poise": "clip_1"
+        },
+        "clip_1_observed": "A noisy ring of line spikes quickly organizes into a rotating, silky ribbon-like lattice with a clean central hole and sweeping fan-folds that keep shifting through 00:11.",
+        "clip_2_observed": "A similar spiky ring slowly smooths into a fanned, ruffled membrane with a lumpy hole, staying noisy longer and ending as a rounder, softer ring.",
+        "rationale": "Clip_1 develops coherent, silk-like folded ribbons with crisp tension and strong rotational causality sooner, reading as more tactile and elegant. Clip_2 has a longer noise-to-order arc but looks more cluttered and less defined through the middle, so the edge is slight."
+      }
+    },
+    "C08_rev": {
+      "conversationId": "82013e4b1b3708c9f2e06f2582755869",
+      "blindCode": "t26",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "clip_2",
+          "materiality": "clip_2",
+          "visual_poise": "clip_1"
+        },
+        "clip_1_observed": "A ring of line-segments starts as a messy spiky wreath and gradually organizes into a fanned, silk-like lobed ring that stays centered and slowly breathes through 00:11.",
+        "clip_2_observed": "The same wreath quickly resolves into sweeping ribbon-like swirling vanes with bright folds and strong twisting lobes that keep morphing and drifting across the frame to 00:11.",
+        "rationale": "Clip_2 shows more dramatic, sustained morphogenesis with silky ribbon folds and bright caustic edges, giving stronger felt physics, evolution and material feel. Clip_1 is more centered and stable (better poise) but its shape changes less and stays more uniformly fan-hatched."
+      }
+    },
+    "C09_fwd": {
+      "conversationId": "c8f9726303f225ceb5879724fb8e2dc4",
+      "blindCode": "t37",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "clear",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "tie",
+          "materiality": "clip_2",
+          "visual_poise": "clip_2"
+        },
+        "clip_1_observed": "Scattered short dashes in a square converge by 00:03 into a banded loop that wobbles and breathes through 00:09, then disperses back to scatter at 00:10-00:11.",
+        "clip_2_observed": "A bristling ring of long strokes twists into a smooth silk-like fan of ruled lines around a hole, continuously writhing and rotating through 00:11 with no dead moments.",
+        "rationale": "Clip_2 keeps a coherent, continuously deforming silky ruled surface that reads as fabric under torque, while clip_1 relies on thin dashes with a scatter-to-loop-to-scatter cycle that feels more like a mechanical morph. Clip_1 has a nice full arc, which keeps temporal_arc even, but clip_2 has better materiality, causality and framing."
+      }
+    },
+    "C09_rev": {
+      "conversationId": "f802a17eee48b333d8d9d35c97e884e4",
+      "blindCode": "t36",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "clip_2",
+          "materiality": "clip_1",
+          "visual_poise": "clip_1"
+        },
+        "clip_1_observed": "A ring of scattered black spokes at 00:00 quickly twists into a silk-like ruled fan around a hollow core, then keeps swirling and morphing with a similar form through 00:11.",
+        "clip_2_observed": "Scattered short strokes in a square at 00:00-00:02 snap into a layered, tilted looping ribbon that breathes between 00:03 and 00:09, then dissolves back into scatter by 00:10-00:11.",
+        "rationale": "Clip 2 shows a full tension-and-release arc of self-organization and dissolution, which reads as collective morphogenesis, while clip 1 settles into one repeating swirl after about 00:04. Clip 1 has the better silk-like material and fuller framing, but that doesn't outweigh clip 2's stronger causal and temporal drama."
+      }
+    },
+    "C10_fwd": {
+      "conversationId": "cfc56f8a80dd0271ef27ca2d643aedef",
+      "blindCode": "t11",
+      "verdict": {
+        "winner": "clip_1",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "clip_1",
+          "temporal_arc": "clip_1",
+          "materiality": "clip_1",
+          "visual_poise": "tie"
+        },
+        "clip_1_observed": "A glowing dot pokes a fine-lined silk-like dome at 00:01-00:02, a fold propagates across it and sloshes back and forth through 00:07, then it settles into gentle residual undulation.",
+        "clip_2_observed": "A flat black line-sheet is excited at both ends, swells through travelling bulges into a large leaf-like shape by 00:04-00:07, then freezes into a nearly static form from 00:08 to 00:11.",
+        "rationale": "Clip 1 shows localized impact, propagating folds and rebound on a luminous membrane-like surface, and keeps subtly moving to the end. Clip 2 has a dramatic inflation but reads as harsher black hairlines and stalls static for the last four seconds."
+      }
+    },
+    "C10_rev": {
+      "conversationId": "62bfb8bf653a512561bb74ae192f1f27",
+      "blindCode": "t34",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "tie",
+          "materiality": "clip_2",
+          "visual_poise": "clip_2"
+        },
+        "clip_1_observed": "A flat black-line sheet is plucked at 00:01-00:03, balloons into a large leaf-like fan by 00:04, wobbles at 00:06-00:07, then settles into a static, unchanging shape from 00:08 to 00:11.",
+        "clip_2_observed": "A glowing probe strikes the left edge of a 3D ribbed membrane at 00:01, a fold propagates across it from 00:02 to 00:07, and it keeps rippling with lower amplitude through 00:11.",
+        "rationale": "Clip_2 shows a clear impulse with a propagating wave, a membrane-like surface with luminous depth, and a balanced frame that stays alive to the end. Clip_1 has a strong morphogenesis burst but looks like flat black line-art and freezes after 00:08, so clip_2 is only slightly ahead."
+      }
+    },
+    "C11_fwd": {
+      "conversationId": "8143d0ef3e2cf85ee8411b7ec9bf9a62",
+      "blindCode": "t20",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "clip_2",
+          "materiality": "clip_1",
+          "visual_poise": "clip_2"
+        },
+        "clip_1_observed": "A dark ball drops in repeatedly and sweeps across a static tan ribbed leaf form, recoloring it blue left-to-right until fully blue and motionless by 00:11.",
+        "clip_2_observed": "A flat line of black strokes sends two waves that collide and inflate into a large leaf-shaped membrane with a ripple around 00:06-00:07, then settles into a static shape from about 00:08.",
+        "rationale": "Clip_2 shows genuine wave propagation, nonlinear collision and morphogenesis that fills the frame, while clip_1's ball-driven color sweep reads as a mechanical wipe on an unchanging shape. Clip_1 has warmer, more tactile ink-like materiality, but clip_2's stronger felt physics and framing give it a slight edge despite both freezing late."
+      }
+    },
+    "C11_rev": {
+      "conversationId": "5c28d4609b9510ef70df0bcaff7c3647",
+      "blindCode": "t13",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "clip_1",
+          "materiality": "clip_2",
+          "visual_poise": "clip_2"
+        },
+        "clip_1_observed": "A flat black line-ribbon erupts via traveling waves into a large leaf-shaped fan of vertical strokes by 00:04, wobbles at 00:06-00:07, then settles into a static form for 00:08-00:11.",
+        "clip_2_observed": "A dark droplet falls onto a tan ribbed feather/shell form, dyes it blue as a front sweeps across, a second drop arrives, and the form is fully inked by 00:10-00:11.",
+        "rationale": "Clip_2 shows clear cause and effect (drops, ink front spreading) with a two-tone palette and tactile layered ridges, in a balanced frame. Clip_1 has the more dramatic early growth, but it freezes into a stiff black-line fan for the last four seconds."
+      }
+    },
+    "C12_fwd": {
+      "conversationId": "33a7feded462f3faf9a1df4e3c1df6db",
+      "blindCode": "t08",
+      "verdict": {
+        "winner": "clip_1",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "clip_1",
+          "temporal_arc": "clip_1",
+          "materiality": "clip_1",
+          "visual_poise": "clip_1"
+        },
+        "clip_1_observed": "A noisy dot cloud condenses into a glowing halftone sheet that folds and curls into spiral/hook structures, continuously reshaping through 00:11 within a centered round form.",
+        "clip_2_observed": "Scattered dark arrow-like boids flock into aligned swarms that stream and drift to the frame edges, repeatedly splitting and merging across the beige field.",
+        "rationale": "Clip_1 shows continuous morphogenesis with fluid, membrane-like folding and a centered, balanced composition, whereas clip_2 reads as bare geometric primitives with swarms that often leave the frame edges and leave large empty areas. Clip_2's flocking is coherent and alive, so the preference is only slight."
+      }
+    },
+    "C12_rev": {
+      "conversationId": "283402ef3a36938a9fcba446702bee6d",
+      "blindCode": "t09",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "clip_2",
+          "materiality": "clip_2",
+          "visual_poise": "clip_2"
+        },
+        "clip_1_observed": "Scattered dark arrow-like boids on cream quickly flock into aligned swarms that drift, split and re-merge around the frame edges through 00:11.",
+        "clip_2_observed": "A noisy dot cloud condenses into a halftone-like luminous mass that folds into curling, roll-up vortex shapes which keep reshaping and rotating until 00:11.",
+        "rationale": "Clip_2 shows continuous nonlinear morphogenesis with swirling curls and a glowing, fluid-like density, and it stays centered. Clip_1 has convincing flocking but reads as bare geometric primitives, with groups often pushed to the frame edges and cut off, so it feels less tactile and less balanced; the halftone dots in clip_2 are a mild clutter risk, so the margin is slight."
+      }
+    }
+  }
+}

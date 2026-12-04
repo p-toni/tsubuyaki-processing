@@ -1,0 +1,406 @@
+{
+  "schema": "modern-ladder-cross-family-v1",
+  "family": "claude",
+  "modelSpec": "built-in claude-sonnet-5-5-medium (10 isolated blind swarm worker threads, max 4 concurrent)",
+  "mediaFormat": {
+    "type": "12-frame-1fps-timestamped-jpeg-contact-strip",
+    "sampling": "Exact 1 fps frame indices 0, 60, 120, ..., 660 (00:00..00:11)",
+    "layout": "4x3 grid of 300x300 frames with 24px 00:00..00:11 header bars (1240x1004 JPEG q=95)"
+  },
+  "recordedAt": "2026-12-04T19:39:27Z",
+  "clipsSha256": {
+    "opalia": "ab22e4af5bdd89a668bb6d945cc54348fa3fcfecd821088a0fa835425faea307",
+    "opalia_ctrl": "d124db6936dfc3a9bb68e61e3945f24b90f603e8121faa33b09ab1209d290bd0",
+    "pelagia": "ccbf57363eb0fd8f20a3e9fe94c41f67af6bf3ecd0db9a4d98df2272b33886b3",
+    "physarum": "6a5d56d753853b4d426b9b3162fda364024c2358a8fbd6702c9278a63e456a50",
+    "suminagashi": "6208f9a4315246163896e838c10eb49d43990cd70d704e750a01c948aaf04eab"
+  },
+  "summary": {
+    "totalPairs": 5,
+    "claudeConsistentPairs": 2,
+    "claudeHardOrderFlips": 3,
+    "claudePositionCounts": {
+      "clip_1": 2,
+      "clip_2": 8,
+      "tie": 0
+    },
+    "crossFamilyExactAgreementRate": 0.2,
+    "crossFamilyExactAgreements": 1,
+    "crossFamilyDecisiveAgreements": 1,
+    "crossFamilyDecisiveConflicts": 0
+  },
+  "pairs": [
+    {
+      "id": "M01",
+      "clipX": "opalia",
+      "clipY": "opalia_ctrl",
+      "label": "Opalia intact vs severed-affinity control",
+      "claude": {
+        "fwdRaw": "clip_1",
+        "fwdConfidence": "clear",
+        "fwdCanonical": "X",
+        "revRaw": "clip_2",
+        "revConfidence": "clear",
+        "revCanonical": "X",
+        "swapStatus": "consistent_win",
+        "canonicalWinner": "X",
+        "winnerName": "opalia",
+        "strength": "clear",
+        "canonicalAxes": {
+          "felt_physics": "opalia",
+          "temporal_arc": "opalia",
+          "materiality": "opalia",
+          "visual_poise": "opalia"
+        }
+      },
+      "gemini": {
+        "source": "experiments/flow-lenia-v1/result.json (causal_intact_vs_severed_affinity_control)",
+        "fwdCanonical": "X",
+        "fwdConfidence": "clear",
+        "revCanonical": "X",
+        "revConfidence": "clear",
+        "swapStatus": "consistent_win",
+        "canonicalWinner": "X",
+        "winnerName": "opalia",
+        "strength": "clear"
+      },
+      "crossFamilyJury": {
+        "winner": "X",
+        "winnerName": "opalia",
+        "status": "consensus_win"
+      }
+    },
+    {
+      "id": "M02",
+      "clipX": "opalia",
+      "clipY": "pelagia",
+      "label": "Opalia vs Pelagia",
+      "claude": {
+        "fwdRaw": "clip_2",
+        "fwdConfidence": "slight",
+        "fwdCanonical": "Y",
+        "revRaw": "clip_2",
+        "revConfidence": "slight",
+        "revCanonical": "X",
+        "swapStatus": "hard_order_flip",
+        "canonicalWinner": "tie",
+        "winnerName": "tie",
+        "strength": "conflict",
+        "canonicalAxes": {
+          "felt_physics": "opalia",
+          "temporal_arc": "pelagia",
+          "materiality": "pelagia",
+          "visual_poise": "opalia"
+        }
+      },
+      "gemini": {
+        "source": "experiments/flow-lenia-v1/result.json (benchmark_opalia_vs_pelagia)",
+        "fwdCanonical": "X",
+        "fwdConfidence": "clear",
+        "revCanonical": "X",
+        "revConfidence": "slight",
+        "swapStatus": "consistent_win",
+        "canonicalWinner": "X",
+        "winnerName": "opalia",
+        "strength": "slight"
+      },
+      "crossFamilyJury": {
+        "winner": "tie",
+        "winnerName": "tie",
+        "status": "split_or_uncertain"
+      }
+    },
+    {
+      "id": "M03",
+      "clipX": "opalia",
+      "clipY": "physarum",
+      "label": "Opalia vs Physarum",
+      "claude": {
+        "fwdRaw": "clip_2",
+        "fwdConfidence": "slight",
+        "fwdCanonical": "Y",
+        "revRaw": "clip_2",
+        "revConfidence": "slight",
+        "revCanonical": "X",
+        "swapStatus": "hard_order_flip",
+        "canonicalWinner": "tie",
+        "winnerName": "tie",
+        "strength": "conflict",
+        "canonicalAxes": {
+          "felt_physics": "split (physarum / tie)",
+          "temporal_arc": "opalia",
+          "materiality": "physarum",
+          "visual_poise": "opalia"
+        }
+      },
+      "gemini": {
+        "source": "experiments/flow-lenia-v1/result.json (benchmark_opalia_vs_physarum)",
+        "fwdCanonical": "X",
+        "fwdConfidence": "slight",
+        "revCanonical": "X",
+        "revConfidence": "clear",
+        "swapStatus": "consistent_win",
+        "canonicalWinner": "X",
+        "winnerName": "opalia",
+        "strength": "slight"
+      },
+      "crossFamilyJury": {
+        "winner": "tie",
+        "winnerName": "tie",
+        "status": "split_or_uncertain"
+      }
+    },
+    {
+      "id": "M04",
+      "clipX": "physarum",
+      "clipY": "pelagia",
+      "label": "Physarum vs Pelagia",
+      "claude": {
+        "fwdRaw": "clip_2",
+        "fwdConfidence": "slight",
+        "fwdCanonical": "Y",
+        "revRaw": "clip_1",
+        "revConfidence": "slight",
+        "revCanonical": "Y",
+        "swapStatus": "consistent_win",
+        "canonicalWinner": "Y",
+        "winnerName": "pelagia",
+        "strength": "slight",
+        "canonicalAxes": {
+          "felt_physics": "split (tie / physarum)",
+          "temporal_arc": "pelagia",
+          "materiality": "split (pelagia / tie)",
+          "visual_poise": "physarum"
+        }
+      },
+      "gemini": {
+        "source": "experiments/physarum-plasmodium-v1/result.json (benchmark_physarum_vs_pelagia)",
+        "fwdCanonical": "X",
+        "fwdConfidence": "clear",
+        "revCanonical": "Y",
+        "revConfidence": "slight",
+        "swapStatus": "hard_order_flip",
+        "canonicalWinner": "tie",
+        "winnerName": "tie",
+        "strength": "conflict"
+      },
+      "crossFamilyJury": {
+        "winner": "tie",
+        "winnerName": "tie",
+        "status": "split_or_uncertain"
+      }
+    },
+    {
+      "id": "M05",
+      "clipX": "opalia",
+      "clipY": "suminagashi",
+      "label": "Opalia vs Suminagashi",
+      "claude": {
+        "fwdRaw": "clip_2",
+        "fwdConfidence": "clear",
+        "fwdCanonical": "Y",
+        "revRaw": "clip_2",
+        "revConfidence": "clear",
+        "revCanonical": "X",
+        "swapStatus": "hard_order_flip",
+        "canonicalWinner": "tie",
+        "winnerName": "tie",
+        "strength": "conflict",
+        "canonicalAxes": {
+          "felt_physics": "split (suminagashi / opalia)",
+          "temporal_arc": "split (suminagashi / tie)",
+          "materiality": "split (suminagashi / opalia)",
+          "visual_poise": "opalia"
+        }
+      },
+      "gemini": {
+        "source": "experiments/flow-lenia-v1/result.json (benchmark_opalia_vs_suminagashi)",
+        "fwdCanonical": "Y",
+        "fwdConfidence": "clear",
+        "revCanonical": "Y",
+        "revConfidence": "clear",
+        "swapStatus": "consistent_win",
+        "canonicalWinner": "Y",
+        "winnerName": "suminagashi",
+        "strength": "clear"
+      },
+      "crossFamilyJury": {
+        "winner": "tie",
+        "winnerName": "tie",
+        "status": "split_or_uncertain"
+      }
+    }
+  ],
+  "trials": {
+    "M01_fwd": {
+      "conversationId": "b70541670a7999dc0f36b2f9546899b1",
+      "blindCode": "m07",
+      "verdict": {
+        "winner": "clip_1",
+        "confidence": "clear",
+        "axes": {
+          "felt_physics": "clip_1",
+          "temporal_arc": "clip_1",
+          "materiality": "clip_1",
+          "visual_poise": "clip_1"
+        },
+        "clip_1_observed": "Five bright seeds at 00:00 bloom into glowing cyan-and-amber ring-like soliton structures that merge, split, and keep drifting, stretching and reconnecting through 00:11.",
+        "clip_2_observed": "Five bright seeds at 00:00 blur out and dissipate by about 00:03, leaving an empty, nearly uniform dim disc for the rest of the clip through 00:11.",
+        "rationale": "Clip_1 sustains coherent, interacting, morphing luminous structures with rich membrane-like materiality across all 12 seconds. Clip_2 dies out within 3 seconds and stays blank, so it has no felt physics or temporal arc."
+      }
+    },
+    "M01_rev": {
+      "conversationId": "041ad61c48bcf4dbfd38c184aab9b6e7",
+      "blindCode": "m08",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "clear",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "clip_2",
+          "materiality": "clip_2",
+          "visual_poise": "clip_2"
+        },
+        "clip_1_observed": "Five bright glowing blobs in a circular dish blur and dissolve into a featureless dark teal haze by about 00:04, and nothing happens for the remaining seven seconds.",
+        "clip_2_observed": "Five glowing seeds grow into ringed, bioluminescent cyan and amber structures that merge, separate, and keep deforming, bridging and rotating through 00:11.",
+        "rationale": "Clip_2 shows sustained nonlinear morphogenesis with interacting, merging and splitting structures, and it has a rich translucent luminous look. Clip_1 dies out within about 4 seconds into an empty, murky dish, so it loses on every axis."
+      }
+    },
+    "M02_fwd": {
+      "conversationId": "16bd715310bf2d0274eecdb021741923",
+      "blindCode": "m06",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "clip_1",
+          "temporal_arc": "clip_2",
+          "materiality": "clip_2",
+          "visual_poise": "clip_1"
+        },
+        "clip_1_observed": "Five glowing seeds burst into cyan/amber ringed reaction-diffusion blobs that merge and split, but two blobs settle into near-static rings at lower left while the upper cluster keeps writhing.",
+        "clip_2_observed": "A translucent bioluminescent jellyfish pulses and tumbles across a dark water column, shedding vortex rings and drifting plankton specks throughout the full 12 seconds.",
+        "rationale": "Clip_1 shows stronger emergent morphogenesis and tidy framing, but about half the field freezes after 00:04, so its arc flattens. Clip_2 stays alive the whole time with convincing membrane, tentacle and wake materiality, though the body is more of a rigid object, which gives it only a slight edge."
+      }
+    },
+    "M02_rev": {
+      "conversationId": "8d426cdb71c636376e0acf110bcd3aee",
+      "blindCode": "m04",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "clip_1",
+          "materiality": "clip_1",
+          "visual_poise": "clip_2"
+        },
+        "clip_1_observed": "A bioluminescent jellyfish with trailing tentacles pulses and swims across a dark water field, turning from upright to sideways to curled while drifting particles and faint vortex rings appear around it.",
+        "clip_2_observed": "Five glowing seeds burst into self-organizing cyan-and-amber ring solitons inside a circular dish, then split into two small stable cells and one large cluster that keeps merging, stretching and reshaping through 00:11.",
+        "rationale": "Clip_2 shows genuinely emergent morphogenesis, with nonlinear splitting, merging and collective organization inside a balanced, contained frame. Clip_1 is more continuously alive and tactile as a translucent jellyfish, but it reads as a depicted creature rather than emergent physics, so the edge to clip_2 is slight."
+      }
+    },
+    "M03_fwd": {
+      "conversationId": "9d9ef54bafff16ad3e822702a6871a10",
+      "blindCode": "m02",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "clip_1",
+          "materiality": "clip_2",
+          "visual_poise": "clip_1"
+        },
+        "clip_1_observed": "Five glowing seeds burst into teal-and-amber ringed blobs that separate into two small settled rings and one larger, writhing, merging/stretching cluster that keeps deforming through 00:11.",
+        "clip_2_observed": "A small amber colony grows radial veins, then expands into a branching glowing slime-mold network that fills the whole dish by about 00:08 and mostly freezes in structure afterward.",
+        "rationale": "Clip 2 shows vivid morphogenesis with veins that propagate, reach food and reorganize, and its luminous filaments read as bioluminescent matter, giving stronger felt physics and materiality. Clip 1 stays more balanced and keeps moving to the end, but two of its three blobs go quiet early and the motion is modest, so clip 2 wins only slightly."
+      }
+    },
+    "M03_rev": {
+      "conversationId": "59e6ca8422bc7b68406db705051986cf",
+      "blindCode": "m05",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "tie",
+          "temporal_arc": "clip_2",
+          "materiality": "clip_1",
+          "visual_poise": "clip_2"
+        },
+        "clip_1_observed": "A golden vein network sprouts from a small seed, spreads into branching tubes and fills the whole dish by about 00:08, then barely changes through 00:11.",
+        "clip_2_observed": "Five glowing points condense into teal-and-amber ring-like solitons that drift, merge, split and re-form through 00:11, with two small ones orbiting in place while a larger one keeps reshaping.",
+        "rationale": "Clip_2 keeps evolving with real interaction (merging, pinching, reforming) through the final frame, and it stays well framed and clean. Clip_1 has the richer luminous, vein-like material and a strong morphogenesis build, but it saturates the dish and goes nearly static over the last three seconds, so clip_2 wins narrowly."
+      }
+    },
+    "M04_fwd": {
+      "conversationId": "961e2a7cd356860712b29c682859533c",
+      "blindCode": "m09",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "tie",
+          "temporal_arc": "clip_2",
+          "materiality": "clip_2",
+          "visual_poise": "clip_1"
+        },
+        "clip_1_observed": "A glowing amber slime-mold network blooms from a small seed, branches into veined channels toward food bits and fills the circular dish by 00:08, then looks nearly frozen through 00:11.",
+        "clip_2_observed": "A translucent jellyfish pulses and tumbles through dark water with trailing tentacles, shedding vortex rings and drifting plankton, and keeps moving through 00:11.",
+        "rationale": "Clip_2 stays alive for all 12 seconds, and its bell, tentacles, vortex rings and bioluminescent particles read as tactile fluid and light. Clip_1 has strong morphogenesis and a more balanced frame, but its growth saturates and stalls in the last three seconds, so clip_2 wins only slightly."
+      }
+    },
+    "M04_rev": {
+      "conversationId": "9c1ffd4d7b420a0ba7acd9e53a510c63",
+      "blindCode": "m03",
+      "verdict": {
+        "winner": "clip_1",
+        "confidence": "slight",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "clip_1",
+          "materiality": "tie",
+          "visual_poise": "clip_2"
+        },
+        "clip_1_observed": "A glowing jellyfish pulses and swims across a dark water column, turning and curling its tentacles with vortex rings and drifting plankton throughout 00:00-00:11.",
+        "clip_2_observed": "A golden slime-mold network grows from a seed, branching and fusing into a vein web that fills the circular dish by about 00:08, then largely freezes through 00:11.",
+        "rationale": "Clip_2 shows striking emergent morphogenesis and is well framed, but its last ~3 seconds are almost static. Clip_1 stays alive for all 12 seconds with convincing bioluminescent translucency and propulsion, which gives it a slight edge overall."
+      }
+    },
+    "M05_fwd": {
+      "conversationId": "48146d46abe57817bc64643e062735f5",
+      "blindCode": "m01",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "clear",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "clip_2",
+          "materiality": "clip_2",
+          "visual_poise": "clip_1"
+        },
+        "clip_1_observed": "Five glowing seeds burst into luminous cyan-and-amber ring structures that merge into one active cluster while two smaller blobs settle into near-static rotating rings for most of the clip.",
+        "clip_2_observed": "Concentric ink rings are stretched, folded and rolled into ever finer marbled vortices that keep evolving through 00:11, though the disc looks clipped and shifted toward the left and top edges.",
+        "rationale": "Clip_2 reads as real ink in fluid with continuous shear, folding and vortex roll-up, and it keeps developing to the end. Clip_1 is pretty and well framed, but two of its three bodies freeze early and the motion reads as sparse blobs, so clip_2 wins despite its edge clipping and fine striping."
+      }
+    },
+    "M05_rev": {
+      "conversationId": "8448ba910b6a126d4daf67725d82277b",
+      "blindCode": "m10",
+      "verdict": {
+        "winner": "clip_2",
+        "confidence": "clear",
+        "axes": {
+          "felt_physics": "clip_2",
+          "temporal_arc": "tie",
+          "materiality": "clip_2",
+          "visual_poise": "clip_2"
+        },
+        "clip_1_observed": "Concentric ink rings are stirred into folds and then fine vortex swirls, with the pattern shearing leftward, the disc edge looking clipped, and the right side thinning into cream by 00:11.",
+        "clip_2_observed": "Five glowing seeds condense into luminous cyan-and-amber ring organisms that drift, merge and stretch, while two small ones orbit stably and a larger one keeps reshaping through 00:11.",
+        "rationale": "Clip_2 reads as coherent, self-organizing bioluminescent bodies with distinct interactions, and it stays balanced and clean throughout. Clip_1 has beautiful ink marbling early, but it degrades into busy fine-scale swirl noise with a clipped disc edge and lopsided framing, and both clips stay alive for the full 12 seconds."
+      }
+    }
+  }
+}
