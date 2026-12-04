@@ -1,0 +1,310 @@
+{
+  "title": "Agar",
+  "briefCommit": "09f7ff3025a8b69f4ce245657563af5f8a4bcd24",
+  "selectionCommit": "38041d659a9294482f724283f0f6566dc31d9c02",
+  "selection": {
+    "readable": "v2.js",
+    "sha256": "e1bda185b916ce817baefb80bfa2b604181a01cf9a023727fbead11c226ca913",
+    "v1Grade": "C",
+    "v2Grade": "B",
+    "reviewer": "authoring agent",
+    "readableUsed": 2,
+    "compactUsed": 2,
+    "published": "attempt-2.txt"
+  },
+  "attempts": [
+    {
+      "source": "attempt-1.txt",
+      "sha256": "c37d1985a8210a6178a48c6d417c99d192fcb893e8828edeea6e5834e20ea9a1",
+      "rawCodePoints": 354,
+      "xWeightedCharacters": 358,
+      "fits280": false,
+      "ordinaryPlaybackMatchedFrames": [
+        1,
+        60,
+        210,
+        540,
+        690
+      ]
+    },
+    {
+      "source": "attempt-2.txt",
+      "sha256": "182813f45e930ee8e1be8d2f54a6c32146e9628925f99be84dd6066eb2cb6964",
+      "rawCodePoints": 276,
+      "xWeightedCharacters": 280,
+      "fits280": true,
+      "ordinaryPlaybackMatchedFrames": [
+        1,
+        60,
+        210,
+        540,
+        690
+      ]
+    }
+  ],
+  "runtime": {
+    "p5": "p5.js 1.11.3",
+    "p5Sha256": "af51e6211e061b5ae463fbc5c3c1c272e5ca67fa560ed3513fde17325d837506",
+    "chromium": "158.0.8127.36",
+    "fullRenders": [
+      "v1",
+      "v2",
+      "compact1",
+      "compact2",
+      "control"
+    ],
+    "framesPerRender": 720,
+    "errors": []
+  },
+  "spiralControl": {
+    "frames": 720,
+    "lattice": [
+      32,
+      32
+    ],
+    "attempt1": {
+      "matchedPositiveCirclesVsReadable": 567360,
+      "maxCircleErrorVsReadablePx": 0,
+      "selectedFrames": [
+        {
+          "frame": 1,
+          "full2D": {
+            "horizontalCoherence": -0.0005489956248983529,
+            "verticalCoherence": 0.0007166422065145692,
+            "vortices": 212
+          },
+          "verticalSevered": {
+            "horizontalCoherence": -0.0005489956248983529,
+            "verticalCoherence": 0.0007166422065145692,
+            "vortices": 212
+          }
+        },
+        {
+          "frame": 60,
+          "full2D": {
+            "horizontalCoherence": 0.8906434238107377,
+            "verticalCoherence": 0.8732166381818037,
+            "vortices": 12
+          },
+          "verticalSevered": {
+            "horizontalCoherence": 0.9558569720714801,
+            "verticalCoherence": -0.06567435273556657,
+            "vortices": 36
+          }
+        },
+        {
+          "frame": 210,
+          "full2D": {
+            "horizontalCoherence": 0.8433678206802893,
+            "verticalCoherence": 0.8333414624165975,
+            "vortices": 11
+          },
+          "verticalSevered": {
+            "horizontalCoherence": 0.8835692594599522,
+            "verticalCoherence": -0.029644970453745582,
+            "vortices": 24
+          }
+        },
+        {
+          "frame": 360,
+          "full2D": {
+            "horizontalCoherence": 0.8098406378874138,
+            "verticalCoherence": 0.7954092884750382,
+            "vortices": 9
+          },
+          "verticalSevered": {
+            "horizontalCoherence": 0.8286398170134682,
+            "verticalCoherence": -0.04399257047843665,
+            "vortices": 20
+          }
+        },
+        {
+          "frame": 450,
+          "full2D": {
+            "horizontalCoherence": 0.8426469961535458,
+            "verticalCoherence": 0.8212705156003214,
+            "vortices": 7
+          },
+          "verticalSevered": {
+            "horizontalCoherence": 0.8225004382785106,
+            "verticalCoherence": -0.04971270531533286,
+            "vortices": 20
+          }
+        },
+        {
+          "frame": 540,
+          "full2D": {
+            "horizontalCoherence": 0.8536984929156923,
+            "verticalCoherence": 0.8661124987048436,
+            "vortices": 6
+          },
+          "verticalSevered": {
+            "horizontalCoherence": 0.8218159640495825,
+            "verticalCoherence": -0.05024212677241153,
+            "vortices": 20
+          }
+        },
+        {
+          "frame": 650,
+          "full2D": {
+            "horizontalCoherence": 0.8396606632046366,
+            "verticalCoherence": 0.8541950798784711,
+            "vortices": 6
+          },
+          "verticalSevered": {
+            "horizontalCoherence": 0.8217655506894843,
+            "verticalCoherence": -0.05027847995598855,
+            "vortices": 20
+          }
+        },
+        {
+          "frame": 720,
+          "full2D": {
+            "horizontalCoherence": 0.8371750773494316,
+            "verticalCoherence": 0.8389511497450579,
+            "vortices": 6
+          },
+          "verticalSevered": {
+            "horizontalCoherence": 0.8217639536199178,
+            "verticalCoherence": -0.05027881401731362,
+            "vortices": 20
+          }
+        }
+      ]
+    },
+    "attempt2": {
+      "selectedFrames": [
+        {
+          "frame": 1,
+          "full2D": {
+            "horizontalCoherence": 0.000055672149052279035,
+            "verticalCoherence": 0.001466853280710694,
+            "vortices": 288
+          },
+          "verticalSevered": {
+            "horizontalCoherence": 0.000055672149052279035,
+            "verticalCoherence": 0.001466853280710694,
+            "vortices": 288
+          }
+        },
+        {
+          "frame": 60,
+          "full2D": {
+            "horizontalCoherence": 0.8132048123281548,
+            "verticalCoherence": 0.8239789530907172,
+            "vortices": 24
+          },
+          "verticalSevered": {
+            "horizontalCoherence": 0.9721642562224047,
+            "verticalCoherence": -0.06898843410563767,
+            "vortices": 67
+          }
+        },
+        {
+          "frame": 210,
+          "full2D": {
+            "horizontalCoherence": 0.8303219876707035,
+            "verticalCoherence": 0.8271604378760083,
+            "vortices": 15
+          },
+          "verticalSevered": {
+            "horizontalCoherence": 0.9951895921117464,
+            "verticalCoherence": -0.2254326826750833,
+            "vortices": 12
+          }
+        },
+        {
+          "frame": 360,
+          "full2D": {
+            "horizontalCoherence": 0.8400422658512393,
+            "verticalCoherence": 0.8341433512145956,
+            "vortices": 12
+          },
+          "verticalSevered": {
+            "horizontalCoherence": 0.9961774867495247,
+            "verticalCoherence": -0.2369354659859646,
+            "vortices": 11
+          }
+        },
+        {
+          "frame": 450,
+          "full2D": {
+            "horizontalCoherence": 0.8161015660786235,
+            "verticalCoherence": 0.8236138874301593,
+            "vortices": 14
+          },
+          "verticalSevered": {
+            "horizontalCoherence": 0.9963039627553173,
+            "verticalCoherence": -0.2406587483523848,
+            "vortices": 12
+          }
+        },
+        {
+          "frame": 540,
+          "full2D": {
+            "horizontalCoherence": 0.8299307052637482,
+            "verticalCoherence": 0.8536324378421343,
+            "vortices": 12
+          },
+          "verticalSevered": {
+            "horizontalCoherence": 0.9963870610795452,
+            "verticalCoherence": -0.24411784622378838,
+            "vortices": 12
+          }
+        },
+        {
+          "frame": 650,
+          "full2D": {
+            "horizontalCoherence": 0.8241514452348125,
+            "verticalCoherence": 0.8532176341627032,
+            "vortices": 13
+          },
+          "verticalSevered": {
+            "horizontalCoherence": 0.9964696204567626,
+            "verticalCoherence": -0.24809385190230002,
+            "vortices": 12
+          }
+        },
+        {
+          "frame": 720,
+          "full2D": {
+            "horizontalCoherence": 0.835025385713884,
+            "verticalCoherence": 0.85532811217169,
+            "vortices": 12
+          },
+          "verticalSevered": {
+            "horizontalCoherence": 0.996516194135161,
+            "verticalCoherence": -0.25047442606433656,
+            "vortices": 12
+          }
+        }
+      ]
+    }
+  },
+  "controlSourceSha256": "aa7c9909b24bf6b5f2dab4518cb79543aa06017f3603cd998dc2a5a608840fa9",
+  "raster": {
+    "framesCompared": 720,
+    "darkMatchesReadable": 720,
+    "bubblesMatchesReadable": 0,
+    "bubblesMatchesVerticalControl": 1,
+    "firstDifferingFrameAgainstControl": 2,
+    "sequenceSha256": {
+      "v1": "22e8c15aeb7d1de23ef0f860404f2091ecc387969527b97b6eee8cc01704e8b1",
+      "v2": "a13e6e5d966dcf18de7e155f6480c886f64072a3162ee6b63bd560822ad28846",
+      "compact1": "a13e6e5d966dcf18de7e155f6480c886f64072a3162ee6b63bd560822ad28846",
+      "compact2": "fc4a7ebd96be6b0143e8c35e3e445939612508ff9da8441624fcfc565f610093",
+      "control": "a4f3a58b66596a234bf8358e60d56e775bc578d3def2c27c5b570bf791653267"
+    },
+    "sequenceMethod": "SHA-256 over the concatenated binary SHA-256 digests of PNG frames 1 through 720"
+  },
+  "video": {
+    "file": "agar.mp4",
+    "source": "attempt-2.txt",
+    "sha256": "bc8827273586bb640a4132fd6c76bf99f825649fbec432c3b22630a29bf03e88",
+    "width": 400,
+    "height": 400,
+    "frames": 720,
+    "fps": 60,
+    "seconds": 12
+  }
+}

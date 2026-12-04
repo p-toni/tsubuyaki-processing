@@ -1,0 +1,1 @@
+p=[];for(i=1024;i--;)p[i]=i*i*.7;draw=_=>{++i||(createCanvas(400,400),noStroke(),fill(236,224,198,92));background(11,15,20);S=sin;p=p.map((q,i)=>(x=i%32,y=i>>5,a=x-15.5,b=y-15.5,circle(45+x*10+4*cos(q),45+y*10+4*S(q),max(0,1-(a*a+b*b)/248)*(8+8*S(q))),f=k=>S(p[i+k]-q-.65),q+.05+.14*((x&&f(-1))+(x<31&&f(1))+(y&&f(-32))+(y<31&&f(32)))))}//#つぶやきProcessing
