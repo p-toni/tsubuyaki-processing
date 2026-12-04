@@ -1,0 +1,7 @@
+# Meeting pulses
+
+**Two touches at separate edges send disturbances into one resting form. Where they meet, the encounter changes what happens next in a way that neither touch produces alone.** The agent chooses the material, marks, and local coupling. Both disturbances must travel from their separate edges through local neighbor interaction rather than a shared clock, and their meeting must depart visibly from linear superposition. Aim for economy as well as craft so the essential mechanism stays compact. [Roadmap at the start of the study](https://github.com/p-toni/tsubuyaki-processing/blob/21cc27485d8e66af84bd2b32d430ef7a6f8ddb72/references/research-roadmap.md)
+
+Allow up to two readable sketches and two compact attempts. Choose from rendered motion before counting characters. A provisional B means a piece worth keeping for its visual qualities and adherence to the brief. An A means distinctive finished work. A clear mechanism alone earns at most C. The authoring agent supplies the grade.
+
+Review 720 consecutive frames at 400 × 400, encoded at 60 fps in p5.js 1.11.3. After visual selection is recorded, replay each touch alone and compare the combined animation against the linear sum of the two single-touch states (and against disabling only the nonlinear coupling term). Verify the complete compact sketch in ordinary p5 playback and against the readable frames. Aim for 280 characters including the hashtag and report both lengths.
