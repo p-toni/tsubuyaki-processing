@@ -6,11 +6,11 @@ Finished animations are concrete evidence of this capability. A successful disco
 
 Discovery means finding an original program whose behavior serves the brief. Work in p5.js and aim for 280 characters including the hashtag. Select the artwork from rendered motion, verify the compressed sketch, and report its raw and X-weighted lengths. A worthwhile longer sketch can succeed. Historical studies retain the delivery rules they registered.
 
-## Active priority — can one local disturbance travel through a body?
+## Active priority — can two local disturbances alter each other when they meet inside a compact body?
 
-**One touch at an edge sets a resting form in motion. The disturbance travels through it and fades.** Let the agent choose the material, the marks, and what carries the motion. Spiracle used a shared clock to coordinate its whole rim. This brief asks what a local event can do to the rest of a form.
+**Two touches at separate edges send disturbances into one resting form. Where they meet, the encounter changes what happens next in a way that neither touch produces alone.** Let the agent choose the material, marks, and local coupling. Mantle proved one local pulse can cross a resting body without a shared clock, but its linear coupling cost 874 weighted characters (714 monochrome). Look for a tighter, genuinely local nonlinear law where both touches matter and economy moves decisively back toward 280 characters.
 
-Allow up to two readable sketches and two compact attempts. Select from motion before counting. After selection, interrupt transmission at one interior location, replay the same touch, and compare the motion on either side. Record what reached the far side, what it looked like, and the cost of the version worth keeping.
+Allow up to two readable sketches and two compact attempts. Select from rendered motion before counting. After selection, replay each touch alone and compare the combined run against the linear sum of the two separate responses (and against disabling only the nonlinear interaction). Record how the meeting departs from linear superposition, what it looked like, and the exact length of the version worth keeping.
 
 ## Simplest autonomous baseline
 
@@ -100,6 +100,10 @@ In **Pearl and silk**, moving the pearl 40 pixels moved a 64-pixel-deep pocket t
 ## Completed case — many marks as one body
 
 **Spiracle** gathered 333 strokes into a breathing rim. Restoring the strokes' dispersed vertical positions preserved their vectors and broke the visible enclosure. At the chosen open frame the distance from canvas centre to the nearest stroke fell from 34.4 to 3.1 pixels. The 347-weighted-character version matched all 720 colour frames. The published 299-character ink version matched all 239,760 segments and changed the surface. The author graded the selected motion B. Local interactions between strokes remain an open question. [Animation, matched control, and sources](../experiments/breathing-form-v1/README.md)
+
+## Completed case — one local disturbance traveling through a body
+
+**Mantle** coupled 112 curved ribs strictly to their immediate neighbors. A single bead touch at the left edge launched a fold across the resting body, reaching a 31.0-pixel peak at the far tip on frame 299 before returning softly and subsiding to 17.4% of peak whole-body RMS by frame 720. Pinning one interior rib at the midpoint (`i = 56`) kept the first 143 rendered frames byte-identical, reflected the wave back into the near half, and held all 55 far-side ribs strictly at 0 pixels across all 720 frames. The faithful colour sketch used 874 weighted characters (720/720 PNGs); a monochrome halo-free variant matched all 2,016,000 vertices in 714 weighted characters. Both far exceeded 280 characters. The author graded the selected motion B. [Animation, interior-pin control, and sources](../experiments/local-disturbance-v1/README.md)
 
 ## Bottleneck discipline
 

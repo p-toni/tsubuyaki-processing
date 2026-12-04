@@ -1,0 +1,166 @@
+{
+  "title": "Mantle",
+  "briefCommit": "e0aa4f18213e738a8696662d9fea8b63cee71ed6",
+  "selectionCommit": "0d595063dd923af08f3259a8aff26c6fa3be3449",
+  "selection": {
+    "readable": "v2.js",
+    "sha256": "19366172c6bf9b06de01b962bc85668a514242e7afc2e29bef6d5d02be2f6781",
+    "v1Grade": "C",
+    "v2Grade": "B",
+    "reviewer": "authoring agent",
+    "readableUsed": 2,
+    "compactUsed": 2,
+    "published": "attempt-1.txt"
+  },
+  "attempts": [
+    {
+      "source": "attempt-1.txt",
+      "sha256": "a78580cd395ed194c7cad05a00c0fcf16e8635e312f049d3ff00e7748895fdd4",
+      "rawCodePoints": 870,
+      "xWeightedCharacters": 874,
+      "fits280": false,
+      "ordinaryPlaybackMatchedFrames": [
+        1,
+        64,
+        175,
+        300,
+        690
+      ]
+    },
+    {
+      "source": "attempt-2.txt",
+      "sha256": "02b359bbe830977c8141d12f6730c4161ead9ff967d7cf5a4a9c1be877ff68a2",
+      "rawCodePoints": 710,
+      "xWeightedCharacters": 714,
+      "fits280": false,
+      "ordinaryPlaybackMatchedFrames": [
+        1,
+        64,
+        175,
+        300,
+        690
+      ]
+    }
+  ],
+  "runtime": {
+    "p5": "p5.js 1.11.3",
+    "p5Sha256": "af51e6211e061b5ae463fbc5c3c1c272e5ca67fa560ed3513fde17325d837506",
+    "chromium": "158.0.8127.36",
+    "fullRenders": [
+      "v1",
+      "v2",
+      "compact1",
+      "compact2",
+      "control"
+    ],
+    "framesPerRender": 720,
+    "errors": []
+  },
+  "transmissionControl": {
+    "frames": 720,
+    "ribsPerFrame": 112,
+    "verticesPerRib": 25,
+    "matchedVertexCountPerCompactVersion": 2016000,
+    "maxVertexErrorAttempt1": 1.1368683772161603e-13,
+    "maxVertexErrorAttempt2": 1.1368683772161603e-13,
+    "maxStrokeErrorAttempt1": 0,
+    "restFramesBeforeContact": 41,
+    "interruptedRibIndex": 56,
+    "nearSideIndicesInclusive": [
+      0,
+      55
+    ],
+    "farSideIndicesInclusive": [
+      57,
+      111
+    ],
+    "peakDisplacementPx": {
+      "originalNear": 66.3337128848208,
+      "originalFar": 31.034468383666518,
+      "originalFarPeakFrame": 299,
+      "originalFarTip": 31.034468383666518,
+      "interruptedNear": 66.3337128848208,
+      "interruptedFar": 0
+    },
+    "rmsDisplacementPx": {
+      "originalNear": 12.296102906414209,
+      "originalFar": 7.017022985725964,
+      "interruptedNear": 14.061738201855785,
+      "interruptedFar": 0
+    },
+    "fadingRatioFinalOverPeakRms": 0.17406387401673307,
+    "peakFrameRmsPx": 22.430823117123975,
+    "finalFrameRmsPx": 3.9043959691506913,
+    "farSideMaxVertexMotionInControlPx": 0,
+    "selectedFrames": [
+      {
+        "frame": 64,
+        "originalNearMaxPx": 35.78534724887955,
+        "originalFarMaxPx": 0,
+        "interruptedNearMaxPx": 35.78534724887955,
+        "interruptedFarMaxPx": 0
+      },
+      {
+        "frame": 175,
+        "originalNearMaxPx": 34.46601231195487,
+        "originalFarMaxPx": 11.541924818058211,
+        "interruptedNearMaxPx": 34.18814200782708,
+        "interruptedFarMaxPx": 0
+      },
+      {
+        "frame": 270,
+        "originalNearMaxPx": 15.969708361075794,
+        "originalFarMaxPx": 18.746104885035983,
+        "interruptedNearMaxPx": 31.40728955523232,
+        "interruptedFarMaxPx": 0
+      },
+      {
+        "frame": 300,
+        "originalNearMaxPx": 10.813669959099762,
+        "originalFarMaxPx": 31.02812951352973,
+        "interruptedNearMaxPx": 33.939912841003476,
+        "interruptedFarMaxPx": 0
+      },
+      {
+        "frame": 375,
+        "originalNearMaxPx": 8.767458757884377,
+        "originalFarMaxPx": 15.948781124608006,
+        "interruptedNearMaxPx": 25.480706713670216,
+        "interruptedFarMaxPx": 0
+      },
+      {
+        "frame": 720,
+        "originalNearMaxPx": 5.711882516656268,
+        "originalFarMaxPx": 5.937889879504773,
+        "interruptedNearMaxPx": 8.889068683384798,
+        "interruptedFarMaxPx": 0
+      }
+    ]
+  },
+  "controlSourceSha256": "d1fbfafe9db50fccc29c1c6a1a554147886d720d1c97a54a01cb9507fbbc529d",
+  "raster": {
+    "framesCompared": 720,
+    "colourMatchesReadable": 720,
+    "monochromeMatchesReadable": 0,
+    "colourMatchesControl": 143,
+    "firstDifferingFrameAgainstControl": 144,
+    "sequenceSha256": {
+      "v1": "44c87319a9689774e67f72f6de16c35cc62b9c1d4e2fad6ff3b35b86cdb57c2a",
+      "v2": "3ced586348a9b255457211148e447977ecf6419544b8b0b5458058567f035146",
+      "compact1": "3ced586348a9b255457211148e447977ecf6419544b8b0b5458058567f035146",
+      "compact2": "c001361e1ad0f4bf8f246896e42b1b208b2396cccf7e6a59a7a737b15f731216",
+      "control": "e45cb334716fde0dd58ffc6b21369408fb1dd6663e4071b92aa1ebac149a27ce"
+    },
+    "sequenceMethod": "SHA-256 over the concatenated binary SHA-256 digests of PNG frames 1 through 720"
+  },
+  "video": {
+    "file": "mantle.mp4",
+    "source": "attempt-1.txt",
+    "sha256": "efe4bf8be24dd6e053306069123aa5d1be1b57d09289c807d3eb7206122b596b",
+    "width": 400,
+    "height": 400,
+    "frames": 720,
+    "fps": 60,
+    "seconds": 12
+  }
+}
