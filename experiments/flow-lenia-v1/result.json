@@ -1,0 +1,226 @@
+{
+  "study": "flow-lenia-v1",
+  "title": "Opalia",
+  "briefCommit": "a65e45d",
+  "selectionCommit": "49a045ca363b0fa9be32d3423163c5d8c5fbe25e",
+  "runtime": {
+    "p5Version": "1.11.3",
+    "canvas": [400, 400],
+    "fps": 60,
+    "horizonFrames": 720,
+    "horizonSec": 12
+  },
+  "budget": {
+    "readableUsed": 2,
+    "readableCap": 2,
+    "compactUsed": 1,
+    "compactCap": 2,
+    "strict280Cap": false,
+    "lengthPolicy": "280 as elegance benchmark; publish verified compact winner preserving exact mass-conserving Flow-Lenia autopoiesis, spectral incompressible fluid coupling, and native 400x400 C1-smooth wet-membrane optics without regression"
+  },
+  "sources": {
+    "brief": {
+      "file": "brief.md",
+      "sha256": "9f500f08d00d86433b225db3d23b42b364214e0e17589b4953ad63e93e30bb0c"
+    },
+    "selection": {
+      "file": "selection.md",
+      "sha256": "9d9631c2957c3048f9d565c65a6dc906ff877e26687c8b8c49be7ce37704e927"
+    },
+    "v1": {
+      "file": "v1.js",
+      "selected": false,
+      "sha256": "ec67089b9a43afec9be888355d69273a0a02becd68ade1c71255bb23735bdee8",
+      "sequenceSha256": "fbe91b5ff4300ed3ac1bd43788d888eca20439219001cc7492647891a5376c55",
+      "drawMsMedian": 29.7,
+      "drawMsMax": 298.9,
+      "errors": []
+    },
+    "v2": {
+      "file": "v2.js",
+      "selected": true,
+      "sha256": "9344fc9e12ffc6c9f3ce0789a491b3c7047bf4fcf4ebc8102c618aad456763ff",
+      "sequenceSha256": "2ea7a723b18c6690e91e1288c1c33ad82374f50ea528742117501f18bd398a3d",
+      "drawMsMedian": 39.8,
+      "drawMsMax": 342.3,
+      "errors": []
+    },
+    "attempt1": {
+      "file": "attempt-1.txt",
+      "published": true,
+      "sha256": "6737b7e4a297b14d810f668d5d2b57f49af85a18c506cc20ca9d712b318ccc90",
+      "rawCodePoints": 9256,
+      "xWeightedLength": 9260,
+      "fits280": false,
+      "sequenceSha256": "2ea7a723b18c6690e91e1288c1c33ad82374f50ea528742117501f18bd398a3d",
+      "byteIdenticalToV2Frames": 720,
+      "maxAErrCompact": 0,
+      "maxBErrCompact": 0,
+      "maxOmgErrCompact": 0,
+      "drawMsMedian": 72.0,
+      "drawMsMax": 437.3,
+      "drawMsNote": "Measured under parallel 3-process CPU load; isolated v2.js median draw was 39.8 ms",
+      "ordinaryPlaybackMatchedFrames": [1, 97, 193, 360, 540, 720],
+      "ordinaryPlaybackMismatchedFrames": [],
+      "errors": []
+    }
+  },
+  "artifacts": {
+    "mp4": {
+      "file": "opalia.mp4",
+      "sha256": "ab22e4af5bdd89a668bb6d945cc54348fa3fcfecd821088a0fa835425faea307"
+    },
+    "comparison": {
+      "file": "comparison.jpg",
+      "sha256": "34c1e45e64f98662f6daf64b0e68ddb2e9566d3ab8927c4744511a9308cf3de6"
+    },
+    "verifier": {
+      "file": "check-flow-lenia.mjs",
+      "sha256": "d8469e4bd782dbb5693da1c8356aaa91b999a74f1df1fd0882f41f198c593a70"
+    }
+  },
+  "continuumInvariants": {
+    "grid": [128, 128],
+    "dishRadiusPx": 183,
+    "basinRadiusCells": 54.5,
+    "substepsPerFrame": 2,
+    "reintegrationBoxHalfWidth": 0.78,
+    "frame1ControlByteIdentical": true,
+    "initMassA": 1239.114355241,
+    "initMassB": 407.715985713,
+    "maxRelMassAErrIntact": 0,
+    "maxRelMassBErrIntact": 0,
+    "maxRelMassAErrCtrl": 0,
+    "maxRelMassBErrCtrl": 0,
+    "maxInteriorFluidDivIntact": 1.388e-17,
+    "intact": {
+      "finalMaxA": 0.8109,
+      "finalMaxB": 0.7326,
+      "finalConcentration": 1.7644,
+      "finalMeanSpeedA": 0.1519,
+      "finalMeanSpeedB": 0.1819,
+      "peakFluidSpeed": 0.2732,
+      "finalFluidSpeed": 0.1894,
+      "finalVorticityRms": 0.04484
+    },
+    "severedAffinityControl": {
+      "sequenceSha256": "253b4a2f78b4a672a6be5a7ccbf331d946e8ac21ca7bf754e13b96aa8cca610f",
+      "finalMaxA": 0.192,
+      "finalMaxB": 0.0715,
+      "finalConcentration": 1.0868,
+      "finalMeanSpeedA": 0.0107,
+      "finalMeanSpeedB": 0.01,
+      "peakFluidSpeed": 0,
+      "finalVorticityRms": 0
+    },
+    "matchedRgbL1IntactVsControl": [
+      { "frame": 1, "meanRgbL1": 0 },
+      { "frame": 97, "meanRgbL1": 0.06854 },
+      { "frame": 193, "meanRgbL1": 0.07562 },
+      { "frame": 360, "meanRgbL1": 0.07737 },
+      { "frame": 540, "meanRgbL1": 0.07574 },
+      { "frame": 720, "meanRgbL1": 0.07638 }
+    ]
+  },
+  "layer1Vitality": {
+    "v1Rejected": {
+      "overallL1": 0.01926,
+      "earlyL1": 0.02378,
+      "midL1": 0.01849,
+      "lateL1": 0.01635,
+      "lateToPeakRatio": 0.687,
+      "motionSpikiness": 2.02,
+      "secondHalfNoveltyL1": 0.01295,
+      "firstToLastDeltaL1": 0.03224,
+      "varianceRetention4xTo1x": 0.863,
+      "warnings": [],
+      "pass": true
+    },
+    "opaliaIntact": {
+      "overallL1": 0.04312,
+      "earlyL1": 0.05961,
+      "midL1": 0.03856,
+      "lateL1": 0.03385,
+      "lateToPeakRatio": 0.568,
+      "motionSpikiness": 2.14,
+      "secondHalfNoveltyL1": 0.03935,
+      "firstToLastDeltaL1": 0.10061,
+      "varianceRetention4xTo1x": 0.952,
+      "warnings": [],
+      "pass": true
+    },
+    "severedAffinityControl": {
+      "overallL1": 0.00216,
+      "earlyL1": 0.0055,
+      "midL1": 0.00097,
+      "lateL1": 0.00048,
+      "lateToPeakRatio": 0.088,
+      "motionSpikiness": 21.89,
+      "secondHalfNoveltyL1": 0.00282,
+      "firstToLastDeltaL1": 0.0392,
+      "varianceRetention4xTo1x": 0.86,
+      "warnings": [],
+      "pass": true
+    }
+  },
+  "blindSwapPairEvaluation": {
+    "judgeFamily": "built-in Gemini (qualified 21/21 in video-judge-qualification-v1; single-family pending /swarm Claude seat)",
+    "pairs": [
+      {
+        "id": "selection_v1_vs_v2",
+        "clipX": "v1",
+        "clipY": "v2",
+        "fwdThread": "95d67152983debaf5309ea7bcce43204",
+        "revThread": "2d337c6d0f3bc9189494c242fbac49cb",
+        "fwdWinner": "v2 (clear)",
+        "revWinner": "v2 (clear)",
+        "consensus": "v2",
+        "axes": { "felt_physics": "v2", "temporal_arc": "v2", "materiality": "v2", "visual_poise": "v2" }
+      },
+      {
+        "id": "causal_intact_vs_severed_affinity_control",
+        "clipX": "opalia_intact",
+        "clipY": "severed_affinity_control",
+        "fwdThread": "e069be4319267701c056c6904515caee",
+        "revThread": "f2db6edf3b3a22f35f8ec3857fdb4ba3",
+        "fwdWinner": "opalia_intact (clear)",
+        "revWinner": "opalia_intact (clear)",
+        "consensus": "opalia_intact",
+        "axes": { "felt_physics": "opalia_intact", "temporal_arc": "opalia_intact", "materiality": "opalia_intact", "visual_poise": "opalia_intact" }
+      },
+      {
+        "id": "benchmark_opalia_vs_pelagia",
+        "clipX": "opalia_intact",
+        "clipY": "pelagia_intact",
+        "fwdThread": "144183579aed8f9e79ed7e9d9fd43af3",
+        "revThread": "34a9496e00578e657d35d7f2cff87bf8",
+        "fwdWinner": "opalia_intact (clear)",
+        "revWinner": "opalia_intact (slight)",
+        "consensus": "opalia_intact",
+        "axes": { "felt_physics": "opalia_intact", "temporal_arc": "tie", "materiality": "split (opalia / tie)", "visual_poise": "opalia_intact" }
+      },
+      {
+        "id": "benchmark_opalia_vs_physarum",
+        "clipX": "opalia_intact",
+        "clipY": "physarum_intact",
+        "fwdThread": "face687096ed748178404b552a9d1d82",
+        "revThread": "b509947aae8b1517d348fbed709b30d3",
+        "fwdWinner": "opalia_intact (slight)",
+        "revWinner": "opalia_intact (clear)",
+        "consensus": "opalia_intact",
+        "axes": { "felt_physics": "split (tie / opalia)", "temporal_arc": "split (physarum / opalia)", "materiality": "opalia_intact", "visual_poise": "opalia_intact" }
+      },
+      {
+        "id": "benchmark_opalia_vs_suminagashi",
+        "clipX": "opalia_intact",
+        "clipY": "suminagashi_intact",
+        "fwdThread": "eaff07be2a497142ca9db210815a59d6",
+        "revThread": "435afc5668a604f891a9dfff63547fd1",
+        "fwdWinner": "suminagashi_intact (clear)",
+        "revWinner": "suminagashi_intact (clear)",
+        "consensus": "suminagashi_intact",
+        "axes": { "felt_physics": "suminagashi_intact", "temporal_arc": "suminagashi_intact", "materiality": "split (suminagashi / tie)", "visual_poise": "suminagashi_intact" }
+      }
+    ]
+  }
+}
