@@ -1,0 +1,196 @@
+{
+  "study": "vortex-medusa-v1",
+  "title": "Pelagia",
+  "briefCommit": "da03dcb",
+  "selectionCommit": "1362eeb68793929ec6fbd7f6bb714c358876504c",
+  "runtime": {
+    "p5Version": "1.11.3",
+    "canvas": [400, 400],
+    "fps": 60,
+    "horizonFrames": 720,
+    "horizonSec": 12
+  },
+  "budget": {
+    "readableUsed": 2,
+    "readableCap": 2,
+    "compactUsed": 2,
+    "compactCap": 2,
+    "strict280Cap": false,
+    "lengthPolicy": "280 as elegance benchmark; publish verified compact winner preserving full fluid-structure causality and translucent biological materiality without regression"
+  },
+  "sources": {
+    "brief": {
+      "file": "brief.md",
+      "sha256": "0c3eab91d944d597266bf0f594fa88974842dfa29acbf5896647ba1dd144c032"
+    },
+    "v1": {
+      "file": "v1.js",
+      "sha256": "8507d0dffcf7a79ad9711f3bb9795e404765e357601a93256e860213f52aecf3",
+      "sequenceSha256": "3f5f726823340e0fec19cd6ceeb6ef1aeecad0ad56d35da3d5d244f57e8e98ed",
+      "drawMsMedian": 6.2,
+      "drawMsMax": 35.8,
+      "errors": []
+    },
+    "v2": {
+      "file": "v2.js",
+      "sha256": "df552ab5b8c8bbb6fe7aef79cc4a3c9e78a7d3f2ef414ef797d496a1870e88e2",
+      "sequenceSha256": "0abad35d62a15a54ca97a2cdf801678d10270aa60d34478f5829097cb828b44f",
+      "drawMsMedian": 5.1,
+      "drawMsMax": 22.1,
+      "errors": []
+    },
+    "attempt1": {
+      "file": "attempt-1.txt",
+      "published": true,
+      "sha256": "af75dfcc3446610d8147f3be17996497dc575f1c51708612c06824de79dc6b6a",
+      "rawCodePoints": 7884,
+      "xWeightedLength": 7888,
+      "fits280": false,
+      "sequenceSha256": "0abad35d62a15a54ca97a2cdf801678d10270aa60d34478f5829097cb828b44f",
+      "byteIdenticalToV2Frames": 720,
+      "maxBellTrajectoryErrPx": 0,
+      "maxTentacleNodeErrPx": 2.135804204529716e-7,
+      "drawMsMedian": 5.1,
+      "drawMsMax": 22.4,
+      "ordinaryPlaybackMatchedFrames": [1, 97, 193, 360, 540, 720],
+      "ordinaryPlaybackMismatchedFrames": [],
+      "errors": []
+    },
+    "attempt2": {
+      "file": "attempt-2.txt",
+      "published": false,
+      "sha256": "13a1845527d1fc530a8b5e4b7fd399873e88122d7eeacff0fe720d31e3bbb5b4",
+      "rawCodePoints": 7082,
+      "xWeightedLength": 7086,
+      "fits280": false,
+      "sequenceSha256": "13079eb0c62e4da40adb4e05d674636e3283de0c9f95086a4e8520eb05a77123",
+      "maxBellTrajectoryErrPx": 0,
+      "firstDifferingFrameVsV2": 274,
+      "drawMsMedian": 4.9,
+      "drawMsMax": 24.7,
+      "note": "802 weighted characters shorter and 4.9 ms median draw with exact 0 px bell trajectory error across all 720 frames, but tiny float reassociation in the chaotic vortex-wake RK2 update drifted a late tentacle tip by ~5.9 px by frame 720; attempt-1 published for exact 720/720 PNG byte identity.",
+      "errors": []
+    }
+  },
+  "artifacts": {
+    "mp4": {
+      "file": "pelagia.mp4",
+      "sha256": "ccbf57363eb0fd8f20a3e9fe94c41f67af6bf3ecd0db9a4d98df2272b33886b3"
+    },
+    "comparison": {
+      "file": "comparison.jpg",
+      "sha256": "056c141066ed4a9d401253dc8b8a6a4c8a30f6254499e5f3bf52f4e26c68589f"
+    }
+  },
+  "biomechanicsInvariants": {
+    "cycleFrames": 128,
+    "frame1ControlByteIdentical": true,
+    "intact": {
+      "cumulativeSwimPathPx": 547.92,
+      "peakSpeedPxPerFrame": 1.605,
+      "minPostPulseSpeedPxPerFrame": 0.232,
+      "meanSpeedPxPerFrame": 0.761,
+      "maxHeadingRotationRad": 4.49,
+      "peakMeanTentacleBendRad": 4.788,
+      "bellBoundsPx": { "minX": 108.9, "maxX": 329.9, "minY": 142.9, "maxY": 276.0 }
+    },
+    "severedCouplingControl": {
+      "sequenceSha256": "80246cc63b08005848f4886ca0ee099186c84ae10a10168024325f5707bc7735",
+      "cumulativeSwimPathPx": 0,
+      "maxHeadingRotationRad": 0,
+      "peakMeanTentacleBendRad": 0.755
+    },
+    "matchedRgbL1IntactVsControl": [
+      { "frame": 1, "meanRgbL1": 0 },
+      { "frame": 49, "meanRgbL1": 0.0186 },
+      { "frame": 145, "meanRgbL1": 0.02983 },
+      { "frame": 289, "meanRgbL1": 0.03887 },
+      { "frame": 432, "meanRgbL1": 0.03857 },
+      { "frame": 576, "meanRgbL1": 0.03526 },
+      { "frame": 720, "meanRgbL1": 0.02043 }
+    ]
+  },
+  "layer1Vitality": {
+    "v1": {
+      "overallL1": 0.01278,
+      "lateToPeakRatio": 0.755,
+      "motionSpikiness": 3.79,
+      "secondHalfNoveltyL1": 0.0058,
+      "varianceRetention4xTo1x": 0.614,
+      "pass": true
+    },
+    "pelagiaIntact": {
+      "overallL1": 0.02387,
+      "earlyL1": 0.01844,
+      "midL1": 0.02712,
+      "lateL1": 0.02558,
+      "lateToPeakRatio": 0.943,
+      "motionSpikiness": 1.35,
+      "secondHalfNoveltyL1": 0.02639,
+      "varianceRetention4xTo1x": 0.836,
+      "warnings": [],
+      "pass": true
+    },
+    "severedCouplingControl": {
+      "overallL1": 0.00572,
+      "earlyL1": 0.00615,
+      "midL1": 0.00531,
+      "lateL1": 0.00572,
+      "lateToPeakRatio": 0.93,
+      "motionSpikiness": 1.22,
+      "secondHalfNoveltyL1": 0.00133,
+      "varianceRetention4xTo1x": 0.867,
+      "warnings": ["TIGHT_LOOP_OR_PLATEAU: second-half frames closely repeat first-half states"],
+      "pass": true
+    }
+  },
+  "blindSwapPairEvaluation": {
+    "judgeFamily": "built-in Gemini (qualified 21/21 in video-judge-qualification-v1; single-family pending /swarm Claude seat)",
+    "pairs": [
+      {
+        "id": "selection_v1_vs_v2",
+        "clipX": "v1",
+        "clipY": "v2",
+        "fwdThread": "aee93d6475e18671d11c9b5c02d3afc1",
+        "revThread": "2ed4cf4b1b04f7c78be4ed188b385eb9",
+        "fwdWinner": "v2 (clear)",
+        "revWinner": "v2 (clear)",
+        "consensus": "v2",
+        "axes": { "felt_physics": "v2", "temporal_arc": "v2", "materiality": "v2", "visual_poise": "v2" }
+      },
+      {
+        "id": "causal_intact_vs_severed_control",
+        "clipX": "pelagia_intact",
+        "clipY": "severed_coupling_control",
+        "fwdThread": "cbc70873486c1fc043febebd23715b42",
+        "revThread": "ab29fd90d016ed66e7c1b6a9504fd61b",
+        "fwdWinner": "pelagia_intact (clear)",
+        "revWinner": "pelagia_intact (clear)",
+        "consensus": "pelagia_intact",
+        "axes": { "felt_physics": "pelagia_intact", "temporal_arc": "pelagia_intact", "materiality": "pelagia_intact", "visual_poise": "pelagia_intact" }
+      },
+      {
+        "id": "benchmark_pelagia_vs_thirst",
+        "clipX": "pelagia_intact",
+        "clipY": "thirst_pub",
+        "fwdThread": "6fdea0b2154bde9143e841cb0f618197",
+        "revThread": "10f1208739829a07488385741f26244d",
+        "fwdWinner": "pelagia_intact (clear)",
+        "revWinner": "pelagia_intact (clear)",
+        "consensus": "pelagia_intact",
+        "axes": { "felt_physics": "pelagia_intact", "temporal_arc": "pelagia_intact", "materiality": "pelagia_intact", "visual_poise": "tie" }
+      },
+      {
+        "id": "benchmark_pelagia_vs_suminagashi",
+        "clipX": "pelagia_intact",
+        "clipY": "suminagashi_intact",
+        "fwdThread": "7cb477817bcfd460da168823a5b67c6d",
+        "revThread": "8ee9397b13621fc31d8ef3feefc44269",
+        "fwdWinner": "suminagashi_intact (clear)",
+        "revWinner": "suminagashi_intact (clear)",
+        "consensus": "suminagashi_intact",
+        "axes": { "felt_physics": "suminagashi_intact", "temporal_arc": "conflict (pelagia / tie)", "materiality": "suminagashi_intact", "visual_poise": "suminagashi_intact" }
+      }
+    ]
+  }
+}
