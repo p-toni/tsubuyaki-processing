@@ -1,0 +1,1 @@
+p=[];for(i=k=200;i--;)p[i]=i*i;draw=_=>{++i||createCanvas(w=400,w);background(w);S=sin;C=cos;p=p.map((q,i)=>(c=C(q),r=72+28*c,R=128+38*S(q),a=i*TAU/k,b=a+1+.5*c,line(k+r*C(a),k+r*S(a),k+R*C(b),k+R*S(b)),q+.04+S(i*2.3)/k+.12*(S(p.at(i-1)-q)+S(p[(i+1)%k]-q))))}//#つぶやきProcessing

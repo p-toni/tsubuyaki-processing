@@ -1,0 +1,310 @@
+{
+  "title": "Chorus",
+  "briefCommit": "d334b7c5b13d5f0d5edfde1512859b3be89a8cb0",
+  "selectionCommit": "096567339692c978acafe8027c73b4272aacea90",
+  "selection": {
+    "readable": "v2.js",
+    "sha256": "fd6a3117abd5879c0ee9443432dda383c3392eea6d5306969b07734575283d4b",
+    "v1Grade": "C",
+    "v2Grade": "B",
+    "reviewer": "authoring agent",
+    "readableUsed": 2,
+    "compactUsed": 2,
+    "published": "attempt-2.txt"
+  },
+  "attempts": [
+    {
+      "source": "attempt-1.txt",
+      "sha256": "556f3f6533c074dcdb198cdfe0a2a5fe1c5d0f09e5256f033912e77cacb121a3",
+      "rawCodePoints": 303,
+      "xWeightedCharacters": 307,
+      "fits280": false,
+      "ordinaryPlaybackMatchedFrames": [
+        1,
+        80,
+        230,
+        540,
+        690
+      ]
+    },
+    {
+      "source": "attempt-2.txt",
+      "sha256": "ed182e5fbd297d10c41127029db07f1b9444628626be6c0586df71b1b539d73f",
+      "rawCodePoints": 276,
+      "xWeightedCharacters": 280,
+      "fits280": true,
+      "ordinaryPlaybackMatchedFrames": [
+        1,
+        80,
+        230,
+        540,
+        690
+      ]
+    }
+  ],
+  "runtime": {
+    "p5": "p5.js 1.11.3",
+    "p5Sha256": "af51e6211e061b5ae463fbc5c3c1c272e5ca67fa560ed3513fde17325d837506",
+    "chromium": "158.0.8127.36",
+    "fullRenders": [
+      "v1",
+      "v2",
+      "compact1",
+      "compact2",
+      "control"
+    ],
+    "framesPerRender": 720,
+    "errors": []
+  },
+  "synchronyControl": {
+    "frames": 720,
+    "attempt1": {
+      "chordsPerFrame": 240,
+      "matchedSegmentCountVsReadable": 172800,
+      "maxSegmentErrorVsReadablePx": 1.4538559867105505e-7,
+      "uncoupledMaxAbsLocalCoherence": 0.016640479141765918,
+      "selectedFrames": [
+        {
+          "frame": 1,
+          "coupled": {
+            "localCoherence": 0.004663674830040149,
+            "globalOrderR": 0.03302083483075929,
+            "winding": 1
+          },
+          "uncoupled": {
+            "localCoherence": 0.004663674830040149,
+            "globalOrderR": 0.03302083483075929,
+            "winding": 1
+          }
+        },
+        {
+          "frame": 45,
+          "coupled": {
+            "localCoherence": 0.9308131181730191,
+            "globalOrderR": 0.04149278259808779,
+            "winding": 1
+          },
+          "uncoupled": {
+            "localCoherence": 0.00880583414599979,
+            "globalOrderR": 0.02711847379202387,
+            "winding": -4
+          }
+        },
+        {
+          "frame": 80,
+          "coupled": {
+            "localCoherence": 0.9644010926264666,
+            "globalOrderR": 0.06641563433364488,
+            "winding": 1
+          },
+          "uncoupled": {
+            "localCoherence": 0.01180224854231418,
+            "globalOrderR": 0.021750613047546094,
+            "winding": -3
+          }
+        },
+        {
+          "frame": 170,
+          "coupled": {
+            "localCoherence": 0.9893514963937515,
+            "globalOrderR": 0.06532290542617655,
+            "winding": 1
+          },
+          "uncoupled": {
+            "localCoherence": 0.01643050095068402,
+            "globalOrderR": 0.00541835790368417,
+            "winding": -3
+          }
+        },
+        {
+          "frame": 230,
+          "coupled": {
+            "localCoherence": 0.993379486276866,
+            "globalOrderR": 0.054343318435921974,
+            "winding": 1
+          },
+          "uncoupled": {
+            "localCoherence": 0.016049856961952002,
+            "globalOrderR": 0.008059004374946733,
+            "winding": 2
+          }
+        },
+        {
+          "frame": 300,
+          "coupled": {
+            "localCoherence": 0.9950458542413833,
+            "globalOrderR": 0.04461197747896937,
+            "winding": 1
+          },
+          "uncoupled": {
+            "localCoherence": 0.012016697311055492,
+            "globalOrderR": 0.02423577369574267,
+            "winding": 4
+          }
+        },
+        {
+          "frame": 540,
+          "coupled": {
+            "localCoherence": 0.9963504302520323,
+            "globalOrderR": 0.04041258112390751,
+            "winding": 1
+          },
+          "uncoupled": {
+            "localCoherence": -0.009429412931225825,
+            "globalOrderR": 0.07433527358359557,
+            "winding": -5
+          }
+        },
+        {
+          "frame": 720,
+          "coupled": {
+            "localCoherence": 0.9967167648872147,
+            "globalOrderR": 0.05429808408556107,
+            "winding": 1
+          },
+          "uncoupled": {
+            "localCoherence": -0.0036506672754385017,
+            "globalOrderR": 0.08357674634103208,
+            "winding": -5
+          }
+        }
+      ]
+    },
+    "attempt2": {
+      "chordsPerFrame": 200,
+      "uncoupledMaxAbsLocalCoherence": 0.01751393831457165,
+      "selectedFrames": [
+        {
+          "frame": 1,
+          "coupled": {
+            "localCoherence": 0.0007745385812684483,
+            "globalOrderR": 0.05319527383016169,
+            "winding": 2
+          },
+          "uncoupled": {
+            "localCoherence": 0.0007745385812684483,
+            "globalOrderR": 0.05319527383016169,
+            "winding": 2
+          }
+        },
+        {
+          "frame": 45,
+          "coupled": {
+            "localCoherence": 0.9338979300976693,
+            "globalOrderR": 0.16277531687996383,
+            "winding": 1
+          },
+          "uncoupled": {
+            "localCoherence": 0.006090471032948372,
+            "globalOrderR": 0.05030372284932561,
+            "winding": -2
+          }
+        },
+        {
+          "frame": 80,
+          "coupled": {
+            "localCoherence": 0.9669814786248743,
+            "globalOrderR": 0.21922761595134965,
+            "winding": 1
+          },
+          "uncoupled": {
+            "localCoherence": 0.009764125430735834,
+            "globalOrderR": 0.0465585153850139,
+            "winding": 0
+          }
+        },
+        {
+          "frame": 170,
+          "coupled": {
+            "localCoherence": 0.9909125914303937,
+            "globalOrderR": 0.24743573454542261,
+            "winding": 1
+          },
+          "uncoupled": {
+            "localCoherence": 0.014781507824394082,
+            "globalOrderR": 0.03098239520139054,
+            "winding": 0
+          }
+        },
+        {
+          "frame": 230,
+          "coupled": {
+            "localCoherence": 0.994703247105744,
+            "globalOrderR": 0.2488342694445654,
+            "winding": 1
+          },
+          "uncoupled": {
+            "localCoherence": 0.013594045457047154,
+            "globalOrderR": 0.01647085300353702,
+            "winding": 2
+          }
+        },
+        {
+          "frame": 300,
+          "coupled": {
+            "localCoherence": 0.9961893332535228,
+            "globalOrderR": 0.2523156441900829,
+            "winding": 1
+          },
+          "uncoupled": {
+            "localCoherence": 0.00790920800570277,
+            "globalOrderR": 0.008112729389033315,
+            "winding": 0
+          }
+        },
+        {
+          "frame": 540,
+          "coupled": {
+            "localCoherence": 0.9971451850153378,
+            "globalOrderR": 0.28330007132303775,
+            "winding": 1
+          },
+          "uncoupled": {
+            "localCoherence": -0.016993557413035962,
+            "globalOrderR": 0.0841115879339494,
+            "winding": -4
+          }
+        },
+        {
+          "frame": 720,
+          "coupled": {
+            "localCoherence": 0.9973647834727205,
+            "globalOrderR": 0.31271795445740846,
+            "winding": 1
+          },
+          "uncoupled": {
+            "localCoherence": -0.007945815899934342,
+            "globalOrderR": 0.11307065157676355,
+            "winding": -4
+          }
+        }
+      ]
+    }
+  },
+  "controlSourceSha256": "809ad09de296ac16292f96e2f4584f1a4b1155777e47ebbd929098b5d1edb0b8",
+  "raster": {
+    "framesCompared": 720,
+    "darkMatchesReadable": 720,
+    "inkMatchesReadable": 0,
+    "inkMatchesUncoupledControl": 1,
+    "firstDifferingFrameAgainstControl": 2,
+    "sequenceSha256": {
+      "v1": "5f6b5554023ad8592a12e7fcd1f6b8eb16027a10929dd5ce6beb043610288aab",
+      "v2": "3530147ed3b3ed849112d5d0065646d66124c83b1dce088f1619f960b7790a01",
+      "compact1": "3530147ed3b3ed849112d5d0065646d66124c83b1dce088f1619f960b7790a01",
+      "compact2": "ee6a878a3862901ab7626b521f30f212526262256ed607bb234a6387168d93c4",
+      "control": "f44ff2e6627e8982f9251ab322fca57faeadb3064ccb8d6a45c99792d02af019"
+    },
+    "sequenceMethod": "SHA-256 over the concatenated binary SHA-256 digests of PNG frames 1 through 720"
+  },
+  "video": {
+    "file": "chorus.mp4",
+    "source": "attempt-2.txt",
+    "sha256": "621d136222511253d0edf497933a46e707cd39f61bbb36d4e64799ce9057ae10",
+    "width": 400,
+    "height": 400,
+    "frames": 720,
+    "fps": 60,
+    "seconds": 12
+  }
+}
