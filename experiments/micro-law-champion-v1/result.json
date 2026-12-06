@@ -1,0 +1,744 @@
+{
+  "study": "micro-law-champion-v1",
+  "title": "Rung 7 Micro-Law Champion Sprint",
+  "status": "KILLED_AT_TITLE_BOUT",
+  "reigningEliteRetained": "experiments/predator-prey-wake-v1/v2.js",
+  "microLawBaselineRetained": "experiments/continuum-flow-v1/v2.js",
+  "runtime": {
+    "p5Version": "1.11.3",
+    "canvas": [
+      400,
+      400
+    ],
+    "fps": 60,
+    "horizonFrames": 720,
+    "horizonSec": 12
+  },
+  "candidates": {
+    "nematis": {
+      "file": "cand-a/nematis.js",
+      "role": "Stage 1 Native-MP4 Winner -> Stage 2 Contender M* (KILLED in Title Bout)",
+      "complexity": {
+        "file": "experiments/micro-law-champion-v1/cand-a/nematis.js",
+        "rawCodePoints": 7640,
+        "xWeightedLength": 7640,
+        "nonEmptyLines": 156,
+        "tokenCount": 2790,
+        "canonicalBytes": 3643,
+        "gzipBytes": 1140,
+        "statementEst": 248,
+        "tier": "micro-law"
+      },
+      "render": {
+        "drawMsMedian": 1.5,
+        "drawMsP95": 1.6,
+        "drawMsMax": 14.6
+      },
+      "vitality": {
+        "pass": true,
+        "overallL1": 0.12345,
+        "lateToPeakRatio": 0.985,
+        "secondHalfNoveltyL1": 0.08106,
+        "varianceRetention4x": 0.939
+      },
+      "invariants": {
+        "candidate": "cand-a/nematis",
+        "frame1Diff": 0,
+        "maxDiscreteDiv": 7.702e-17,
+        "maxActiveSpeed": 1.8649,
+        "controlMaxSpeed": 0,
+        "maxQFieldDivergence": 1.9546,
+        "pass": true
+      },
+      "controlStats": {
+        "drawMsMedian": 1,
+        "overallL1": 0.00305
+      },
+      "sha256": "275ace6dcb1e27dab2ff89b7b1d4983dbb40fcfd7159f23849ab932b2df5f4b6"
+    },
+    "cestum": {
+      "file": "cand-b/cestum.js",
+      "role": "Stage 1 Claude-Strip Winner (inter-family tie with nematis; tube-stamp artifact on native MP4)",
+      "complexity": {
+        "file": "experiments/micro-law-champion-v1/cand-b/cestum.js",
+        "rawCodePoints": 9465,
+        "xWeightedLength": 9465,
+        "nonEmptyLines": 187,
+        "tokenCount": 3590,
+        "canonicalBytes": 4563,
+        "gzipBytes": 1540,
+        "statementEst": 309,
+        "tier": "micro-law"
+      },
+      "render": {
+        "drawMsMedian": 3.7,
+        "drawMsP95": 4,
+        "drawMsMax": 12.8
+      },
+      "vitality": {
+        "pass": true,
+        "overallL1": 0.13873,
+        "lateToPeakRatio": 0.944,
+        "secondHalfNoveltyL1": 0.09874,
+        "varianceRetention4x": 0.793
+      },
+      "invariants": {
+        "candidate": "cand-b/cestum",
+        "frame1Diff": 0,
+        "maxDivergence4thOrder": 5.625e-12,
+        "maxWallNormalVel": 7.938e-15,
+        "maxVortexRadiusPx": 175,
+        "swimmerPathLensPx": [
+          1323.5,
+          1335.7,
+          1632.9
+        ],
+        "minPairDistPx": 56.19,
+        "controlMaxSilkShift": 0,
+        "pass": true
+      },
+      "sha256": "07ab5953f76f793c260441780003724e7be018a3907492770c7ec61f85f86d89"
+    },
+    "veliger": {
+      "file": "cand-c/veliger.js",
+      "role": "KILLED at Kill-Gate #1 (box-kernel square grid aliasing)",
+      "complexity": {
+        "file": "experiments/micro-law-champion-v1/cand-c/veliger.js",
+        "rawCodePoints": 4954,
+        "xWeightedLength": 4954,
+        "nonEmptyLines": 113,
+        "tokenCount": 1790,
+        "canonicalBytes": 2332,
+        "gzipBytes": 846,
+        "statementEst": 169,
+        "tier": "micro-law"
+      },
+      "render": {
+        "drawMsMedian": 0.8,
+        "drawMsP95": 0.9,
+        "drawMsMax": 3.2
+      },
+      "vitality": {
+        "pass": true,
+        "overallL1": 0.06253,
+        "lateToPeakRatio": 0.912,
+        "varianceRetention4x": 0.911
+      },
+      "invariants": {
+        "candidate": "cand-c/veliger",
+        "initialMass": 1246.462,
+        "relMassError": 0.000009976,
+        "maxBiomassShift": 1.3912,
+        "controlMaxShift": 0,
+        "pass": true
+      },
+      "sha256": "494d6ea1f94057c1fec08105864040aadb6b78f20ede0876dc1ce4912159eb9f"
+    }
+  },
+  "swapPair": {
+    "stage1InternalFinal": {
+      "summary": {
+        "totalPairs": 1,
+        "exactAgreementRate": 0,
+        "decisiveAgreements": 0,
+        "decisiveConflicts": 1,
+        "pairs": [
+          {
+            "id": "internal_nematis_vs_cestum",
+            "set": "internal_final",
+            "label": "Nematis v2 vs Cestum v2",
+            "groundTruth": null,
+            "familyA": "X",
+            "familyB": "Y",
+            "juryWinner": "tie",
+            "juryStatus": "inter_family_conflict"
+          }
+        ]
+      },
+      "gemini": {
+        "id": "internal_nematis_vs_cestum",
+        "set": "internal_final",
+        "label": "Nematis v2 vs Cestum v2",
+        "clipX": "nematis",
+        "clipY": "cestum",
+        "groundTruth": null,
+        "fwdRaw": "clip_1",
+        "fwdConfidence": "clear",
+        "fwdCanonical": "X",
+        "revRaw": "clip_2",
+        "revConfidence": "clear",
+        "revCanonical": "X",
+        "swapStatus": "consistent_win",
+        "canonicalWinner": "X",
+        "strength": "clear",
+        "canonicalAxes": {
+          "felt_physics": "X",
+          "temporal_arc": "conflict",
+          "materiality": "X",
+          "visual_poise": "X"
+        }
+      },
+      "claude": {
+        "id": "internal_nematis_vs_cestum",
+        "set": "internal_final",
+        "label": "Nematis v2 vs Cestum v2",
+        "clipX": "nematis",
+        "clipY": "cestum",
+        "groundTruth": null,
+        "fwdRaw": "clip_2",
+        "fwdConfidence": "clear",
+        "fwdCanonical": "Y",
+        "revRaw": "clip_1",
+        "revConfidence": "clear",
+        "revCanonical": "Y",
+        "swapStatus": "consistent_win",
+        "canonicalWinner": "Y",
+        "strength": "clear",
+        "canonicalAxes": {
+          "felt_physics": "Y",
+          "temporal_arc": "Y",
+          "materiality": "X",
+          "visual_poise": "Y"
+        }
+      },
+      "rawTrials": {
+        "gemini": {
+          "internal_nematis_vs_cestum_fwd": {
+            "trial": "s1_t01",
+            "winner": "clip_1",
+            "confidence": "clear",
+            "axes": {
+              "felt_physics": "clip_1",
+              "temporal_arc": "clip_2",
+              "materiality": "clip_1",
+              "visual_poise": "clip_1"
+            },
+            "rationale": "clip_1 renders a cohesive, luminous liquid-wave field with smooth caustic shading and darting amber motes, though its pattern saturates into a uniform texture after 00:03. clip_2 maintains stronger macro-scale compositional movement with its three gliding shapes and dark negative space, but suffers from thick, segmented tube-stamp artifacts and harsh overdraw clumps in the cyan trails."
+          },
+          "internal_nematis_vs_cestum_rev": {
+            "trial": "s1_t02",
+            "winner": "clip_2",
+            "confidence": "clear",
+            "axes": {
+              "felt_physics": "clip_2",
+              "temporal_arc": "clip_2",
+              "materiality": "clip_2",
+              "visual_poise": "clip_2"
+            },
+            "rationale": "Clip 2 renders a cohesive, velvety rheoscopic fluid that organically transitions from broad luminous swirls into rippling ridges with suspended golden sparks. Clip 1 relies on thick, segmented trail stamps that clump awkwardly in the center and flat vector leaves that feel pasted over the flow rather than immersed in it."
+          }
+        },
+        "claude": {
+          "internal_nematis_vs_cestum_fwd": {
+            "trial": "s1_t01",
+            "winner": "clip_2",
+            "confidence": "clear",
+            "axes": {
+              "felt_physics": "clip_2",
+              "temporal_arc": "clip_2",
+              "materiality": "clip_1",
+              "visual_poise": "clip_2"
+            },
+            "rationale": "clip_2 has readable vortices that carry the leaf objects, and its flow keeps changing from organized eddies to looser turbulence, with dark gaps that give the frame room. clip_1's glossy shading looks more like a real viscous material, but by about 00:03 it becomes a dense, uniform wormy texture that fills the whole circle and stops developing."
+          },
+          "internal_nematis_vs_cestum_rev": {
+            "trial": "s1_t02",
+            "winner": "clip_1",
+            "confidence": "clear",
+            "axes": {
+              "felt_physics": "clip_1",
+              "temporal_arc": "clip_1",
+              "materiality": "clip_2",
+              "visual_poise": "clip_1"
+            },
+            "rationale": "Clip_1 has eddies you can follow and floating leaves that ride the current, and it moves from ordered vortices into turbulence that stays easy to read. Clip_2's glossy shading looks more like liquid, but by about the third frame it locks into a uniform, overcrowded worm texture that barely changes."
+          }
+        }
+      }
+    },
+    "stage2TitleBout": {
+      "stability": {
+        "geminiConsistentPairs": 4,
+        "geminiHardFlips": 0,
+        "claudeConsistentPairs": 4,
+        "claudeHardFlips": 0
+      },
+      "summary": {
+        "totalPairs": 4,
+        "exactAgreementRate": 0.75,
+        "decisiveAgreements": 3,
+        "decisiveConflicts": 1,
+        "pairs": [
+          {
+            "id": "causal_m_vs_ctrl",
+            "set": "causal_ablation",
+            "label": "Nematis M* vs Severed Control",
+            "groundTruth": "X",
+            "familyA": "X",
+            "familyB": "Y",
+            "juryWinner": "tie",
+            "juryStatus": "inter_family_conflict"
+          },
+          {
+            "id": "bout_m_vs_noctiluca",
+            "set": "title_bout",
+            "label": "Nematis M* vs Noctiluca v2",
+            "groundTruth": null,
+            "familyA": "Y",
+            "familyB": "Y",
+            "juryWinner": "Y",
+            "juryStatus": "consensus_win"
+          },
+          {
+            "id": "bout_m_vs_suminagashi",
+            "set": "title_bout",
+            "label": "Nematis M* vs Suminagashi",
+            "groundTruth": null,
+            "familyA": "Y",
+            "familyB": "Y",
+            "juryWinner": "Y",
+            "juryStatus": "consensus_win"
+          },
+          {
+            "id": "bout_m_vs_aurelia",
+            "set": "title_bout",
+            "label": "Nematis M* vs Aurelia",
+            "groundTruth": null,
+            "familyA": "Y",
+            "familyB": "Y",
+            "juryWinner": "Y",
+            "juryStatus": "consensus_win"
+          }
+        ]
+      },
+      "pairs": [
+        {
+          "id": "causal_m_vs_ctrl",
+          "set": "causal_ablation",
+          "label": "Nematis M* vs Severed Control",
+          "groundTruth": "X",
+          "familyA": "X",
+          "familyB": "Y",
+          "juryWinner": "tie",
+          "juryStatus": "inter_family_conflict",
+          "gemini": {
+            "id": "causal_m_vs_ctrl",
+            "set": "causal_ablation",
+            "label": "Nematis M* vs Severed Control",
+            "clipX": "nematis_m",
+            "clipY": "nematis_ctrl",
+            "groundTruth": "X",
+            "fwdRaw": "clip_1",
+            "fwdConfidence": "clear",
+            "fwdCanonical": "X",
+            "revRaw": "clip_2",
+            "revConfidence": "clear",
+            "revCanonical": "X",
+            "swapStatus": "consistent_win",
+            "canonicalWinner": "X",
+            "strength": "clear",
+            "canonicalAxes": {
+              "felt_physics": "X",
+              "temporal_arc": "X",
+              "materiality": "X",
+              "visual_poise": "X"
+            }
+          },
+          "claude": {
+            "id": "causal_m_vs_ctrl",
+            "set": "causal_ablation",
+            "label": "Nematis M* vs Severed Control",
+            "clipX": "nematis_m",
+            "clipY": "nematis_ctrl",
+            "groundTruth": "X",
+            "fwdRaw": "clip_2",
+            "fwdConfidence": "slight",
+            "fwdCanonical": "Y",
+            "revRaw": "clip_1",
+            "revConfidence": "clear",
+            "revCanonical": "Y",
+            "swapStatus": "consistent_win",
+            "canonicalWinner": "Y",
+            "strength": "slight",
+            "canonicalAxes": {
+              "felt_physics": "Y",
+              "temporal_arc": "Y",
+              "materiality": "X",
+              "visual_poise": "Y"
+            }
+          }
+        },
+        {
+          "id": "bout_m_vs_noctiluca",
+          "set": "title_bout",
+          "label": "Nematis M* vs Noctiluca v2",
+          "groundTruth": null,
+          "familyA": "Y",
+          "familyB": "Y",
+          "juryWinner": "Y",
+          "juryStatus": "consensus_win",
+          "gemini": {
+            "id": "bout_m_vs_noctiluca",
+            "set": "title_bout",
+            "label": "Nematis M* vs Noctiluca v2",
+            "clipX": "nematis_m",
+            "clipY": "noctiluca_v2",
+            "groundTruth": null,
+            "fwdRaw": "clip_2",
+            "fwdConfidence": "clear",
+            "fwdCanonical": "Y",
+            "revRaw": "clip_1",
+            "revConfidence": "clear",
+            "revCanonical": "Y",
+            "swapStatus": "consistent_win",
+            "canonicalWinner": "Y",
+            "strength": "clear",
+            "canonicalAxes": {
+              "felt_physics": "Y",
+              "temporal_arc": "Y",
+              "materiality": "Y",
+              "visual_poise": "Y"
+            }
+          },
+          "claude": {
+            "id": "bout_m_vs_noctiluca",
+            "set": "title_bout",
+            "label": "Nematis M* vs Noctiluca v2",
+            "clipX": "nematis_m",
+            "clipY": "noctiluca_v2",
+            "groundTruth": null,
+            "fwdRaw": "clip_2",
+            "fwdConfidence": "clear",
+            "fwdCanonical": "Y",
+            "revRaw": "clip_1",
+            "revConfidence": "clear",
+            "revCanonical": "Y",
+            "swapStatus": "consistent_win",
+            "canonicalWinner": "Y",
+            "strength": "clear",
+            "canonicalAxes": {
+              "felt_physics": "Y",
+              "temporal_arc": "Y",
+              "materiality": "Y",
+              "visual_poise": "Y"
+            }
+          }
+        },
+        {
+          "id": "bout_m_vs_suminagashi",
+          "set": "title_bout",
+          "label": "Nematis M* vs Suminagashi",
+          "groundTruth": null,
+          "familyA": "Y",
+          "familyB": "Y",
+          "juryWinner": "Y",
+          "juryStatus": "consensus_win",
+          "gemini": {
+            "id": "bout_m_vs_suminagashi",
+            "set": "title_bout",
+            "label": "Nematis M* vs Suminagashi",
+            "clipX": "nematis_m",
+            "clipY": "suminagashi",
+            "groundTruth": null,
+            "fwdRaw": "clip_2",
+            "fwdConfidence": "clear",
+            "fwdCanonical": "Y",
+            "revRaw": "clip_1",
+            "revConfidence": "clear",
+            "revCanonical": "Y",
+            "swapStatus": "consistent_win",
+            "canonicalWinner": "Y",
+            "strength": "clear",
+            "canonicalAxes": {
+              "felt_physics": "Y",
+              "temporal_arc": "Y",
+              "materiality": "Y",
+              "visual_poise": "Y"
+            }
+          },
+          "claude": {
+            "id": "bout_m_vs_suminagashi",
+            "set": "title_bout",
+            "label": "Nematis M* vs Suminagashi",
+            "clipX": "nematis_m",
+            "clipY": "suminagashi",
+            "groundTruth": null,
+            "fwdRaw": "clip_2",
+            "fwdConfidence": "clear",
+            "fwdCanonical": "Y",
+            "revRaw": "clip_1",
+            "revConfidence": "clear",
+            "revCanonical": "Y",
+            "swapStatus": "consistent_win",
+            "canonicalWinner": "Y",
+            "strength": "clear",
+            "canonicalAxes": {
+              "felt_physics": "Y",
+              "temporal_arc": "Y",
+              "materiality": "Y",
+              "visual_poise": "Y"
+            }
+          }
+        },
+        {
+          "id": "bout_m_vs_aurelia",
+          "set": "title_bout",
+          "label": "Nematis M* vs Aurelia",
+          "groundTruth": null,
+          "familyA": "Y",
+          "familyB": "Y",
+          "juryWinner": "Y",
+          "juryStatus": "consensus_win",
+          "gemini": {
+            "id": "bout_m_vs_aurelia",
+            "set": "title_bout",
+            "label": "Nematis M* vs Aurelia",
+            "clipX": "nematis_m",
+            "clipY": "aurelia",
+            "groundTruth": null,
+            "fwdRaw": "clip_2",
+            "fwdConfidence": "clear",
+            "fwdCanonical": "Y",
+            "revRaw": "clip_1",
+            "revConfidence": "clear",
+            "revCanonical": "Y",
+            "swapStatus": "consistent_win",
+            "canonicalWinner": "Y",
+            "strength": "clear",
+            "canonicalAxes": {
+              "felt_physics": "Y",
+              "temporal_arc": "Y",
+              "materiality": "Y",
+              "visual_poise": "Y"
+            }
+          },
+          "claude": {
+            "id": "bout_m_vs_aurelia",
+            "set": "title_bout",
+            "label": "Nematis M* vs Aurelia",
+            "clipX": "nematis_m",
+            "clipY": "aurelia",
+            "groundTruth": null,
+            "fwdRaw": "clip_2",
+            "fwdConfidence": "clear",
+            "fwdCanonical": "Y",
+            "revRaw": "clip_1",
+            "revConfidence": "clear",
+            "revCanonical": "Y",
+            "swapStatus": "consistent_win",
+            "canonicalWinner": "Y",
+            "strength": "clear",
+            "canonicalAxes": {
+              "felt_physics": "Y",
+              "temporal_arc": "Y",
+              "materiality": "Y",
+              "visual_poise": "Y"
+            }
+          }
+        }
+      ],
+      "rawTrials": {
+        "gemini": {
+          "causal_m_vs_ctrl_fwd": {
+            "trial": "s2_t01",
+            "winner": "clip_1",
+            "confidence": "clear",
+            "axes": {
+              "felt_physics": "clip_1",
+              "temporal_arc": "clip_1",
+              "materiality": "clip_1",
+              "visual_poise": "clip_1"
+            },
+            "rationale": "clip_1 transitions from a smooth swirl into lively, luminous wave ridges with amber particles streaming along coherent currents, giving strong felt physics and surface richness. clip_2 remains nearly static over 12 seconds as a blurry blue gradient with two slowly separating central pinch artifacts and minimal motion or material depth."
+          },
+          "causal_m_vs_ctrl_rev": {
+            "trial": "s2_t02",
+            "winner": "clip_2",
+            "confidence": "clear",
+            "axes": {
+              "felt_physics": "clip_2",
+              "temporal_arc": "clip_2",
+              "materiality": "clip_2",
+              "visual_poise": "clip_2"
+            },
+            "rationale": "clip_2 transitions cleanly from an initial swirl into dynamic, undulating fluid ridges with drifting amber tracers, whereas clip_1 splits a central vortex into two points and then stalls into a muddy, nearly static frame for the second half."
+          },
+          "bout_m_vs_noctiluca_fwd": {
+            "trial": "s2_t03",
+            "winner": "clip_2",
+            "confidence": "clear",
+            "axes": {
+              "felt_physics": "clip_2",
+              "temporal_arc": "clip_2",
+              "materiality": "clip_2",
+              "visual_poise": "clip_2"
+            },
+            "rationale": "clip_2 maintains coherent vortex fluid dynamics, responsive flocking schools, and gracefully swimming veined creatures throughout the full arc, whereas clip_1 rapidly degrades after 00:01 into repetitive, noisy, high-frequency ripples with sparse orange dots."
+          },
+          "bout_m_vs_noctiluca_rev": {
+            "trial": "s2_t04",
+            "winner": "clip_1",
+            "confidence": "clear",
+            "axes": {
+              "felt_physics": "clip_1",
+              "temporal_arc": "clip_1",
+              "materiality": "clip_1",
+              "visual_poise": "clip_1"
+            },
+            "rationale": "clip_1 combines coherent vortex-shedding fluid dynamics with two translucent veined rays and a responsive school of white swimmers, maintaining clear figure-ground hierarchy and evolving choreography across all 12 seconds. clip_2 quickly saturates into a noisy, high-frequency stripe texture with weak focal contrast and plateaued motion."
+          },
+          "bout_m_vs_suminagashi_fwd": {
+            "trial": "s2_t05",
+            "winner": "clip_2",
+            "confidence": "clear",
+            "axes": {
+              "felt_physics": "clip_2",
+              "temporal_arc": "clip_2",
+              "materiality": "clip_2",
+              "visual_poise": "clip_2"
+            },
+            "rationale": "clip_2 exhibits smooth, coherent fluid advection as concentric pigment bands stretch, fold, and roll into balanced marbled vortices over the full 12 seconds, whereas clip_1 quickly saturates into a cluttered, high-frequency striated pattern after second 2 with little structural evolution."
+          },
+          "bout_m_vs_suminagashi_rev": {
+            "trial": "s2_t06",
+            "winner": "clip_1",
+            "confidence": "clear",
+            "axes": {
+              "felt_physics": "clip_1",
+              "temporal_arc": "clip_1",
+              "materiality": "clip_1",
+              "visual_poise": "clip_1"
+            },
+            "rationale": "clip_1 exhibits coherent viscous fluid advection as concentric terracotta and slate bands stretch, fold, and curl into balanced marbled vortices over a clear 12-second arc. clip_2 quickly saturates into a uniformly busy, slightly aliased field of glowing cyan ripples and wandering sparks that plateaus after the first two seconds."
+          },
+          "bout_m_vs_aurelia_fwd": {
+            "trial": "s2_t07",
+            "winner": "clip_2",
+            "confidence": "clear",
+            "axes": {
+              "felt_physics": "clip_2",
+              "temporal_arc": "clip_2",
+              "materiality": "clip_2",
+              "visual_poise": "clip_2"
+            },
+            "rationale": "clip_2 shows four translucent jellyfish physically stirring and shearing concentric fluid bands into coherent, multi-scale vortices with crisp depth and a clear mixing arc, whereas clip_1 quickly saturates into noisy, repetitive ridges with weakly coupled spark particles."
+          },
+          "bout_m_vs_aurelia_rev": {
+            "trial": "s2_t08",
+            "winner": "clip_1",
+            "confidence": "clear",
+            "axes": {
+              "felt_physics": "clip_1",
+              "temporal_arc": "clip_1",
+              "materiality": "clip_1",
+              "visual_poise": "clip_1"
+            },
+            "rationale": "clip_1 shows four pulsing translucent jellyfish actively propelling themselves and carving rich, causal vortex wakes through concentric dye rings into marbled turbulence. clip_2 quickly settles into a uniform field of shifting blue Turing-like ripples and small wandering sparks with weaker cause-and-effect coupling and less temporal and compositional variety."
+          }
+        },
+        "claude": {
+          "causal_m_vs_ctrl_fwd": {
+            "trial": "s2_t01",
+            "winner": "clip_2",
+            "confidence": "slight",
+            "axes": {
+              "felt_physics": "clip_2",
+              "temporal_arc": "clip_2",
+              "materiality": "clip_1",
+              "visual_poise": "clip_2"
+            },
+            "rationale": "Clip_2 slowly settles into a calm two-core spiral vortex that reads as real fluid motion. Clip_1 has a richer glossy texture, but by about 00:03 it becomes a dense, saturated tangle of worm-like strands and stays that way, which looks like noise rather than an evolving flow."
+          },
+          "causal_m_vs_ctrl_rev": {
+            "trial": "s2_t02",
+            "winner": "clip_1",
+            "confidence": "clear",
+            "axes": {
+              "felt_physics": "clip_1",
+              "temporal_arc": "clip_1",
+              "materiality": "clip_2",
+              "visual_poise": "clip_1"
+            },
+            "rationale": "Clip_1 starts turbulent and settles into a stable pair of spiraling vortices, so its motion feels like a real fluid and the clip has a clear beginning, middle and end. Clip_2 has a richer, glossier surface, but by about 00:03 it breaks into dense, noodle-like noise that looks like a numerical instability, and it stays cluttered with no resolution."
+          },
+          "bout_m_vs_noctiluca_fwd": {
+            "trial": "s2_t03",
+            "winner": "clip_2",
+            "confidence": "clear",
+            "axes": {
+              "felt_physics": "clip_2",
+              "temporal_arc": "clip_2",
+              "materiality": "clip_2",
+              "visual_poise": "clip_2"
+            },
+            "rationale": "Clip_2 starts with a ripple, breaks up into coherent swirling eddies, and its creatures and particle schools ride the flow in a believable way. It stays readable throughout. Clip_1 goes from its swirl to a dense, tangled worm-like texture within about 3 seconds and stays there. That texture is uniform and noisy, so you can't make out the flow or follow any change over time."
+          },
+          "bout_m_vs_noctiluca_rev": {
+            "trial": "s2_t04",
+            "winner": "clip_1",
+            "confidence": "clear",
+            "axes": {
+              "felt_physics": "clip_1",
+              "temporal_arc": "clip_1",
+              "materiality": "clip_1",
+              "visual_poise": "clip_1"
+            },
+            "rationale": "Clip 1 starts with calm concentric ripples, then breaks into readable vortices, and its leaf-like swimmers and particle schools are carried along by the flow in a way you can believe. Clip 2 turns into uniform, saturated worm-like noise by about 00:03 and then stays the same, with no focal subject and no clear arc or depth."
+          },
+          "bout_m_vs_suminagashi_fwd": {
+            "trial": "s2_t05",
+            "winner": "clip_2",
+            "confidence": "clear",
+            "axes": {
+              "felt_physics": "clip_2",
+              "temporal_arc": "clip_2",
+              "materiality": "clip_2",
+              "visual_poise": "clip_2"
+            },
+            "rationale": "Clip_2 grows gradually from concentric marbled bands into curling vortices that spread from the left, so the motion has a sense of fluid momentum, a readable buildup, and an ink-like material quality. Clip_1 fills with uniform busy blue turbulence by about 00:03 and barely changes after that, so it feels noisy and flat despite rim edges that look slightly cleaner than clip_2's."
+          },
+          "bout_m_vs_suminagashi_rev": {
+            "trial": "s2_t06",
+            "winner": "clip_1",
+            "confidence": "clear",
+            "axes": {
+              "felt_physics": "clip_1",
+              "temporal_arc": "clip_1",
+              "materiality": "clip_1",
+              "visual_poise": "clip_1"
+            },
+            "rationale": "Clip 1 shows marbled ink bands that are clearly being pulled apart: shear and curling eddies spread from one edge while the right side stays calm, so the clip builds steadily from order into turbulence. Clip 2 breaks into uniform, noisy blue squiggles by about frame 4 and then stays the same, which makes it hard to read as a material and leaves it with no clear structure."
+          },
+          "bout_m_vs_aurelia_fwd": {
+            "trial": "s2_t07",
+            "winner": "clip_2",
+            "confidence": "clear",
+            "axes": {
+              "felt_physics": "clip_2",
+              "temporal_arc": "clip_2",
+              "materiality": "clip_2",
+              "visual_poise": "clip_2"
+            },
+            "rationale": "Clip_2 behaves like a real fluid: its concentric rings break up into Kelvin-Helmholtz-like vortices, then mix and soften, and the jellyfish move with the flow, so the clip builds and settles over time. Clip_1 turns into a dense, even worm-like texture by about 00:03 and then barely changes, which makes it look busy and flat instead of like a fluid."
+          },
+          "bout_m_vs_aurelia_rev": {
+            "trial": "s2_t08",
+            "winner": "clip_1",
+            "confidence": "clear",
+            "axes": {
+              "felt_physics": "clip_1",
+              "temporal_arc": "clip_1",
+              "materiality": "clip_1",
+              "visual_poise": "clip_1"
+            },
+            "rationale": "Clip 1 starts with ordered concentric rings that break into Kelvin-Helmholtz-style curls and then soften into diffuse mixing. Its jellyfish drift with the flow, giving the clip a believable arc and a translucent, layered look. Clip 2 turns into uniform high-frequency worm-like noise by about frame 3 and barely changes after that, so it feels busy and static, with flatter material and weak composition."
+          }
+        }
+      }
+    }
+  },
+  "outcome": {
+    "shippedAsChampion": false,
+    "verdict": "HONEST_KILL: All 3 substrates met strict micro-law bounds (846-1540 B gzip, 0.8-3.7 ms) and exact Grade-1 invariants, yet Nematis (M*) lost unanimously 4/4 axes across both blind families to Suminagashi, Aurelia, and Noctiluca v2 (and failed unanimous causal ablation on Claude strips) due to early 00:03 full-basin saturation erasing negative space and temporal arc."
+  }
+}
