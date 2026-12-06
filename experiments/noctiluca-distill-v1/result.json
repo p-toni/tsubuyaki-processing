@@ -1,0 +1,713 @@
+{
+  "study": "noctiluca-distill-v1",
+  "title": "Noctiluca Semantic Law Distillation",
+  "baselinePrototype": "experiments/predator-prey-wake-v1/v2.js",
+  "baselineCompactAttempt": "experiments/predator-prey-wake-v1/attempt-2.txt",
+  "runtime": {
+    "p5Version": "1.11.3",
+    "canvas": [
+      400,
+      400
+    ],
+    "fps": 60,
+    "horizonFrames": 720,
+    "horizonSec": 12,
+    "harness": "Headless Chromium + CDP + ffmpeg (apple-silicon local benchmark)"
+  },
+  "paretoFrontier": {
+    "v2": {
+      "complexity": {
+        "file": "experiments/predator-prey-wake-v1/v2.js",
+        "rawCodePoints": 30924,
+        "xWeightedLength": 30924,
+        "nonEmptyLines": 867,
+        "tokenCount": 9120,
+        "canonicalBytes": 12731,
+        "gzipBytes": 2965,
+        "statementEst": 920,
+        "tier": "lab-study"
+      },
+      "render": {
+        "drawMsMedian": 7.8,
+        "drawMsP95": 8,
+        "drawMsMax": 13.8
+      },
+      "sha256": "1187b97cbb316d42e3af4e226211d918afa3275ecce794b22b7f000318391656"
+    },
+    "attempt2_minified": {
+      "complexity": {
+        "file": "experiments/predator-prey-wake-v1/attempt-2.txt",
+        "rawCodePoints": 8563,
+        "xWeightedLength": 8567,
+        "nonEmptyLines": 3,
+        "tokenCount": 6698,
+        "canonicalBytes": 7915,
+        "gzipBytes": 2723,
+        "statementEst": 236,
+        "tier": "lab-study"
+      },
+      "deltasVsV2": {
+        "rawCharReductionPct": 72.31,
+        "tokenReductionPct": 26.56,
+        "canonicalReductionPct": 37.83,
+        "gzipReductionPct": 8.16,
+        "statementReductionPct": 74.35,
+        "isPureMinification": true
+      },
+      "byteIdenticalToV2Frames": 720,
+      "sha256": "41db959cd124daac5002982dc662e8e73d05a6d7dbdb5a243196aecb7ce96f7f"
+    },
+    "d1": {
+      "role": "Round 1 — Scaffold & Pass Pruning (lab-study)",
+      "complexity": {
+        "file": "experiments/noctiluca-distill-v1/d1.js",
+        "rawCodePoints": 16314,
+        "xWeightedLength": 16314,
+        "nonEmptyLines": 313,
+        "tokenCount": 6267,
+        "canonicalBytes": 8070,
+        "gzipBytes": 2451,
+        "statementEst": 495,
+        "tier": "lab-study"
+      },
+      "deltasVsV2": {
+        "rawCharReductionPct": 47.24,
+        "tokenReductionPct": 31.28,
+        "canonicalReductionPct": 36.61,
+        "gzipReductionPct": 17.34,
+        "statementReductionPct": 46.2,
+        "isPureMinification": false
+      },
+      "render": {
+        "drawMsMedian": 3.6,
+        "drawMsP95": 3.9,
+        "drawMsMax": 13.7,
+        "framesWritten": 720
+      },
+      "vitality": {
+        "pass": true,
+        "overallL1": 0.07842,
+        "lateToPeakRatio": 0.925,
+        "secondHalfNoveltyL1": 0.07337,
+        "varianceRetention4x": 0.894,
+        "vetoes": [],
+        "warnings": []
+      },
+      "physicsAndEcology": {
+        "candidate": "d1",
+        "fluidInvariants": {
+          "basinRadiusPx": 182,
+          "vorticesMax": 42,
+          "maxDivergence4thOrder": 6.698e-12,
+          "maxWallNormalVel": 4.996e-15,
+          "maxVortexRadiusPx": 175,
+          "maxMineralDrift": 0.80475,
+          "maxMechanoluminescence": 0.94
+        },
+        "intactEcology": {
+          "hunterPathLenPx": [
+            1278.2,
+            1187.15
+          ],
+          "totalHunterPathLenPx": 2465.35,
+          "maxHunterRadiusPx": [
+            136,
+            136
+          ],
+          "minHunterDistPx": 32.33,
+          "minPreyToHunterPx": 9.44,
+          "closeEncountersUnder45Px": 11802
+        },
+        "sensoryCounterfactual": {
+          "maxHunterDivergencePx": [
+            223.67,
+            271.05
+          ],
+          "meanMaxHunterDivergencePx": 247.36,
+          "maxPreyMeanDisplacementPx": 210.89,
+          "noSensoryMinPreyToHunterPx": 0.19,
+          "vacuoleClearanceRatio": 48.6,
+          "noSensoryCloseEncountersUnder45Px": 25901,
+          "closeEncounterSuppressionRatio": 2.19
+        },
+        "severedCouplingControl": {
+          "frame1StateDiff": 0,
+          "maxMuscularPhaseDiffVsIntact": 0,
+          "hunterPathLenPx": [
+            0,
+            0
+          ],
+          "vorticesMax": 0,
+          "maxMineralDrift": 0,
+          "maxMechanoluminescence": 0
+        },
+        "pass": true
+      },
+      "sha256": "e7076fb50be4acbb4139908c0c2aaf95e39b82937fa89b6006d107476a630860"
+    },
+    "d2": {
+      "role": "Round 2 — Mathematical Law Unification (micro-law)",
+      "complexity": {
+        "file": "experiments/noctiluca-distill-v1/d2.js",
+        "rawCodePoints": 11562,
+        "xWeightedLength": 11562,
+        "nonEmptyLines": 227,
+        "tokenCount": 4410,
+        "canonicalBytes": 5609,
+        "gzipBytes": 1799,
+        "statementEst": 352,
+        "tier": "micro-law"
+      },
+      "deltasVsV2": {
+        "rawCharReductionPct": 62.61,
+        "tokenReductionPct": 51.64,
+        "canonicalReductionPct": 55.94,
+        "gzipReductionPct": 39.33,
+        "statementReductionPct": 61.74,
+        "isPureMinification": false
+      },
+      "render": {
+        "drawMsMedian": 3.3,
+        "drawMsP95": 3.6,
+        "drawMsMax": 8.9,
+        "framesWritten": 720
+      },
+      "vitality": {
+        "pass": true,
+        "overallL1": 0.07987,
+        "lateToPeakRatio": 0.847,
+        "secondHalfNoveltyL1": 0.08218,
+        "varianceRetention4x": 0.832,
+        "vetoes": [],
+        "warnings": []
+      },
+      "physicsAndEcology": {
+        "candidate": "d2",
+        "fluidInvariants": {
+          "basinRadiusPx": 182,
+          "vorticesMax": 42,
+          "maxDivergence4thOrder": 4.108e-12,
+          "maxWallNormalVel": 6.661e-15,
+          "maxVortexRadiusPx": 175,
+          "maxMineralDrift": 0.95,
+          "maxMechanoluminescence": 1
+        },
+        "intactEcology": {
+          "hunterPathLenPx": [
+            1446.39,
+            1146.58
+          ],
+          "totalHunterPathLenPx": 2592.97,
+          "maxHunterRadiusPx": [
+            136,
+            136
+          ],
+          "minHunterDistPx": 63.32,
+          "minPreyToHunterPx": 3.56,
+          "closeEncountersUnder45Px": 15079
+        },
+        "sensoryCounterfactual": {
+          "maxHunterDivergencePx": [
+            225.29,
+            223.73
+          ],
+          "meanMaxHunterDivergencePx": 224.51,
+          "maxPreyMeanDisplacementPx": 154.09,
+          "noSensoryMinPreyToHunterPx": 0.4,
+          "vacuoleClearanceRatio": 9,
+          "noSensoryCloseEncountersUnder45Px": 26534,
+          "closeEncounterSuppressionRatio": 1.76
+        },
+        "severedCouplingControl": {
+          "frame1StateDiff": 0,
+          "maxMuscularPhaseDiffVsIntact": 0,
+          "hunterPathLenPx": [
+            0,
+            0
+          ],
+          "vorticesMax": 0,
+          "maxMineralDrift": 0,
+          "maxMechanoluminescence": 0
+        },
+        "pass": true
+      },
+      "sha256": "b38be474b1011ba9ca494f796a4c2f1dc4bf4abb1e562b62fc4c6a0a1fbca621"
+    },
+    "d2_control": {
+      "render": {
+        "drawMsMedian": 0.2,
+        "drawMsMax": 6.1
+      },
+      "vitality": {
+        "pass": true,
+        "overallL1": 0.01305,
+        "secondHalfNoveltyL1": 0.00722
+      }
+    }
+  },
+  "artifacts": {
+    "brief": {
+      "file": "brief.md",
+      "sha256": "f4faef70281c5245e32df98a42a59d998200827d8912445a8f7961281f528584"
+    },
+    "selection": {
+      "file": "selection.md"
+    },
+    "verifier": {
+      "file": "check-distill.mjs",
+      "sha256": "74035d02f2d5c9ec8bb85f5954018b870184a0f467da685e0fb10be4509532c6"
+    },
+    "mp4": {
+      "file": "noctiluca-d2.mp4",
+      "sha256": "ea996b5e047c7cf8811ed873fa466ca6e1e1cd7bfaa54823ab3fc8c5d2e74685"
+    },
+    "comparison": {
+      "file": "comparison.jpg",
+      "sha256": "1f9a92e852b9212a7e012b00b0667ad69b421877aadd9dc55546db722e79ce68"
+    }
+  },
+  "swapPairJury": {
+    "protocol": "Blinded bidirectional Swap-Pair (4 pairs x 2 orders x 2 model families = 16 independent trials)",
+    "families": {
+      "gemini": "Gemini native 12s H.264 MP4 (read_file)",
+      "claude": "Claude deterministic 12-frame 1-fps JPEG contact strips (claude -p Read)"
+    },
+    "stability": {
+      "geminiConsistentPairs": 4,
+      "geminiHardFlips": 0,
+      "claudeConsistentPairs": 4,
+      "claudeHardFlips": 0
+    },
+    "pairs": [
+      {
+        "id": "distill_d1_vs_v2",
+        "set": "distill_vs_prototype",
+        "label": "Distilled d1 vs Noctiluca v2",
+        "groundTruth": null,
+        "familyA": "Y",
+        "familyB": "Y",
+        "juryWinner": "Y",
+        "juryStatus": "consensus_win",
+        "gemini": {
+          "id": "distill_d1_vs_v2",
+          "set": "distill_vs_prototype",
+          "label": "Distilled d1 vs Noctiluca v2",
+          "clipX": "distill_d1",
+          "clipY": "noctiluca_v2",
+          "groundTruth": null,
+          "fwdRaw": "clip_2",
+          "fwdConfidence": "clear",
+          "fwdCanonical": "Y",
+          "revRaw": "clip_1",
+          "revConfidence": "clear",
+          "revCanonical": "Y",
+          "swapStatus": "consistent_win",
+          "canonicalWinner": "Y",
+          "strength": "clear",
+          "canonicalAxes": {
+            "felt_physics": "Y",
+            "temporal_arc": "Y",
+            "materiality": "Y",
+            "visual_poise": "Y"
+          }
+        },
+        "claude": {
+          "id": "distill_d1_vs_v2",
+          "set": "distill_vs_prototype",
+          "label": "Distilled d1 vs Noctiluca v2",
+          "clipX": "distill_d1",
+          "clipY": "noctiluca_v2",
+          "groundTruth": null,
+          "fwdRaw": "clip_2",
+          "fwdConfidence": "slight",
+          "fwdCanonical": "Y",
+          "revRaw": "clip_1",
+          "revConfidence": "slight",
+          "revCanonical": "Y",
+          "swapStatus": "consistent_win",
+          "canonicalWinner": "Y",
+          "strength": "slight",
+          "canonicalAxes": {
+            "felt_physics": "Y",
+            "temporal_arc": "tie",
+            "materiality": "Y",
+            "visual_poise": "conflict"
+          }
+        }
+      },
+      {
+        "id": "distill_d2_vs_v2",
+        "set": "distill_vs_prototype",
+        "label": "Distilled d2 vs Noctiluca v2",
+        "groundTruth": null,
+        "familyA": "Y",
+        "familyB": "Y",
+        "juryWinner": "Y",
+        "juryStatus": "consensus_win",
+        "gemini": {
+          "id": "distill_d2_vs_v2",
+          "set": "distill_vs_prototype",
+          "label": "Distilled d2 vs Noctiluca v2",
+          "clipX": "distill_d2",
+          "clipY": "noctiluca_v2",
+          "groundTruth": null,
+          "fwdRaw": "clip_2",
+          "fwdConfidence": "clear",
+          "fwdCanonical": "Y",
+          "revRaw": "clip_1",
+          "revConfidence": "clear",
+          "revCanonical": "Y",
+          "swapStatus": "consistent_win",
+          "canonicalWinner": "Y",
+          "strength": "clear",
+          "canonicalAxes": {
+            "felt_physics": "Y",
+            "temporal_arc": "Y",
+            "materiality": "Y",
+            "visual_poise": "Y"
+          }
+        },
+        "claude": {
+          "id": "distill_d2_vs_v2",
+          "set": "distill_vs_prototype",
+          "label": "Distilled d2 vs Noctiluca v2",
+          "clipX": "distill_d2",
+          "clipY": "noctiluca_v2",
+          "groundTruth": null,
+          "fwdRaw": "clip_2",
+          "fwdConfidence": "slight",
+          "fwdCanonical": "Y",
+          "revRaw": "clip_1",
+          "revConfidence": "slight",
+          "revCanonical": "Y",
+          "swapStatus": "consistent_win",
+          "canonicalWinner": "Y",
+          "strength": "slight",
+          "canonicalAxes": {
+            "felt_physics": "Y",
+            "temporal_arc": "conflict",
+            "materiality": "Y",
+            "visual_poise": "conflict"
+          }
+        }
+      },
+      {
+        "id": "distill_d2_vs_d1",
+        "set": "distill_ladder",
+        "label": "Distilled d2 vs Distilled d1",
+        "groundTruth": null,
+        "familyA": "Y",
+        "familyB": "X",
+        "juryWinner": "tie",
+        "juryStatus": "inter_family_conflict",
+        "gemini": {
+          "id": "distill_d2_vs_d1",
+          "set": "distill_ladder",
+          "label": "Distilled d2 vs Distilled d1",
+          "clipX": "distill_d2",
+          "clipY": "distill_d1",
+          "groundTruth": null,
+          "fwdRaw": "clip_2",
+          "fwdConfidence": "clear",
+          "fwdCanonical": "Y",
+          "revRaw": "clip_1",
+          "revConfidence": "clear",
+          "revCanonical": "Y",
+          "swapStatus": "consistent_win",
+          "canonicalWinner": "Y",
+          "strength": "clear",
+          "canonicalAxes": {
+            "felt_physics": "Y",
+            "temporal_arc": "Y",
+            "materiality": "Y",
+            "visual_poise": "Y"
+          }
+        },
+        "claude": {
+          "id": "distill_d2_vs_d1",
+          "set": "distill_ladder",
+          "label": "Distilled d2 vs Distilled d1",
+          "clipX": "distill_d2",
+          "clipY": "distill_d1",
+          "groundTruth": null,
+          "fwdRaw": "clip_1",
+          "fwdConfidence": "slight",
+          "fwdCanonical": "X",
+          "revRaw": "clip_2",
+          "revConfidence": "slight",
+          "revCanonical": "X",
+          "swapStatus": "consistent_win",
+          "canonicalWinner": "X",
+          "strength": "slight",
+          "canonicalAxes": {
+            "felt_physics": "X",
+            "temporal_arc": "X",
+            "materiality": "X",
+            "visual_poise": "Y"
+          }
+        }
+      },
+      {
+        "id": "causal_d2_vs_ctrl",
+        "set": "causal_ablation",
+        "label": "Distilled d2 vs Severed Control",
+        "groundTruth": "X",
+        "familyA": "X",
+        "familyB": "X",
+        "juryWinner": "X",
+        "juryStatus": "consensus_win",
+        "gemini": {
+          "id": "causal_d2_vs_ctrl",
+          "set": "causal_ablation",
+          "label": "Distilled d2 vs Severed Control",
+          "clipX": "distill_d2",
+          "clipY": "d2_control",
+          "groundTruth": "X",
+          "fwdRaw": "clip_1",
+          "fwdConfidence": "clear",
+          "fwdCanonical": "X",
+          "revRaw": "clip_2",
+          "revConfidence": "clear",
+          "revCanonical": "X",
+          "swapStatus": "consistent_win",
+          "canonicalWinner": "X",
+          "strength": "clear",
+          "canonicalAxes": {
+            "felt_physics": "X",
+            "temporal_arc": "X",
+            "materiality": "X",
+            "visual_poise": "conflict"
+          }
+        },
+        "claude": {
+          "id": "causal_d2_vs_ctrl",
+          "set": "causal_ablation",
+          "label": "Distilled d2 vs Severed Control",
+          "clipX": "distill_d2",
+          "clipY": "d2_control",
+          "groundTruth": "X",
+          "fwdRaw": "clip_1",
+          "fwdConfidence": "clear",
+          "fwdCanonical": "X",
+          "revRaw": "clip_2",
+          "revConfidence": "clear",
+          "revCanonical": "X",
+          "swapStatus": "consistent_win",
+          "canonicalWinner": "X",
+          "strength": "clear",
+          "canonicalAxes": {
+            "felt_physics": "X",
+            "temporal_arc": "X",
+            "materiality": "X",
+            "visual_poise": "Y"
+          }
+        }
+      }
+    ],
+    "rawTrials": {
+      "gemini": {
+        "distill_d1_vs_v2_fwd": {
+          "trial": "t01",
+          "winner": "clip_2",
+          "confidence": "clear",
+          "axes": {
+            "felt_physics": "clip_2",
+            "temporal_arc": "clip_2",
+            "materiality": "clip_2",
+            "visual_poise": "clip_2"
+          },
+          "rationale": "clip_2 renders the rays with intricate internal skeletal veining and soft bioluminescent halos that integrate far more naturally into the fluid than clip_1's flat-filled vector shapes. clip_2 also sustains crisper vortex eddies and more fluidly arcing fish schools across the full 12 seconds, whereas clip_1's fluid softens into broader patches and its fish tighten into a denser clump."
+        },
+        "distill_d1_vs_v2_rev": {
+          "trial": "t02",
+          "winner": "clip_1",
+          "confidence": "clear",
+          "axes": {
+            "felt_physics": "clip_1",
+            "temporal_arc": "clip_1",
+            "materiality": "clip_1",
+            "visual_poise": "clip_1"
+          },
+          "rationale": "clip_1 renders the two rays with translucent veined membranes and soft bioluminescent halos that integrate organically into the swirling fluid, whereas clip_2 uses flat solid-filled shapes with stiff or kinked trailing filaments (e.g., 00:07, 00:11). clip_1 also sustains richer second-half choreography as the darting schools dynamically split and curve along sharper vortices while clip_2 temporarily clumps into a single dense pack."
+        },
+        "distill_d2_vs_v2_fwd": {
+          "trial": "t03",
+          "winner": "clip_2",
+          "confidence": "clear",
+          "axes": {
+            "felt_physics": "clip_2",
+            "temporal_arc": "clip_2",
+            "materiality": "clip_2",
+            "visual_poise": "clip_2"
+          },
+          "rationale": "clip_2 renders translucent, veined bioluminescent rays and silk-like fluid vortices that remain crisp and luminous across all 12 seconds without colliding. clip_1 uses flat solid-fill rays that overlap awkwardly at 00:11, while its fish occasionally align into rigid rows and its fluid dims into murky patches."
+        },
+        "distill_d2_vs_v2_rev": {
+          "trial": "t04",
+          "winner": "clip_1",
+          "confidence": "clear",
+          "axes": {
+            "felt_physics": "clip_1",
+            "temporal_arc": "clip_1",
+            "materiality": "clip_1",
+            "visual_poise": "clip_1"
+          },
+          "rationale": "clip_1 renders translucent, veined, bioluminescent rays with supple tail curvature gliding through silky, enduring fluid vortices without colliding. clip_2 uses flat, stiffly outlined vector-like rays that overlap awkwardly at 00:11, while its fluid darkens into murky blotches and its particles form rigid lines and tangled clumps."
+        },
+        "distill_d2_vs_d1_fwd": {
+          "trial": "t05",
+          "winner": "clip_2",
+          "confidence": "clear",
+          "axes": {
+            "felt_physics": "clip_2",
+            "temporal_arc": "clip_2",
+            "materiality": "clip_2",
+            "visual_poise": "clip_2"
+          },
+          "rationale": "clip_2 maintains silky, luminous fluid vortices, organic curved ray silhouettes, and cohesive schooling arcs across all 12 seconds without overlapping rays. In contrast, clip_1's fluid dims in the final seconds, its school fragments into scattered lines and knots, and the two rays collide and overlap at 00:11."
+        },
+        "distill_d2_vs_d1_rev": {
+          "trial": "t06",
+          "winner": "clip_1",
+          "confidence": "clear",
+          "axes": {
+            "felt_physics": "clip_1",
+            "temporal_arc": "clip_1",
+            "materiality": "clip_1",
+            "visual_poise": "clip_1"
+          },
+          "rationale": "clip_1 maintains lush, luminous fluid swirl across the full 12s, organic spine flexing with delicate wake trails on the rays, and sleekly aligned schooling that bows cleanly around swimmers. clip_2 turns murky in large regions, tangles and fragments the school into clumps and stray lines, and ends with the two rays directly overlapping at 00:11."
+        },
+        "causal_d2_vs_ctrl_fwd": {
+          "trial": "t07",
+          "winner": "clip_1",
+          "confidence": "clear",
+          "axes": {
+            "felt_physics": "clip_1",
+            "temporal_arc": "clip_1",
+            "materiality": "clip_1",
+            "visual_poise": "tie"
+          },
+          "rationale": "Clip_1 shows active swimming rays generating swirling fluid vortices and dynamic schooling behavior across the 12 seconds, whereas clip_2 leaves both rays frozen in place while a rigid wave pattern rotates and minnows orbit in a fixed ring, clipping through the rays. Clip_1 has minor minnow clumping mid-clip and a brief ray overlap at 00:11, balancing visual poise against clip_2's static symmetry."
+        },
+        "causal_d2_vs_ctrl_rev": {
+          "trial": "t08",
+          "winner": "clip_2",
+          "confidence": "clear",
+          "axes": {
+            "felt_physics": "clip_2",
+            "temporal_arc": "clip_2",
+            "materiality": "clip_2",
+            "visual_poise": "clip_2"
+          },
+          "rationale": "In clip_1 the two rays remain completely frozen in place while the fish orbit a static ring and pass directly over them without interaction. In clip_2 the rays actively swim through the circular basin, shedding swirling fluid vortices that drive cohesive, responsive schooling and scattering across the full 12 seconds."
+        }
+      },
+      "claude": {
+        "distill_d1_vs_v2_fwd": {
+          "trial": "t01",
+          "winner": "clip_2",
+          "confidence": "slight",
+          "axes": {
+            "felt_physics": "clip_2",
+            "temporal_arc": "tie",
+            "materiality": "clip_2",
+            "visual_poise": "clip_1"
+          },
+          "rationale": "Both clips start from the same ripple state. In clip_2 the vortex cores stay crisp and the filaments fine, and its leaves are more tactile, with veins and a soft glow. Clip_1 blurs into soft, diffuse blobs that look less physical, though its composition is calmer and less cluttered."
+        },
+        "distill_d1_vs_v2_rev": {
+          "trial": "t02",
+          "winner": "clip_1",
+          "confidence": "slight",
+          "axes": {
+            "felt_physics": "clip_1",
+            "temporal_arc": "tie",
+            "materiality": "clip_1",
+            "visual_poise": "clip_1"
+          },
+          "rationale": "Both clips open identically, but clip_1 keeps crisp vortex filaments and fine shear structure, and its creatures read as translucent and glowing with visible veins. Clip_2 diffuses into soft, blurry blobs and its creatures look flatter and more opaque, though its gradual settling gives a similarly coherent arc."
+        },
+        "distill_d2_vs_v2_fwd": {
+          "trial": "t03",
+          "winner": "clip_2",
+          "confidence": "slight",
+          "axes": {
+            "felt_physics": "clip_2",
+            "temporal_arc": "clip_2",
+            "materiality": "clip_2",
+            "visual_poise": "tie"
+          },
+          "rationale": "In clip_2, the opening rings break up gradually into fine, layered vortices, and the leaves have veins and a soft glow; the swarms also stay coherent. Clip_1 has strong dark contrast and a calmer late phase, but it turns turbulent all at once, its leaves look flat, its swarms scatter, and its leaves overlap in the last frame."
+        },
+        "distill_d2_vs_v2_rev": {
+          "trial": "t04",
+          "winner": "clip_1",
+          "confidence": "slight",
+          "axes": {
+            "felt_physics": "clip_1",
+            "temporal_arc": "clip_2",
+            "materiality": "clip_1",
+            "visual_poise": "clip_1"
+          },
+          "rationale": "Clip 1's fluid has finer, more coherent vortex filaments, and its translucent veined leaves have a soft glow. Its swarms also stay together and its compositions stay balanced. Clip 2 has a more legible arc as the flow darkens and calms, but its leaves are flat and opaque, its swarms scatter, and the last frame ends on two overlapping leaves."
+        },
+        "distill_d2_vs_d1_fwd": {
+          "trial": "t05",
+          "winner": "clip_1",
+          "confidence": "slight",
+          "axes": {
+            "felt_physics": "clip_1",
+            "temporal_arc": "clip_1",
+            "materiality": "clip_1",
+            "visual_poise": "clip_2"
+          },
+          "rationale": "Clip_1's rings break into fine, ink-like vortex filaments, and its school goes from ordered to scattered over the clip, which feels more physical and gives a clearer arc. Clip_2 has cleaner composition, a school that stays together and more detailed leaves, but its fluid settles early into a uniform, lava-lamp blob texture."
+        },
+        "distill_d2_vs_d1_rev": {
+          "trial": "t06",
+          "winner": "clip_2",
+          "confidence": "slight",
+          "axes": {
+            "felt_physics": "clip_2",
+            "temporal_arc": "clip_2",
+            "materiality": "clip_2",
+            "visual_poise": "clip_1"
+          },
+          "rationale": "Clip_2 shows finer, more varied vortex filaments, and its particles shear and spread along the flow, so the turbulence reads as real advection that decays over the 12 seconds. Clip_1 settles into a repetitive pattern of evenly spaced bright blobs with particles that stay clumped, though its composition is more evenly balanced and less cluttered than clip_2's overlapping leaves at the end."
+        },
+        "causal_d2_vs_ctrl_fwd": {
+          "trial": "t07",
+          "winner": "clip_1",
+          "confidence": "clear",
+          "axes": {
+            "felt_physics": "clip_1",
+            "temporal_arc": "clip_1",
+            "materiality": "clip_1",
+            "visual_poise": "clip_2"
+          },
+          "rationale": "In clip_1 the concentric rings break up into turbulent swirls; the leaves and particle swarms move with that flow, giving it a clear arc and a liquid feel. Clip_2 looks cleaner and calmer, but the rings and both leaves barely move and only the particles circle, so it reads as nearly static."
+        },
+        "causal_d2_vs_ctrl_rev": {
+          "trial": "t08",
+          "winner": "clip_2",
+          "confidence": "clear",
+          "axes": {
+            "felt_physics": "clip_2",
+            "temporal_arc": "clip_2",
+            "materiality": "clip_2",
+            "visual_poise": "clip_1"
+          },
+          "rationale": "Clip_2 starts from the ordered rings and breaks into turbulent vortices that carry the leaves and particle swarms, so it has believable fluid physics, a clear order-to-chaos arc and a rich look to the water. Clip_1 is calmer and better composed, but its rings and leaves stay frozen, and only the particles drift, so it reads as nearly static."
+        }
+      }
+    }
+  },
+  "outcome": {
+    "technicalCompressionAchieved": true,
+    "microLawAchievedBy": "d2.js",
+    "blindNonInferiorityVsV2Passed": false,
+    "artisticEliteRetained": "experiments/predator-prey-wake-v1/v2.js",
+    "finding": "d2.js genuinely crossed into micro-law (4,410 tokens [-51.6%], 1,799 B gzip [-39.3%], 3.3 ms @ 60 fps, Grade-1 fluid/ecological causality intact, unanimous Swap-Pair ablation pass). However, both d1 and d2 lost unanimously against Noctiluca v2 across both blind judge families, showing that 400x400 silk sharpness and veined skeletal ray craft remain load-bearing aesthetics in this procedural architecture."
+  }
+}
