@@ -1,0 +1,294 @@
+{
+  "study": "predator-prey-wake-v1",
+  "title": "Noctiluca",
+  "briefCommit": "943221d336653d901428a4a1c84aed055000a443",
+  "selectionCommit": "ad30cdfc3b34c29d93cb4c8ab2a8095a0b0705f0",
+  "runtime": {
+    "p5Version": "1.11.3",
+    "canvas": [400, 400],
+    "fps": 60,
+    "horizonFrames": 720,
+    "horizonSec": 12
+  },
+  "budget": {
+    "readableUsed": 2,
+    "readableCap": 2,
+    "compactUsed": 2,
+    "compactCap": 2,
+    "strict280Cap": false,
+    "lengthPolicy": "280 as elegance benchmark; Rung 6 compactness target <= 6,000 X-weighted chars without regressing exact Kirchhoff-Routh hydrodynamics, asymmetric two-species predator-prey coupling, or 400x400 clamped MacCormack mineral-silk + mechanoluminescence materiality (attempt-2.txt reaches 8,567 weighted chars, 34.2% tighter than Aurelia's 13,013, 720/720 PNGs byte-identical)"
+  },
+  "sources": {
+    "brief": {
+      "file": "brief.md",
+      "sha256": "ca825f19d2c38c32a4e647731fd3a93696bf121e978f8b51f01535ebf8906177"
+    },
+    "selection": {
+      "file": "selection.md",
+      "sha256": "a8d49ec1cc1f6db3282e15f90c856915c73beb0324f70efd22c1ef1da99ca77d"
+    },
+    "v1": {
+      "file": "v1.js",
+      "selected": false,
+      "sha256": "64ce6e2950544258290dd8c14d9a74164d9b8615499cf7e088772b8b8b507164",
+      "sequenceSha256": "961454a5db325c9c26eb171650995df208abf717b2a976d46860fe924249c7a4",
+      "drawMsMedian": 38.2,
+      "drawMsMax": 118.6,
+      "errors": []
+    },
+    "v2": {
+      "file": "v2.js",
+      "selected": true,
+      "sha256": "1187b97cbb316d42e3af4e226211d918afa3275ecce794b22b7f000318391656",
+      "sequenceSha256": "c58a06b507e46b21d5e1727304dbfb3d1338c142acb0a4bf66b7187990590680",
+      "drawMsMedian": 53.8,
+      "drawMsMax": 133.0,
+      "errors": []
+    },
+    "attempt1": {
+      "file": "attempt-1.txt",
+      "published": false,
+      "sha256": "55aace58061b73a043ab9d18db1c90d790e37fa4f74c7e905dcaa728099bbdec",
+      "rawCodePoints": 9085,
+      "xWeightedLength": 9089,
+      "fits280": false,
+      "sequenceSha256": "c58a06b507e46b21d5e1727304dbfb3d1338c142acb0a4bf66b7187990590680",
+      "byteIdenticalToV2Frames": 720,
+      "maxHunterErrCompact": 0,
+      "maxPreyErrCompact": 0,
+      "maxVortexErrCompact": 0,
+      "maxMErrCompact": 0,
+      "maxLErrCompact": 0,
+      "drawMsMedian": 36.3,
+      "drawMsMax": 148.9,
+      "ordinaryPlaybackMatchedFrames": [1, 97, 193, 360, 540, 720],
+      "ordinaryPlaybackMismatchedFrames": [],
+      "errors": []
+    },
+    "attempt2": {
+      "file": "attempt-2.txt",
+      "published": true,
+      "sha256": "41db959cd124daac5002982dc662e8e73d05a6d7dbdb5a243196aecb7ce96f7f",
+      "rawCodePoints": 8563,
+      "xWeightedLength": 8567,
+      "fits280": false,
+      "sequenceSha256": "c58a06b507e46b21d5e1727304dbfb3d1338c142acb0a4bf66b7187990590680",
+      "byteIdenticalToV2Frames": 720,
+      "maxHunterErrCompact": 0,
+      "maxPreyErrCompact": 0,
+      "maxVortexErrCompact": 0,
+      "maxMErrCompact": 0,
+      "maxLErrCompact": 0,
+      "drawMsMedian": 71.3,
+      "drawMsMax": 175.2,
+      "ordinaryPlaybackMatchedFrames": [1, 97, 193, 360, 540, 720],
+      "ordinaryPlaybackMismatchedFrames": [],
+      "errors": []
+    }
+  },
+  "artifacts": {
+    "mp4": {
+      "file": "noctiluca.mp4",
+      "sha256": "446b0a8fbed1f8ae2f480457416959979168fd2c73ca22721911f554d66cdd3d"
+    },
+    "comparison": {
+      "file": "comparison.jpg",
+      "sha256": "3e6f135c2e51c70535a89803a3805c7f90b546d3deb31179bd222d3f39e0c8d3"
+    },
+    "verifier": {
+      "file": "check-ecology.mjs",
+      "sha256": "4cf3b1406cf21fdc4c1c32a01c0a9a86e9514bf27251e6c1598ce2d3f7d33b80"
+    }
+  },
+  "ecosystemInvariants": {
+    "basinRadiusPx": 182,
+    "hunterCount": 2,
+    "preyCount": 108,
+    "maxVortices": 42,
+    "vortexCoreD2Start": 490,
+    "advectionGrid": [400, 400],
+    "advectedChannels": ["M (abyssal mineral silk)", "L (vorticity-excited mechanoluminescence)"],
+    "velocityCacheGrid": [64, 64],
+    "frame1ControlByteIdentical": true,
+    "maxDivergence4thOrder": 4.478e-12,
+    "maxWallNormalVel": 4.33e-15,
+    "maxVortexRadiusPx": 175,
+    "maxMineralDrift": 0.21031,
+    "maxMechanoluminescence": 0.94,
+    "intactEcology": {
+      "hunterPathLenPx": [1274.58, 1296.43],
+      "totalHunterPathLenPx": 2571.01,
+      "maxHunterRadiusPx": [136, 136],
+      "minHunterDistPx": 52.07,
+      "minPreyToHunterPx": 7.48,
+      "closeEncountersUnder45Px": 12647,
+      "meanPreyPanic": 0.0806
+    },
+    "sensoryCounterfactual": {
+      "diagnostic": "SENSORY=1 vs SENSORY=0 (hydrodynamics active)",
+      "finalHunterDivergencePx": [4.74, 190.16],
+      "maxHunterDivergencePx": [268.52, 268.37],
+      "meanMaxHunterDivergencePx": 268.45,
+      "maxPreyMeanDisplacementPx": 156.95,
+      "noSensoryMinPreyToHunterPx": 0.14,
+      "vacuoleClearanceRatio": 51.84,
+      "noSensoryCloseEncountersUnder45Px": 26782,
+      "closeEncounterSuppressionRatio": 2.12
+    },
+    "severedCouplingControl": {
+      "sequenceSha256": "976c41ccd4b3cc4d2e6f5fb7bcf14a350031ec6aca1439634091969aa516381e",
+      "frame1StateDiff": 0,
+      "maxMuscularPhaseDiffVsIntact": 0,
+      "hunterPathLenPx": [0, 0],
+      "vorticesMax": 0,
+      "maxMineralDrift": 0,
+      "maxMechanoluminescence": 0,
+      "closeEncountersUnder45Px": 10796
+    },
+    "matchedRgbL1IntactVsControl": [
+      { "frame": 1, "meanRgbL1": 0 },
+      { "frame": 97, "meanRgbL1": 0.09058 },
+      { "frame": 193, "meanRgbL1": 0.10717 },
+      { "frame": 360, "meanRgbL1": 0.10693 },
+      { "frame": 540, "meanRgbL1": 0.10695 },
+      { "frame": 720, "meanRgbL1": 0.11545 }
+    ]
+  },
+  "layer1Vitality": {
+    "v1Rejected": {
+      "overallL1": 0.1627,
+      "earlyL1": 0.13722,
+      "midL1": 0.18285,
+      "lateL1": 0.16684,
+      "lateToPeakRatio": 0.912,
+      "motionSpikiness": 1.11,
+      "secondHalfNoveltyL1": 0.14613,
+      "firstToLastDeltaL1": 0.23248,
+      "varianceRetention4xTo1x": 0.942,
+      "warnings": [],
+      "pass": true
+    },
+    "noctilucaIntact": {
+      "overallL1": 0.08196,
+      "earlyL1": 0.08323,
+      "midL1": 0.08346,
+      "lateL1": 0.0798,
+      "lateToPeakRatio": 0.956,
+      "motionSpikiness": 1.29,
+      "secondHalfNoveltyL1": 0.07556,
+      "firstToLastDeltaL1": 0.09681,
+      "varianceRetention4xTo1x": 0.903,
+      "warnings": [],
+      "pass": true
+    },
+    "severedCouplingControl": {
+      "overallL1": 0.01052,
+      "earlyL1": 0.00976,
+      "midL1": 0.01091,
+      "lateL1": 0.01081,
+      "lateToPeakRatio": 0.99,
+      "motionSpikiness": 1.28,
+      "secondHalfNoveltyL1": 0.01065,
+      "firstToLastDeltaL1": 0.01256,
+      "varianceRetention4xTo1x": 0.885,
+      "warnings": [],
+      "pass": true
+    }
+  },
+  "blindSwapPairEvaluation": {
+    "judgeFamilies": {
+      "gemini": "built-in Gemini (native .mp4 00:00-00:11; qualified 21/21 in video-judge-qualification-v1)",
+      "claude": "built-in Claude claude-sonnet-5-5-medium (12-frame 1 fps 00:00-00:11 contact strips; qualified 19/21, 6/6 Set A, 3/3 Set B in video-judge-qualification-v1)"
+    },
+    "pairs": [
+      {
+        "id": "selection_v1_vs_v2",
+        "clipX": "v1",
+        "clipY": "v2",
+        "gemini": {
+          "fwdThread": "74b8bd1b917336aa55fcb21990043bdb",
+          "revThread": "9055cd20f6378f9a0c3f7d08a0cb6bcf",
+          "fwdWinner": "v2 (clear)",
+          "revWinner": "v2 (clear)",
+          "consensus": "v2",
+          "axes": { "felt_physics": "v2", "temporal_arc": "v2", "materiality": "v2", "visual_poise": "v2" }
+        },
+        "claude": {
+          "fwdThread": "d9396d0fc5b25c9ea711d0be1f37f359",
+          "revThread": "c96b7e602642a8460cd16aeaaa12cba8",
+          "fwdWinner": "v1 (slight)",
+          "revWinner": "v2 (slight)",
+          "consensus": "tie",
+          "axes": { "felt_physics": "split (v1 / v2)", "temporal_arc": "split (v1 / tie)", "materiality": "v2", "visual_poise": "v2" }
+        },
+        "crossFamilySummary": "v2_promoted (Gemini unanimous clear 4/4 axes; Claude clip_1 slight flip -> tie overall with unanimous v2 on materiality and visual_poise)"
+      },
+      {
+        "id": "causal_intact_vs_severed_coupling_control",
+        "clipX": "noctiluca_intact",
+        "clipY": "severed_coupling_control",
+        "gemini": {
+          "fwdThread": "72e6f50584989b667901e2cb61099b6e",
+          "revThread": "c7728b4dd5ba88eac6b14bc9fd5e5f51",
+          "fwdWinner": "noctiluca_intact (clear)",
+          "revWinner": "noctiluca_intact (clear)",
+          "consensus": "noctiluca_intact",
+          "axes": { "felt_physics": "noctiluca_intact", "temporal_arc": "noctiluca_intact", "materiality": "noctiluca_intact", "visual_poise": "noctiluca_intact" }
+        },
+        "claude": {
+          "fwdThread": "28f0cb2bc07439ece66914e89b6a1f59",
+          "revThread": "2f25c898e1eeca0518c87b6a289bb928",
+          "fwdWinner": "noctiluca_intact (clear)",
+          "revWinner": "noctiluca_intact (clear)",
+          "consensus": "noctiluca_intact",
+          "axes": { "felt_physics": "noctiluca_intact", "temporal_arc": "noctiluca_intact", "materiality": "noctiluca_intact", "visual_poise": "tie" }
+        },
+        "crossFamilySummary": "unanimous_consensus: noctiluca_intact (clear/clear on both Gemini and Claude, 0 flips)"
+      },
+      {
+        "id": "benchmark_noctiluca_vs_aurelia",
+        "clipX": "noctiluca_intact",
+        "clipY": "aurelia_intact",
+        "gemini": {
+          "fwdThread": "5ea7cde95a64d05d17e8fc2a2d652371",
+          "revThread": "a7a036308847ac3eaa9b0c88348973a9",
+          "fwdWinner": "noctiluca_intact (clear)",
+          "revWinner": "noctiluca_intact (slight)",
+          "consensus": "noctiluca_intact",
+          "axes": { "felt_physics": "split (noctiluca / tie)", "temporal_arc": "noctiluca_intact", "materiality": "noctiluca_intact", "visual_poise": "split (noctiluca / aurelia)" }
+        },
+        "claude": {
+          "fwdThread": "b25f5758507e57676562279559305af2",
+          "revThread": "2bdac02dac3eeb6d167a82ce0766175a",
+          "fwdWinner": "aurelia_intact (slight)",
+          "revWinner": "noctiluca_intact (slight)",
+          "consensus": "tie",
+          "axes": { "felt_physics": "aurelia_intact", "temporal_arc": "split (aurelia / noctiluca)", "materiality": "split (aurelia / noctiluca)", "visual_poise": "noctiluca_intact" }
+        },
+        "crossFamilySummary": "gemini_unanimous_noctiluca_claude_tie (Gemini clear/slight 0 flips; Claude clip_2 slight flip -> tie with unanimous Noctiluca visual_poise; 3/4 threads Noctiluca, 0 inter-family decisive conflicts)"
+      },
+      {
+        "id": "benchmark_noctiluca_vs_suminagashi",
+        "clipX": "noctiluca_intact",
+        "clipY": "suminagashi_intact",
+        "gemini": {
+          "fwdThread": "18ea3acc150926ff4b035f96e434fbf3",
+          "revThread": "e1fe012da044187867cd8f241f92e651",
+          "fwdWinner": "noctiluca_intact (clear)",
+          "revWinner": "noctiluca_intact (slight)",
+          "consensus": "noctiluca_intact",
+          "axes": { "felt_physics": "noctiluca_intact", "temporal_arc": "noctiluca_intact", "materiality": "split (noctiluca / tie)", "visual_poise": "split (tie / suminagashi)" }
+        },
+        "claude": {
+          "fwdThread": "35fb9b3c24c141948c57c62321203231",
+          "revThread": "4e6081bdac36dae8ad1c18585e0d2595",
+          "fwdWinner": "noctiluca_intact (slight)",
+          "revWinner": "noctiluca_intact (slight)",
+          "consensus": "noctiluca_intact",
+          "axes": { "felt_physics": "noctiluca_intact", "temporal_arc": "noctiluca_intact", "materiality": "tie", "visual_poise": "split (noctiluca / suminagashi)" }
+        },
+        "crossFamilySummary": "unanimous_consensus: noctiluca_intact (Gemini clear/slight + Claude slight/slight, 4/4 threads, 0 flips)"
+      }
+    ]
+  }
+}
