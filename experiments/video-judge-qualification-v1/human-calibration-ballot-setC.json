@@ -1,0 +1,23 @@
+{
+  "protocol": "video-judge-qualification-v1/Set-C",
+  "submittedAt": "2026-12-06T23:43:26.655Z",
+  "completedCount": 12,
+  "totalCount": 12,
+  "ratings": {
+    "C01": "X",
+    "C02": "X",
+    "C03": "Y",
+    "C04": "tie",
+    "C05": "tie",
+    "C06": "X",
+    "C07": "Y",
+    "C08": "X",
+    "C09": "Y",
+    "C10": "Y",
+    "C11": "tie",
+    "C12": "X"
+  },
+  "notes": {
+    "C11": "feels like im comparing two very different things"
+  }
+}

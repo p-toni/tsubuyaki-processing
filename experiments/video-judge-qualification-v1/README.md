@@ -54,13 +54,33 @@ Each clip is paired against its own lossless horizontal reflection (`hflip`) or 
 
 Across all 12 blind symmetry trials (6 Gemini + 6 Claude), every independent thread recognized the exact mirror reflection or 90° rotation across timestamps `00:00`–`00:11` and abstained cleanly as `"tie"`.
 
-## Set C — Sealed Prospective Human Calibration Commitment (`C01–C12`)
+## Set C — Unsealed Prospective Human Calibration Results (`C01–C12`)
 
-To keep human calibration strictly blind, **individual Set C predictions for both families are intentionally omitted from this README** until a human ballot is scored.
+After SHA-256 sealing both model families' Set C predictions beforehand (`sealed-set-c-gemini.json.sha256` and `sealed-set-c-claude.json.sha256`, both verified `OK`), a blind side-by-side human calibration ballot ([`human-calibration-ballot-setC.json`](human-calibration-ballot-setC.json), `12/12` rated under randomized `Left`/`Right` blinding with zero labels/counts shown) was collected and scored with [`score-swap-pair.mjs`](score-swap-pair.mjs).
 
-- **Set C Order-Swap Stability (Gemini)**: **`12 / 12` consistent wins** (`0` hard flips).
-- **Set C Order-Swap Stability (Claude)**: **`10 / 12` consistent wins**, **`2 / 12` hard order flips** (resolved conservatively to `tie`).
-- **Set C Cross-Family Status Breakdown (blind)**: `7` decisive agreements, `3` inter-family conflicts, `2` split/uncertain.
+| Evaluator vs Blind Human (`C01–C12`) | Decisive Alignment (`model ≠ tie & human ≠ tie`) | Exact 3-Way Alignment (incl. `tie`) | Within-Study Revisions (`C06, C07, C08` decisive) |
+| --- | ---: | ---: | ---: |
+| **Built-in Gemini** (native `.mp4`) | **`5 / 9` (`55.6%`)** | `5 / 12` (`41.7%`) | **`3 / 3` (`100%`)** |
+| **Built-in Claude** (1 fps strips) | **`5 / 8` (`62.5%`)** | **`6 / 12` (`50.0%`)** | `2 / 3` (`66.7%`) |
+| **2-Family Jury Consensus** | **`3 / 5` (`60.0%`)** | `4 / 12` (`33.3%`) | **`2 / 2` (`100%`, `C07` conflict → `tie`)** |
+
+| Pair | Subset | Comparison (`X` vs `Y`) | Blind Human | Gemini (sealed) | Claude (sealed) | 2-Family Jury | Alignment / Takeaway |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `C01` | Tradeoff | Agar dark luminous (`358`) vs white bubbles (`280`) | **`X`** | **`X`** | **`X`** | **`X`** | **Unanimous match** |
+| `C02` | Tradeoff | Shoal `280` ink wakes vs warm sumi-e (`1133`) | **`X`** | `Y` | **`X`** | `tie` | Claude matches; Gemini prefers warm sumi-e |
+| `C03` | Tradeoff | Calyx dark gold (`708`) vs ink etching (`527`) | **`Y`** | `X` | `X` | `X` | Both AIs prefer dark glow; human prefers crisp etching |
+| `C04` | Tradeoff | Chorus ink (`280`) vs dark silk (`307`) | **`tie`** | `Y` | `Y` | `Y` | Both AIs prefer dark silk; human sees tie |
+| `C05` | Revision | Mantle `v1` vs `v2` | **`tie`** | `X` | `X` | `X` | Both AIs prefer `v1`; human sees tie |
+| `C06` | Revision | Agar `v2` circular colony vs `v1` square strokes | **`X`** | **`X`** | **`X`** | **`X`** | **Unanimous match (`v2`)** |
+| `C07` | Revision | Shoal `v1` dark brick vs `v2` warm sumi-e | **`Y`** | **`Y`** | `X` | `tie` | Gemini matches (`v2`); Claude prefers `v1` |
+| `C08` | Revision | Chorus `v2` vs `v1` | **`X`** | **`X`** | **`X`** | **`X`** | **Unanimous match (`v2`)** |
+| `C09` | Archive | Spiracle vs Chorus | **`Y`** | **`Y`** | `tie` | `tie` | Gemini matches (`Chorus`); Claude flip → `tie` |
+| `C10` | Archive | Mantle vs Calyx | **`Y`** | `X` | `X` | `X` | Both AIs prefer Mantle wave; human prefers Calyx bloom |
+| `C11` | Archive | Thirst vs Calyx | **`tie`** | `X` | **`tie`** | **`tie`** | **Jury & Claude match human `tie`** (*"comparing two very different things"*) |
+| `C12` | Archive | Agar dark (`358`) vs Shoal sumi-e (`1133`) | **`X`** | `Y` | **`X`** | `tie` | Claude matches (`Agar`); Gemini prefers `Shoal` |
+
+- **What Set C calibrates cleanly**: Paired with `100%` Set A (`6/6`) causal ablation and `100%` Set B (`3/3`) symmetry accuracy, the AI jury reliably agrees with human taste on **decisive within-study `v1 → v2` improvements** (`3/3` Gemini, `2/2` Jury on `C06–C08`) and flags cross-type apples-vs-oranges pairs cleanly (`C11` `tie` note).
+- **Measurable bias to control going forward**: Both frontier model families exhibit an **AI dark-glow / palette-materiality bias** (`C02`, `C03`, `C04`, `C12` on Gemini), whereas the human evaluator weighted crisp graphic legibility (`C02`, `C03`), clean structural form (`C01`, `C12`), and nonlinear physical climax (`C10`). Therefore, we use dual-family `Swap-Pair` as our fast automated causal-filter & kill-gate, and pair **final Rung 7+ championship promotion** with direct blind human review.
 - **Sealed Gemini Digest** ([`sealed-set-c-gemini.json.sha256`](sealed-set-c-gemini.json.sha256)):
   ```text
   bd7db8012b56731c7ed60abefd51fdb750426efdad4d2632b56a11def2680265  sealed-set-c-gemini.json
@@ -84,19 +104,11 @@ To audit our modern post-qualification studies (Opalia, Pelagia, Physarum, Sumin
 
 **Key empirical finding**: Claude achieved **`7 / 7` (100%)** consistent accuracy with `0` order flips across every causal-ablation pair (`A01–A06` + `M01`) and `3 / 3` on symmetries (`B01–B03`), and consistently favored `Pelagia` over `Physarum` (`M04`, penalizing Physarum's late-frame saturation at `00:08–00:11`). However, on the 3 near-peer modern matchups involving `Opalia` (`M02`, `M03`, `M05`), Claude showed a `clip_2` recency skew (`clip_1 = 2`, `clip_2 = 8` across the 10 modern trials) that produced 3 hard order flips—confirming why bidirectional `Swap-Pair` is essential to prevent single-order hallucinations and why cross-family consensus yields `0` decisive conflicts on the modern ladder.
 
-## Cross-Family Jury Status & Next Steps
+## Cross-Family Jury Status & Reproduction
 
-1. **Built-in Gemini half**: **COMPLETE & QUALIFIED** (42/42 blind MP4 trials in [`results-gemini.json`](results-gemini.json)).
-2. **Built-in Claude half**: **COMPLETE & QUALIFIED** (42/42 blind 1 fps contact-strip trials in [`results-claude.json`](results-claude.json) + 10/10 modern-ladder trials in [`modern-ladder-claude.json`](modern-ladder-claude.json)).
-3. **Human calibration anchor (Set C)**: Once a human ballot JSON (`{ "ratings": { "C01": "X"|"Y"|"tie", ... } }`) is submitted, verify both sealed commitments and measure prospective alignment via:
-   ```sh
-   (cd experiments/video-judge-qualification-v1 && sha256sum -c sealed-set-c-gemini.json.sha256 sealed-set-c-claude.json.sha256)
-   node experiments/video-judge-qualification-v1/score-swap-pair.mjs \
-     --manifest experiments/video-judge-qualification-v1/pairs-manifest.json \
-     --verdicts experiments/video-judge-qualification-v1/results-gemini.json \
-     --second experiments/video-judge-qualification-v1/results-claude.json \
-     --human path/to/human-calibration-ballot-setC.json
-   ```
+1. **Built-in Gemini half**: **COMPLETE & QUALIFIED** (42/42 blind MP4 trials in [`results-gemini.json`](results-gemini.json); `5/9` `55.6%` decisive Set C human alignment).
+2. **Built-in Claude half**: **COMPLETE & QUALIFIED** (42/42 blind 1 fps contact-strip trials in [`results-claude.json`](results-claude.json) + 10/10 modern-ladder trials in [`modern-ladder-claude.json`](modern-ladder-claude.json); `5/8` `62.5%` decisive Set C human alignment).
+3. **Human calibration anchor (Set C)**: **COMPLETE** ([`human-calibration-ballot-setC.json`](human-calibration-ballot-setC.json), `12/12` blind pairs scored against SHA-256-verified sealed predictions; `3/5` `60.0%` Jury decisive alignment, `3/3` Gemini / `2/2` Jury on decisive within-study revisions).
 
 ## Files and Reproduction Checks
 
@@ -107,15 +119,17 @@ To audit our modern post-qualification studies (Opalia, Pelagia, Physarum, Sumin
 - [`results-claude.json`](results-claude.json) — full 42-trial raw blinded Claude (`claude-sonnet-5-5-medium`, 1 fps contact strips) verdict log
 - [`sealed-set-c-gemini.json`](sealed-set-c-gemini.json) & [`sealed-set-c-gemini.json.sha256`](sealed-set-c-gemini.json.sha256) — sealed Gemini Set C predictions and pre-commitment digest
 - [`sealed-set-c-claude.json`](sealed-set-c-claude.json) & [`sealed-set-c-claude.json.sha256`](sealed-set-c-claude.json.sha256) — sealed Claude Set C predictions and pre-commitment digest
+- [`human-calibration-ballot-setC.json`](human-calibration-ballot-setC.json) — blind human Set C calibration ballot (`12/12`)
 - [`modern-ladder-claude.json`](modern-ladder-claude.json) — 10-trial blinded Claude modern championship ladder audit and Gemini cross-family comparison
 - [`score-swap-pair.mjs`](score-swap-pair.mjs) & [`test-score-swap-pair.mjs`](test-score-swap-pair.mjs) — reproducible Swap-Pair + cross-family + human-alignment scorer and unit tests
 
 ```sh
 node --test scripts/test-vitality.mjs
 node --test experiments/video-judge-qualification-v1/test-score-swap-pair.mjs
-(cd experiments/video-judge-qualification-v1 && sha256sum -c sealed-set-c-gemini.json.sha256 sealed-set-c-claude.json.sha256)
+(cd experiments/video-judge-qualification-v1 && shasum -a 256 -c sealed-set-c-gemini.json.sha256 sealed-set-c-claude.json.sha256)
 node experiments/video-judge-qualification-v1/score-swap-pair.mjs \
   --manifest experiments/video-judge-qualification-v1/pairs-manifest.json \
   --verdicts experiments/video-judge-qualification-v1/results-gemini.json \
-  --second experiments/video-judge-qualification-v1/results-claude.json
+  --second experiments/video-judge-qualification-v1/results-claude.json \
+  --human experiments/video-judge-qualification-v1/human-calibration-ballot-setC.json
 ```
