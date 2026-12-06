@@ -1,134 +1,135 @@
-# Adaptive Compression-Survival Promotion
+# Semantic Compression & Promotion Contract
 
-Use 280 characters as an elegance benchmark, never a hard truncation cap that overrides visual beauty, materiality, or sustained physical dynamics. A longer verified sketch (e.g., 300–900 weighted characters) is the rightful primary delivery whenever its defining physics or surface craft would be visibly flattened at 280. Apply a strict 280-character size gate only when a brief explicitly requires a standard `#つぶやきProcessing` post. The earlier historical studies below used that stricter format.
+Compression in this repository measures **Kolmogorov / mathematical unification**, never syntactic JS minification. A compact form earns promotion by preserving or sharpening the living physics with genuinely fewer laws, state variables, and rendering passes—not by stripping whitespace, renaming identifiers, and enforcing `maxErr = 0` pixel identity against an unsimplified prototype.
 
-The description-length experiments support this order:
+## 0. Form Tiers & Structural Complexity (`scripts/check-complexity.mjs`)
 
-```text
-expanded discovery
--> Layer-1 temporal vitality veto (scripts/check-vitality.mjs)
--> Layer-2 full-video visual + temporal ranking (blinded Swap-Pair)
--> preflight the current best candidate
--> if compression survival passes WITHOUT materiality/dynamics regression: promote compact finalist
--> if 280 strips beauty/craft (and 280 is not a hard brief requirement): publish the richer compact winner
--> if a strict 280 cap applies and it fails: preserve the artistic discovery and preflight the next visually ranked candidate
--> full golf
--> exact runtime / length / phenotype verification
+Every candidate is classified by invariant lexical/structural size (`tokenCount` and `gzipBytes` of an identifier-normalized token stream) plus runtime performance:
+
+| Tier | Structural & Length Bounds | Runtime Budget | Intended Role |
+| --- | --- | --- | --- |
+| **`tweet`** | `xWeightedLength <= 280` (with `#つぶやきProcessing`) | Smooth interactive playback | Classic single-law `#つぶやきProcessing` post |
+| **`micro-law`** | `tokenCount <= 4500` and `gzipBytes <= 1800` | `drawMsMedian <= 16.6 ms` (true 60 fps at `400×400`) | Unified living-physics laws in clean readable JS (golfing optional) |
+| **`lab-study`** | Exceeds `micro-law` bounds (e.g., `> 4500` tokens or `> 1800` gzip bytes) | Unbounded (offline render permitted) | Exploratory multi-subsystem discovery prototype; **never** a promoted compressed artifact |
+
+Run complexity diagnostics and baseline comparisons with:
+
+```sh
+node scripts/check-complexity.mjs candidate.js
+node scripts/check-complexity.mjs --compare prototype.js candidate.js
 ```
 
-Do not filter the full creative population by character count or a compressibility score.
+`--compare` computes `rawCharReductionPct`, `tokenReductionPct`, `canonicalReductionPct`, and `gzipReductionPct`, and flags **`isPureMinification: true`** whenever `rawCharReductionPct >= 25 && gzipReductionPct < 15`. Pure minification (aliasing `Math.*`, comma-chaining, stripping comments/spaces without removing code structure) does not count as compression.
 
-The discovery/preservation boundary and preservation grades are defined in `references/preservation-contract.md`.
+### Empirical Archive Calibration (`scripts/check-complexity.mjs`)
+
+Calibration across the repository's existing studies established why raw minified character count misled prior runs:
+
+| Study | Readable `tokenCount` / `gzipBytes` | Golfed `attempt` `rawChars` → drop | Golfed `tokenCount` / `gzipBytes` → gzip drop | Tier |
+| --- | --- | --- | --- | --- |
+| Phase A sketches (`attempt-2`) | — | `276–710` raw | `176–455` / `150–338 B` | `tweet` / `micro-law` |
+| **Suminagashi** (`continuum-flow-v1`) | `3,508` / `1,065 B` (`v2.js`) | `3,052` (-75.6%) | `2,389` / `1,001 B` (-6.0%) | **`micro-law`** |
+| **Pelagia** (`vortex-medusa-v1`) | `6,123` / `2,310 B` (`v2.js`) | `7,082` (-68.4%) | `5,097` / `2,222 B` (-3.8%) | `lab-study` |
+| **Nishikigoi** (`rft-swimmer-v1`) | `6,929` / `2,517 B` (`v1.js`) | `8,535` (-65.4%) | `5,907` / `2,344 B` (-6.9%) | `lab-study` |
+| **Opalia** (`flow-lenia-v1`) | `7,256` / `1,972 B` (`v2.js`) | `9,256` (-64.1%) | `6,581` / `1,854 B` (-6.0%) | `lab-study` |
+| **Aurelia** (`shared-wake-v1`) | `11,161` / `3,333 B` (`v2.js`) | `13,009` (-66.1%) | `8,928` / `3,147 B` (-5.6%) | `lab-study` |
+| **Noctiluca** (`predator-prey-wake-v1`) | `9,120` / `2,965 B` (`v2.js`) | `8,563` (-72.3%) | `6,698` / `2,723 B` (-8.2%) | `lab-study` |
+
+Across all six Rung 0–6 studies, byte-identical JS golfing shrank raw characters by `64%–76%` while shrinking canonical `gzipBytes` by only **`3.8%–8.2%`**. Readable `Suminagashi v2.js` (`1,065 B` gzip) already satisfies `micro-law` without minification, while Rungs 1–6 remained `lab-study` engines.
+
+## Ban on Pixel-Identity (`maxErr = 0`) Compression Gates
+
+Do **not** require `byteIdenticalToV2Frames` or `maxErr = 0` when compressing a discovery prototype:
+
+- Requiring exact pixel identity mathematically forbids changing a formula, merging solver or shading passes, lowering auxiliary grid cost, or simplifying geometry.
+- Any real algorithmic simplification moves individual pixels. Blocking those changes leaves only lossless syntactic minification.
+
+Replace pixel-identity equivalence with **three compression-survival gates**:
+
+1. **Grade-1 Causal Survival**: Physical invariants (`∇·u`, boundary slip, conservation, active motility, counterfactual divergence) and causal ablation controls still hold over the frozen horizon `H` ([`references/preservation-contract.md`](preservation-contract.md)).
+2. **Blinded `Swap-Pair` Non-Inferiority**: Over full-horizon rendered motion against the uncompressed `lab-study` prototype, the distilled artifact **ties or wins** (zero decisive loss) across the qualified dual-family (`Gemini + Claude`) jury.
+3. **Real-Time Budget (`micro-law` tier)**: `drawMsMedian <= 16.6 ms` (60 fps at `400×400`), eliminating offline multi-pass rendering bloat.
+
+## Iterative Mechanism-Deletion & Unification Loop
+
+Compress by **deleting or unifying mechanisms in readable code** before any optional syntactic golf:
+
+```text
+expanded discovery (lab-study)
+-> Layer-1 temporal vitality veto (scripts/check-vitality.mjs)
+-> Layer-2 full-video visual selection (blinded Swap-Pair)
+-> freeze horizon H, defining causal relationships, and mechanism inventory
+-> round k: delete/unify named mechanisms in readable code
+   -> verify invariants, causal control, vitality, runtime (<= 16.6 ms), and check-complexity.mjs (--compare)
+   -> evaluate full-horizon video via blinded Swap-Pair against incumbent / prototype
+-> if Swap-Pair ties or wins and Grade-1 holds: keep simpler law and repeat next deletion
+-> if blinded jury cleanly detects loss of craft or physics: revert that deletion; stop at irreducible core
+-> optional final JS golf ONLY when targeting strict 280-char `tweet` export (never counted as structural compression)
+```
+
+Every distillation round must record **which specific mechanisms were removed or unified** (e.g., consolidating duplicated grid samplers, uniting glow halo with wing contour, replacing a 2-pass buffer with a closed-form kernel or single-pass solver). Do not filter the initial creative population by character count or compressibility score before discovery.
 
 ## Why this gate exists
 
-A candidate can fit under 280 characters and still fail deployment because the compression removed the relationships that made the expanded phenotype good.
-
-Therefore:
-
 ```text
-fits <=280 != defining phenotype survived
+isPureMinification == true  !=  compressed mathematical law
+fits <=280                   !=  defining phenotype survived
 ```
 
-The preflight must test **survival of the defining mathematical cause**, not only source length.
+Syntactic golfing preserves everything trivially at the cost of zero conceptual simplification, while naïve truncation strips the defining mathematical cause. The semantic preflight tests whether **fewer mathematical laws still produce equal or stronger living physics**.
 
 ## 1. Rank artistically before applying description pressure
 
-Complete readable mathematical discovery first.
+Complete mathematical discovery first in readable code.
 
-Use visual + temporal judgment to order the strongest brief-adherent candidates. Character count must not change this ranking.
+Use full-horizon visual + temporal judgment (`Swap-Pair`) to order the strongest brief-adherent candidates. Character count must not distort initial artistic selection.
 
-Keep the artistic winner even if it later fails deployment. A non-deployable phenotype can still be an important discovery and should remain in the archive / lineage.
-
-Discovery is intentionally plural: several mathematically different candidates can all be legitimate answers to one brief. Preservation becomes stricter only after one elite has been selected for deployment.
+Keep the uncompressed discovery prototype in the experiment lineage even after distillation so the Pareto tradeoff `(gzipBytes, tokenCount, drawMsMedian) vs. Swap-Pair preference` remains auditable.
 
 ## 2. Choose the meaningful temporal horizon before preflight
 
 Compression survival is temporal, not merely a static-frame property.
 
-Before preflighting the first candidate, identify a **meaningful behavioral horizon** for the representation: long enough to expose the motion, phase relationships, recurrence drift or structural behavior that defines the selected phenotype.
+Before distilling or preflighting the selected candidate, identify a **meaningful behavioral horizon `H`**: long enough to expose the motion, phase relationships, wake accumulation, recurrence drift, or ecological interaction that defines the phenotype.
 
-Examples:
+- Record `H`, sampled verification frames, brief invariants, and the named defining mathematical relationships in the frozen contract.
+- Preflight and final verification may use matched sampling within `H`, but must cover the full `H` (`720` frames / `12s` at `60 fps` for standard living-physics studies). Never shorten `H` post hoc to rescue a fragile compact artifact.
 
-- a slow membrane may need enough time to show a complete fold / breathing change;
-- a repeated family should expose meaningful relative phase behavior among siblings;
-- a traveling filament should show the deformation moving through the axial body;
-- a recurrent / chaotic system may need a substantially longer horizon to expose collapse, thinning or loss of crossings.
+## 3. Adaptive distillation and fallback
 
-Do **not** hard-code universal frame numbers or one universal duration. The horizon is representation- and phenotype-dependent.
+Start from the current visual elite:
 
-The production invariant is:
+1. inventory its distinct state arrays, solver terms, and rendering passes;
+2. state the causal relationships that define its identity;
+3. execute a named mechanism-deletion / unification round in clean readable JS;
+4. check `scripts/check-complexity.mjs --compare` (`isPureMinification` must be `false`, targeting `micro-law` bounds) and runtime (`drawMsMedian <= 16.6 ms`);
+5. verify Grade-1 physical invariants, causal ablation control, and `scripts/check-vitality.mjs --strict` across `H`;
+6. judge the resulting full-horizon clip against the prototype using blinded dual-family `Swap-Pair` non-inferiority.
 
-```text
-choose meaningful horizon H
--> freeze observation contract over H
--> compression preflight over H
--> exact final verification over the same H
-```
-
-The observation contract records `H`, the sampled verification frames, the selected elite's brief invariants, and the named defining mathematical relationships.
-
-Preflight and final verification may sample different frame density within `H`, but the final check must not rely on a materially longer behavioral horizon than the promotion decision.
-
-If a longer final horizon reveals a failure that preflight could not see, treat that as a **preflight false pass** and strengthen the horizon before promoting another candidate.
-
-Never shorten `H` after ranking or weaken the named relationships to rescue a compact artifact.
-
-## 3. Preflight candidates adaptively in visual-rank order
-
-Start with the current visual elite.
-
-For each candidate:
-
-1. name the high-leverage mathematical relationships that define its identity;
-2. sketch the cheapest plausible semantic compression that preserves those relationships;
-3. check size if the brief specifies a hard maximum;
-4. render the compressed form across the chosen temporal horizon;
-5. decide pass/fail on phenotype survival across that horizon;
-6. require Grade 1 cause preservation before deployment promotion.
-
-If it passes, stop and promote that candidate to **deployment finalist**.
-
-If it fails, keep it as an artistic discovery and move to the next visually worthwhile candidate, using the same horizon unless that candidate's defining behavior requires a broader one.
-
-Do not hard-code a universal shortlist size. The evidence supports adaptive sequential fallback, not `top 2`, `top 3`, or another fixed K.
-
-Stop fallback when there are no remaining candidates that are artistically worth deployment.
+If a strict `<= 280` `tweet` post was explicitly requested and the rank-1 candidate cannot survive `280` with Grade-1 cause intact, keep the `micro-law` / discovery winner as archival evidence and fall back adaptively through the next visually worthwhile candidates. Do not hard-code a fixed shortlist cutoff (`top 2`, `top 3`).
 
 ## 4. The preflight is a falsification gate
 
 It answers:
 
 ```text
-Can this candidate's defining relationships survive the deployment medium over the meaningful behavioral horizon?
+Do fewer unified mechanisms still generate equal or better living physics (Grade-1 + Swap-Pair non-inferiority) at real-time speed?
 ```
 
 It does **not** answer:
 
 ```text
-Which candidate has the smallest source?
-Which candidate has the best compressibility score?
+What is the shortest obfuscated string with maxErr = 0 against a 1,000-line prototype?
 ```
 
-Do not introduce a scalar `compressibility`, `tweetability`, or `descriptionLengthFitness` objective into creative search.
+Do not introduce scalar `compressibility` or `descriptionLengthFitness` terms into creative search.
 
-### Preservation grades
+### Preservation grades ([`references/preservation-contract.md`](preservation-contract.md))
 
-Use the two grades from `references/preservation-contract.md`:
+- **Grade 0**: Dynamical, temporal, and vitality agreement over `H` (`check-vitality.mjs --strict`, physical invariants, bounded trajectories — **not** byte-identical pixels).
+- **Grade 1**: Grade 0 **and** every named defining mathematical relationship remains causal and recoverably defined (verified via counterfactual / ablation control).
 
-```text
-Grade 0
-= observable agreement over the frozen observation contract
-
-Grade 1
-= Grade 0 + every named defining relationship remains causal / recoverably defined
-```
-
-Grade 0 is necessary but **not** sufficient for promotion. A compact artifact that matches sampled frames, occupancy, a qualified shape metric, prototype F1 or another observation while dropping a named cause fails deployment.
-
-Only Grade 1 may be promoted.
-
-Mechanical verification remains a **veto rather than an intention certificate**: a failure blocks deployment; a pass preserves the prior artistic decision but does not establish that the artwork itself was intended or good.
+Only Grade 1 + blinded `Swap-Pair` non-inferiority may be promoted as a compressed finalist.
 
 ## 5. What counts as a defining relationship
 
@@ -137,63 +138,25 @@ Examples:
 - recurrence + residue family + transformed projection;
 - shared family law + nonlinear deformation;
 - true 2D sampling + fold relationship + negative-space structure;
-- axial family + fold law + traveling phase relation;
-- morphology parent/attachment relationship required by the brief.
+- exact Biot-Savart / Kirchhoff-Routh wake shedding + Newton-3rd-law propulsion + sensory evasion;
+- advection-excited mechanoluminescence coupled to organism vorticity.
 
-Constants can often move or disappear. High-leverage relationships cannot.
+Helper buffers, redundant contour overlays, and separate static-looking cosmetic passes can often be unified or deleted cleanly. Causal couplings and physical laws cannot. Temporal persistence is part of the relationship: an organism that stalls, muddies, or escapes its basin in late frames has failed Grade 1.
 
-A compact version that keeps the silhouette but loses the causal relationship responsible for the selected identity is a failure.
-
-Temporal persistence can itself be part of the relationship. A recurrent knot that looks correct early but later collapses into a thin glyph has **not** survived compression.
-
-## 6. Full golf happens only after deployment promotion
-
-Once a candidate passes preflight:
-
-1. preserve the named high-leverage relationships;
-2. preserve the chosen temporal horizon and observation contract as part of the deployment contract;
-3. compress semantically;
-4. golf JavaScript representation;
-5. verify the complete X-weighted post;
-6. execute the exact tweet code;
-7. render the exact code across the same meaningful temporal horizon;
-8. confirm Grade 0 observation preservation;
-9. confirm Grade 1 cause preservation.
-
-Preflight reduces the risk of wasting a full golf pass on the wrong candidate. If it already used the exact final post and covered runtime, length, the chosen horizon and both preservation grades, reuse those results. Otherwise verify the final artifact after golfing; any code change invalidates the earlier exact-code verification.
-
-A final failure inside the already-chosen horizon means the semantic preflight was too optimistic. Return to deployment fallback; do not quietly weaken the phenotype criterion.
-
-## 7. Relationship to the discovery elite
+## 6. Relationship to the discovery elite
 
 Keep two concepts distinct without turning them into competing fitness functions:
 
 ```text
-visual elite
-= best artistic discovery under the brief
+visual elite (discovery prototype)
+= strongest un-distilled artistic discovery (`lab-study` or `micro-law`)
 
-deployment finalist
-= highest visually ranked candidate that passes Grade 1 compression-survival preflight
+distilled finalist (`micro-law` or `tweet`)
+= smallest structural formulation passing Grade-1 survival, 60 fps (`micro-law`), and blinded Swap-Pair non-inferiority
 ```
 
-Often they are the same candidate.
+If an aggressive deletion round (`d2`) crosses below the irreducible core and loses clearly on blinded `Swap-Pair`, keep the Pareto knee (`d1`) and record the failure boundary honestly.
 
-When they differ, do not demote or rewrite the visual elite. Record that deployment constraints caused fallback.
+## 7. Optional post-distillation `tweet` golf
 
-## 8. Evidence
-
-The description-length timing experiment compared three conditions over 48 shared candidates across family, sheet, filament and recurrence routes:
-
-- late-only pressure: 3 / 4 deployable winners;
-- shortlist preflight: 4 / 4;
-- early compactness filtering: 4 / 4, but removed 17 / 48 candidates before artistic review.
-
-The adaptive follow-up reused the same archive:
-
-- rank-1-only: 3 / 4;
-- adaptive sequential fallback: 4 / 4 with five total preflights;
-- fixed top-2 / top-3 / top-5 added no deployment benefit over adaptive fallback.
-
-The fresh v0.14 cold test added a temporal result. On a new recurrence brief, a short preflight window made the artistic winner look deployable, while the longer final-verification horizon exposed later thinning and loss of persistent internal crossing. Aligning the horizons correctly rejected that candidate and promoted the next-ranked recurrence candidate; a fresh sheet control passed at rank 1.
-
-Select the work from rendered motion. Record its defining cause and verification horizon before compression. Use the same horizon to check the exact result. The historical fallback results apply when a fixed publication size is part of the brief.
+Syntactic JS golfing ([`code-golf-techniques.md`](code-golf-techniques.md)) applies **only after** mechanism distillation succeeds and **only when** exporting to the `280`-character `tweet` tier. For `micro-law` studies, deliver clean, readable JS verified by `scripts/check-complexity.mjs`; never measure progress by Terser-minifying an unsimplified `lab-study`.

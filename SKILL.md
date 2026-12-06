@@ -12,9 +12,12 @@ The capability being developed is discovery across fresh briefs. A finished sket
 ## Essential constraints
 
 - Use p5.js global mode unless asked otherwise. Final code must execute.
-- **North star**: turn compact mathematical laws into beautiful, sustained physics. Aim for 280 characters including the hashtag as a celebrated elegance benchmark, never a hard truncation cap that overrides materiality, framing, or temporal aliveness. Report both X-weighted length and raw Unicode code points; enforce a strict 280-character ceiling only when the brief explicitly requires a standard post.
+- **North star**: turn compact mathematical laws into beautiful, sustained physics. Measure compression structurally via [`scripts/check-complexity.mjs`](scripts/check-complexity.mjs) across three Form Tiers rather than minifying an unsimplified engine for `maxErr = 0` pixel identity:
+  - **`tweet`**: `<= 280` X-weighted chars including `#つぶやきProcessing` (required only when the brief explicitly asks for a standard post).
+  - **`micro-law`**: `tokenCount <= 4500`, canonical `gzipBytes <= 1800`, and real-time `drawMsMedian <= 16.6 ms` (true 60 fps at `400×400`) in readable JS.
+  - **`lab-study`**: exceeds `micro-law` bounds — an exploratory discovery prototype, not a compressed delivery.
 - Explore in readable code. Prefer shared mathematical causes and reusable generators. Recurrence is one possible representation.
-- Preserve both the defining mathematical relationships and the felt animated beauty when compressing. Matching a few frames is insufficient if the cause or surface craft was stripped away.
+- Compress by **mechanism deletion and unification** (fewer fields, passes, and coupled laws), never by pure syntactic JS minification (`isPureMinification: true`). Preserve Grade-1 causal dynamics and pass blinded dual-family `Swap-Pair` non-inferiority over full-horizon motion instead of enforcing `maxErr = 0` pixel equivalence.
 - Create original work; do not reconstruct or lightly mutate a published artist's formula.
 
 ## Choose the smallest suitable representation
@@ -53,24 +56,28 @@ For resumable searches, branching lineages or experiments requiring reproducibil
 
 After visual selection, load [compression-promotion.md](references/compression-promotion.md).
 
-Name the defining relationships and choose a meaningful behavioral horizon before compression. It must expose the motion, relative phases, conservation behavior, or recurrence drift that make this sketch work. Keep that horizon and those relationships fixed through preflight and exact verification.
+Name the defining relationships, inventory the prototype's subsystems/passes, and choose a meaningful behavioral horizon before distillation. Keep that horizon and those causal relationships fixed through preflight and exact verification.
 
-Try a simple compression of the best visual candidate. Keep the shortest version you verified that preserves its cause, animated identity, and tactile craft. An over-280 sketch is a first-class success when extra code preserves materiality or dynamics that 280 would flatten. If a strict 280-character format was requested and the winner misses it, preserve the artistic winner and try the next visually worthwhile candidate within budget. [Code golf techniques](references/code-golf-techniques.md)
+Distill by **deleting or unifying mechanisms in readable code** rather than stripping spaces and aliasing variables (`maxErr = 0` pixel-identity compression gates are banned). For each distillation round, verify:
 
-Reuse a preflight that already verified the exact final code over the chosen horizon. Verify changed code again.
+```sh
+node scripts/check-complexity.mjs --compare prototype.js distilled.js
+node scripts/check-vitality.mjs --strict distilled.mp4
+```
 
-Verify the complete executable post, including its hashtag:
+Promote only a distilled law that (1) satisfies Grade-1 causal survival (invariants + ablation control), (2) avoids pure syntactic minification (`isPureMinification: false`) and reaches **`micro-law`** bounds (`tokenCount <= 4500`, `gzipBytes <= 1800`, `drawMsMedian <= 16.6 ms`) or **`tweet`** bounds, and (3) ties or beats the uncompressed discovery prototype on blinded full-horizon `Swap-Pair` video judgment. Keep syntactic JS golfing ([Code golf techniques](references/code-golf-techniques.md)) only as an optional final step when exporting a `<= 280`-char `tweet` post:
 
 ```sh
 node scripts/check-length.mjs post.txt
 ```
 
-At the 280-character target, `CODE//#つぶやきProcessing` leaves 259 X-weighted characters for code. The checker's pass flag answers the standard-post size question. Execute and render the exact sketch over the chosen horizon and confirm each named cause survives. [Preservation contract](references/preservation-contract.md)
+At the 280-character target, `CODE//#つぶやきProcessing` leaves 259 X-weighted characters for code. Execute and render the exact sketch over the chosen horizon and confirm each named cause survives. [Preservation contract](references/preservation-contract.md)
 
 Use diagnostics only for claims they can test:
 
 | Claim | Tool |
 | --- | --- |
+| Structural complexity, Form Tier, and minification detection | `scripts/check-complexity.mjs` |
 | Temporal vitality, stalling, looping, and white-noise collapse | `scripts/check-vitality.mjs` |
 | Density and framing | `scripts/check-visual.mjs` |
 | Repeated-family latent semantics | `scripts/check-family-math.mjs` |

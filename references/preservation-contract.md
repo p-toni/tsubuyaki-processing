@@ -37,11 +37,13 @@ The compact artifact is judged relative to this frozen contract. The contract ma
 
 ## 3. Two preservation grades
 
-### Grade 0 — observation-preserving
+### Grade 0 — dynamical & perceptual observation preservation
 
-The compact artifact matches the frozen observable checks over `H`: valid rendering, sampled-frame behavior, support/occupancy or other qualified phenotype measurements.
+The compact artifact satisfies the frozen dynamical, invariant, and perceptual checks over `H`: valid rendering, Layer-1 temporal vitality (`scripts/check-vitality.mjs`), physical/structural invariants (e.g., divergence-free flow, boundary slip, bounded trajectories), and **blinded `Swap-Pair` non-inferiority** relative to the uncompressed prototype.
 
-Grade 0 is necessary but weak. A different mechanism can reproduce the same finite observations.
+Grade 0 is explicitly **not** byte-identical pixel equality (`maxErr = 0`). Requiring zero pixel error against an unsimplified prototype prohibits algorithmic unification and reduces compression to lossless syntactic minification.
+
+Grade 0 is necessary but weak: a scripted or non-physical imitation can satisfy finite output checks without preserving the underlying law.
 
 ### Grade 1 — cause-preserving
 
@@ -77,11 +79,11 @@ mechanical pass -> eligible to preserve the prior artistic decision
 
 It does not replace human / independent artistic authority.
 
-## 5. Observation metrics cannot substitute for cause preservation
+## 5. Observation metrics and pixel identity cannot substitute for cause preservation
 
-Occupancy, pixel/shape distance, prototype F1, learned visual descriptors and finite sampled frames can be legitimate diagnostics or search-research instruments. None alone proves identity preservation.
+Byte-identical frame matching (`maxErr = 0`), occupancy, pixel/shape distance, prototype F1, learned visual descriptors, and finite sampled frames cannot establish cause preservation — and enforcing `maxErr = 0` actively blocks semantic compression by forcing syntax-only minification (`isPureMinification: true`).
 
-Do not promote a compact artifact because it merely reconstructs those observations while dropping a named defining relationship.
+Do not promote a compact artifact because it merely minifies syntax for zero pixel delta, nor because it reconstructs visual observables while dropping a named defining relationship.
 
 ## 6. Future research: mutation-signature saturation
 
