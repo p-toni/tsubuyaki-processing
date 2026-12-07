@@ -224,5 +224,47 @@
         }
       }
     }
+  },
+  "humanFaceOff": {
+    "manifestFile": "human-faceoff-manifest.json",
+    "manifestSha256": "136949d29ae6113c78f803fe1a9df5a656acd675a51509124339bbf1bb3cd830",
+    "ballotFile": "human-faceoff-ballot.json",
+    "submittedAt": "2026-12-07T01:42:04.814Z",
+    "pairs": [
+      {
+        "id": "F01",
+        "matchupKey": "aequorea_vs_aurelia",
+        "A": "aequorea",
+        "B": "aurelia",
+        "humanChoice": "B",
+        "humanWinner": "aurelia",
+        "geminiWinner": "aurelia",
+        "claudeWinner": "aequorea"
+      },
+      {
+        "id": "F02",
+        "matchupKey": "aequorea_vs_suminagashi",
+        "A": "suminagashi",
+        "B": "aequorea",
+        "humanChoice": "B",
+        "humanWinner": "aequorea",
+        "geminiWinner": "aequorea",
+        "claudeWinner": "aequorea"
+      },
+      {
+        "id": "F03",
+        "matchupKey": "aequorea_vs_noctiluca",
+        "A": "aequorea",
+        "B": "noctiluca",
+        "humanChoice": "B",
+        "humanWinner": "noctiluca",
+        "geminiWinner": "noctiluca",
+        "claudeWinner": "aequorea"
+      }
+    ],
+    "agreement": {
+      "humanVsGemini": "3/3 (100%)",
+      "humanVsClaude": "1/3 (33.3%)"
+    }
   }
 }

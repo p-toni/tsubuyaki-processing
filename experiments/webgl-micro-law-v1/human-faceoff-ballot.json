@@ -1,0 +1,19 @@
+{
+  "schema": "human-faceoff-ballot-v1",
+  "submittedAt": "2026-12-07T01:42:04.814Z",
+  "manifestSha256": "136949d29ae6113c78f803fe1a9df5a656acd675a51509124339bbf1bb3cd830",
+  "picks": {
+    "F01": {
+      "choice": "B",
+      "note": ""
+    },
+    "F02": {
+      "choice": "B",
+      "note": ""
+    },
+    "F03": {
+      "choice": "B",
+      "note": ""
+    }
+  }
+}

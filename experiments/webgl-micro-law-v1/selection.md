@@ -43,4 +43,16 @@ Across families, judges diagnosed an unmistakable aesthetic trade-off:
 - **`Aequorea` (`W*`)** swept [`Suminagashi`](../continuum-flow-v1/README.md) `4/4` and beat both Canvas2D champions on Claude strips via crisp, sustained Lagrangian FTLE marbling that stays vivid through `00:11`.
 - **`Aurelia` & `Noctiluca v2`** beat `Aequorea` on native-video Gemini (`clear`/`clear`) because their articulated flexing jellyfish/rays and generous dark negative space preserve figure-ground legibility and smooth motion better than rigid 36-px teardrop outlines and dense late-frame FTLE aliasing.
 
-See [human-calibration-ballot-setC.json](../video-judge-qualification-v1/human-calibration-ballot-setC.json) and the upcoming 3-pair blind human face-off on port `8788` for final human calibration against these two AI judge families.
+## 4. Blind Human Face-Off Unsealing (`F01–F03`)
+
+After Stage 2 froze `W* = v2.js`, the user completed a strictly blind 3-pair side-by-side ballot (`http://127.0.0.1:8788/`, shuffled order and side randomization) backed by a SHA-256-sealed reveal manifest ([`human-faceoff-manifest.json`](./human-faceoff-manifest.json), `136949d29ae6113c78f803fe1a9df5a656acd675a51509124339bbf1bb3cd830`; ballot saved at [`human-faceoff-ballot.json`](./human-faceoff-ballot.json), `shasum -a 256 -c`: `OK`):
+
+| Pair | Blind `A` vs `B` | Human Choice | Human Winner | Gemini (`.mp4`) | Claude (`1 fps`) |
+| --- | --- | --- | --- | --- | --- |
+| `F01` | `Aequorea` vs `Aurelia` | `B` | **[`Aurelia`](../shared-wake-v1/README.md)** | `Aurelia` (match) | `Aequorea` (disagree) |
+| `F02` | `Suminagashi` vs `Aequorea` | `B` | **`Aequorea`** | `Aequorea` (match) | `Aequorea` (match) |
+| `F03` | `Aequorea` vs `Noctiluca v2` | `B` | **[`Noctiluca v2`](../predator-prey-wake-v1/README.md)** | `Noctiluca v2` (match) | `Aequorea` (disagree) |
+
+- **Human vs Gemini (`60 fps` native video):** **`3/3` (`100%`) agreement** — confirming that Gemini's native-video preference for articulated living silhouettes and negative-space figure-ground legibility over late FTLE density aligns directly with human aesthetic judgment.
+- **Human vs Claude (`1 fps` contact strips):** **`1/3` (`33.3%`) agreement** — agreeing on passive [`Suminagashi`](../continuum-flow-v1/README.md) vs `Aequorea`, while Claude's static-strip sampling over-weighted late frame pigment density against continuous 60-fps organic swim motion.
+- **Takeaway (paired with [Set C calibration](../video-judge-qualification-v1/human-calibration-ballot-setC.json)):** **`Aequorea`** validates GPU WebGL2/GLSL Lagrangian FTLE `micro-law` (`1,797 B` gzip, `0.1 ms`/frame) as a genuine aesthetic and causal upgrade over [`Suminagashi`](../continuum-flow-v1/README.md), while **dethroning [`Aurelia`](../shared-wake-v1/README.md) or [`Noctiluca v2`](../predator-prey-wake-v1/README.md) on human preference next requires bringing articulated flexing body morphology and dark-space restraint into `micro-law` GLSL.**

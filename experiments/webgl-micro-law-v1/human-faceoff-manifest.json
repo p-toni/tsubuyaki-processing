@@ -1,0 +1,24 @@
+{
+  "schema": "human-faceoff-sealed-manifest-v1",
+  "createdAt": "2026-12-07T01:38:13.091Z",
+  "pairs": [
+    {
+      "id": "F01",
+      "matchupKey": "aequorea_vs_aurelia",
+      "A": "aequorea",
+      "B": "aurelia"
+    },
+    {
+      "id": "F02",
+      "matchupKey": "aequorea_vs_suminagashi",
+      "A": "suminagashi",
+      "B": "aequorea"
+    },
+    {
+      "id": "F03",
+      "matchupKey": "aequorea_vs_noctiluca",
+      "A": "aequorea",
+      "B": "noctiluca"
+    }
+  ]
+}

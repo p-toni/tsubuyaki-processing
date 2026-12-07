@@ -2,9 +2,9 @@
 
 Can GPU continuum scalar advection (`400×400` `FLOAT` / `HALF_FLOAT` ping-pong framebuffers in WebGL2/GLSL) achieve high-resolution *suminagashi* marbling, real-time **`60 fps`** execution (`0.1 ms` median draw), **AND** strict **`micro-law`** source compression (`<= 4,500` tokens, `<= 1,800 B` gzip, `isPureMinification: false`) in one coupled living-physics sketch?
 
-**Yes — with a clear, falsifiable boundary:** **`Aequorea` (`v2.js`)** hits `1,797 B` gzip (`1,626` JS tokens, `2,599` combined JS+GLSL tokens, `0.1 ms` median draw — `350–500×` faster than CPU Canvas2D MacCormack), sweeps passive [`Suminagashi`](../continuum-flow-v1/README.md) **`4/4`** across both blind judge families, and splits **`1–1`** head-to-head against both Canvas2D ecosystems ([`Aurelia`](../shared-wake-v1/README.md) and [`Noctiluca v2`](../predator-prey-wake-v1/README.md)), winning Claude strip comparisons while trailing Gemini MP4 on organism silhouette articulation and late FTLE aliasing.
+**Yes — with a clear, falsifiable boundary:** **`Aequorea` (`v2.js`)** hits `1,797 B` gzip (`1,626` JS tokens, `2,599` combined JS+GLSL tokens, `0.1 ms` median draw — `350–500×` faster than CPU Canvas2D MacCormack), sweeps passive [`Suminagashi`](../continuum-flow-v1/README.md) **`4/4`** across both blind AI judge families **and wins `F02` under strictly blind human evaluation**, while [`Aurelia`](../shared-wake-v1/README.md) (`F01`) and [`Noctiluca v2`](../predator-prey-wake-v1/README.md) (`F03`) retain human and Gemini (`3/3` agreement) preference over Claude's `1-fps` strip preference (`1/3`) due to articulated swimmer morphology and cleaner late negative space.
 
-> **[Watch `aequorea.mp4`](./aequorea.mp4)** · [`v2.js` (`1,797 B` gzip)](./v2.js) · [`v1.js` (`3,207 B` baseline)](./v1.js) · [`brief.md`](./brief.md) · [`selection.md`](./selection.md) · [`result.json`](./result.json) · [`check-webgl-law.mjs`](./check-webgl-law.mjs)
+> **[Watch `aequorea.mp4`](./aequorea.mp4)** · [`v2.js` (`1,797 B` gzip)](./v2.js) · [`v1.js` (`3,207 B` baseline)](./v1.js) · [`brief.md`](./brief.md) · [`selection.md`](./selection.md) · [`result.json`](./result.json) · [`check-webgl-law.mjs`](./check-webgl-law.mjs) · [`human-faceoff-ballot.json`](./human-faceoff-ballot.json) · [`human-faceoff-manifest.json`](./human-faceoff-manifest.json)
 
 ![Aequorea Title Bout Comparison Grid](./comparison.jpg)
 *Row 1: `Noctiluca v2` · Row 2: `Suminagashi` · Row 3: **`Aequorea` (`W* = v2.js`, `1,797 B` gzip, `0.1 ms`/frame)** · Row 4: `Aequorea` causal control (`COUPLING = 0`). Columns sampled at `00:00`, `00:03`, `00:06`, `00:09`, `00:11`.*
@@ -69,7 +69,16 @@ Every head-to-head matchup ran across both swapped presentation orders `(A,B)` a
 | `T03` | [`Aurelia`](../shared-wake-v1/README.md) (`micro-law`, `20.9 kB` Canvas2D) | **`Aurelia` (`clear`/`clear`)** | **`Aequorea` (`slight`/`clear`)** | **`1–1` Family Split** |
 | `T04` | [`Noctiluca v2`](../predator-prey-wake-v1/README.md) (`lab-study`, `8.6 kB` Canvas2D) | **`Noctiluca` (`clear`/`clear`)** | **`Aequorea` (`slight`/`slight`)** | **`1–1` Family Split** |
 
-### Honest Diagnosis & What Came Out Clearly
-1. **Throughput & Compression Unlocked:** Moving advection to GPU WebGL2 (`v2.js`) hit **`0.1 ms`/frame** inside **`1,797 B` gzip** (`micro-law`) — defeating passive [`Suminagashi`](../continuum-flow-v1/README.md) unanimously (`4/4`) on both AI families while proving reciprocal `COUPLING` and `INTER_WAKE` causality.
-2. **Real Visual Weakness Identified by Gemini:** Unlike [`Aurelia`](../shared-wake-v1/README.md) and [`Noctiluca v2`](../predator-prey-wake-v1/README.md) whose multi-segment flexing bells/wings and trailing tentacles remain legible against deep negative space, `Aequorea`'s small teardrop SDF bodies and unbounded late FTLE density show high-frequency banding and figure-ground crowding after `00:08`.
-3. **Human Calibration Connection:** Claude strips consistently rewarded `Aequorea`'s sustained high-contrast FTLE calligraphy (`00:08–00:11`) while Gemini consistently rewarded biological articulation and motion silhouette — setting up a direct 3-pair blind human face-off between `Aequorea`, `Suminagashi`, `Aurelia`, and `Noctiluca v2`.
+### 5. Blind Human Face-Off (`F01–F03`) & Honest Synthesis
+
+Unsealing the strictly blind 3-pair human ballot ([`human-faceoff-ballot.json`](./human-faceoff-ballot.json)) against its SHA-256-verified manifest ([`human-faceoff-manifest.json`](./human-faceoff-manifest.json), `136949d29ae6113c78f803fe1a9df5a656acd675a51509124339bbf1bb3cd830`):
+
+| Pair | Matchup (`A` vs `B`) | Human Choice | Winner | Gemini (`.mp4`) | Claude (`1 fps`) |
+| --- | --- | --- | --- | --- | --- |
+| `F01` | `Aequorea` vs `Aurelia` | `B` | **[`Aurelia`](../shared-wake-v1/README.md)** | `Aurelia` (match) | `Aequorea` (disagree) |
+| `F02` | `Suminagashi` vs `Aequorea` | `B` | **`Aequorea`** | `Aequorea` (match) | `Aequorea` (match) |
+| `F03` | `Aequorea` vs `Noctiluca v2` | `B` | **[`Noctiluca v2`](../predator-prey-wake-v1/README.md)** | `Noctiluca v2` (match) | `Aequorea` (disagree) |
+
+1. **Throughput, Compression & `Suminagashi` Dethroned:** Moving advection to GPU WebGL2 (`v2.js`) hit **`0.1 ms`/frame** inside **`1,797 B` gzip** (`micro-law`) and **defeated passive [`Suminagashi`](../continuum-flow-v1/README.md) across Gemini, Claude, AND blind human evaluation (`F02`)** while proving exact Kirchhoff-Routh physics and `INTER_WAKE` causality.
+2. **Gemini (`3/3`) Beat Claude Strips (`1/3`) on Human Alignment:** Blind human evaluation matched native-video **Gemini `3/3` (`100%`)** and disagreed with Claude `1-fps` contact strips on both articulated-organism comparisons (`1/3` = `33.3%`). Just as Gemini flagged, [`Aurelia`](../shared-wake-v1/README.md) (`F01`) and [`Noctiluca v2`](../predator-prey-wake-v1/README.md) (`F03`) win in motion because flexing multi-segment bells/wings and deliberate dark negative space read more organically than `36`-px teardrop SDFs inside dense late-frame FTLE marbling.
+3. **Clear Next Architectural Target:** Rung 7 solved GPU speed (`0.1 ms`) and `micro-law` budget (`1,797 B`); the remaining gap to beat `Noctiluca v2` (`8.6 kB`) and `Aurelia` (`20.9 kB`) on human preference is **multi-segment flexing silhouette shaders + bounded FTLE density** inside `1,800 B`.
