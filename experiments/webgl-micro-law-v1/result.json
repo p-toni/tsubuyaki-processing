@@ -1,0 +1,228 @@
+{
+  "study": "webgl-micro-law-v1",
+  "title": "Aequorea",
+  "tier": "micro-law",
+  "runtime": {
+    "p5Version": "1.11.3",
+    "renderer": "WEBGL2",
+    "glVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "canvas": [400, 400],
+    "fps": 60,
+    "horizonFrames": 720,
+    "horizonSec": 12
+  },
+  "sources": {
+    "brief": {
+      "file": "brief.md",
+      "sha256": "c93486bf290da0df1cc459051b87f71249b192895eda6e01291012d58cc96544"
+    },
+    "v1": {
+      "file": "v1.js",
+      "selected": false,
+      "tier": "lab-study",
+      "sha256": "59fc3531959b9118cf756844b142f12b472f7034262b76f11aa1607d1e64d288",
+      "rawCodePoints": 14685,
+      "nonEmptyLines": 365,
+      "tokenCount": 3866,
+      "canonicalBytes": 9535,
+      "gzipBytes": 3207,
+      "statementEst": 347
+    },
+    "v2": {
+      "file": "v2.js",
+      "selected": true,
+      "tier": "micro-law",
+      "sha256": "a22813f94f9cb1fc40dc97de6d6cd1aaaeb0ed7c237aa00066c65d70932ef946",
+      "rawCodePoints": 5707,
+      "nonEmptyLines": 76,
+      "tokenCount": 1626,
+      "rawTokensWithGlslSplit": 2599,
+      "canonicalBytes": 3822,
+      "gzipBytes": 1797,
+      "statementEst": 129,
+      "isPureMinification": false,
+      "rawCharReductionPctVsV1": 61.14,
+      "tokenReductionPctVsV1": 57.94,
+      "gzipReductionPctVsV1": 43.97,
+      "drawMsMedian": 0.1,
+      "drawMsP95": 0.1,
+      "drawMsMax": 0.7,
+      "errors": []
+    },
+    "aequoreaMp4": {
+      "file": "aequorea.mp4",
+      "sha256": "2a91b726023982bcde4f408ede06af935703d96fc279f9cb3027562545490ccc",
+      "framesWritten": 720
+    },
+    "control": {
+      "couplingFlag": 0,
+      "mp4Sha256": "deafdfc0889850a5fa35953e0b2c07ac6b484201bbe99e117154dfa2293dbad6",
+      "drawMsMedian": 0,
+      "drawMsP95": 0.1,
+      "drawMsMax": 0.8,
+      "errors": []
+    }
+  },
+  "scopeChange": {
+    "mechanismDeleted": "48-particle CPU plankton school and sensory evasion metric",
+    "reason": "Option-1 principled mechanism deletion per references/compression-promotion.md: keeping a secondary CPU particle system duplicated rendering/state budget (~300 B gzip) outside GPU Lagrangian continuum advection; brief.md remains unmodified as frozen."
+  },
+  "vitality": {
+    "v1": {
+      "overallL1": 0.06605,
+      "earlyL1": 0.06974,
+      "midL1": 0.06257,
+      "lateL1": 0.06589,
+      "lateToPeakRatio": 0.945,
+      "motionSpikiness": 1.23,
+      "secondHalfNoveltyL1": 0.07149,
+      "firstToLastDeltaL1": 0.10187,
+      "scaleRetention4xTo1x": 1.496,
+      "varianceRetention4xTo1x": 0.912,
+      "vetoes": [],
+      "warnings": [],
+      "pass": true
+    },
+    "v2": {
+      "overallL1": 0.09177,
+      "earlyL1": 0.06211,
+      "midL1": 0.10586,
+      "lateL1": 0.10388,
+      "lateToPeakRatio": 0.981,
+      "motionSpikiness": 1.17,
+      "secondHalfNoveltyL1": 0.13633,
+      "firstToLastDeltaL1": 0.23106,
+      "scaleRetention4xTo1x": 1.481,
+      "varianceRetention4xTo1x": 0.924,
+      "vetoes": [],
+      "warnings": [],
+      "pass": true
+    },
+    "v2Control": {
+      "overallL1": 0.00082,
+      "lateToPeakRatio": 0.88,
+      "motionSpikiness": 2.81,
+      "secondHalfNoveltyL1": 0.0003,
+      "firstToLastDeltaL1": 0.00074,
+      "varianceRetention4xTo1x": 0.859,
+      "warnings": ["TIGHT_LOOP_OR_PLATEAU: second-half frames closely repeat first-half states"]
+    }
+  },
+  "physicsInvariants": {
+    "verifier": "check-webgl-law.mjs",
+    "pass": true,
+    "intact": {
+      "maxDiv": 2.192690473634684e-12,
+      "maxSlip": 3.6637359812630166e-15,
+      "maxVortexR": 175,
+      "maxSwimR": 144,
+      "minPairDist": 53.97,
+      "swimPath": [1583.87, 1771.67],
+      "combinedPath": 3355.54,
+      "vorticesTotalSpawned": 80
+    },
+    "counterfactuals": {
+      "peakWakeDiv": [277.13, 205.34],
+      "meanPeakWakeDiv": 241.24,
+      "controlCombinedPath": 0,
+      "controlVortices": 0,
+      "controlMaxPhaseDiff": 0
+    }
+  },
+  "stage1Selection": {
+    "matchup": "v1 vs v2",
+    "selected": "v2",
+    "promotionRule": "Promote W* = v2 unless v1 wins decisively on both judge families.",
+    "gemini": {
+      "verdict": "tie",
+      "swapStatus": "order_flip",
+      "s1_t01_v1_vs_v2": { "felt_physics": "2", "temporal_arc": "2", "materiality": "2", "visual_poise": "tie", "overall": "2", "confidence": "clear" },
+      "s1_t02_v2_vs_v1": { "felt_physics": "2", "temporal_arc": "2", "materiality": "2", "visual_poise": "2", "overall": "2", "confidence": "clear" }
+    },
+    "claude": {
+      "verdict": "v1",
+      "strength": "slight",
+      "swapStatus": "consistent",
+      "s1_t01_v1_vs_v2": { "felt_physics": "1", "temporal_arc": "2", "materiality": "2", "visual_poise": "1", "overall": "1", "confidence": "slight" },
+      "s1_t02_v2_vs_v1": { "felt_physics": "2", "temporal_arc": "2", "materiality": "1", "visual_poise": "2", "overall": "2", "confidence": "slight" }
+    }
+  },
+  "stage2TitleBout": {
+    "totalTrials": 16,
+    "orderFlips": 0,
+    "gatesPassed": {
+      "T01_unanimousControl": true,
+      "T02_notUnanimousLossVsSuminagashi": true
+    },
+    "bouts": {
+      "T01_v2_control": {
+        "opponent": "v2-control (COUPLING=0)",
+        "gemini": {
+          "winner": "aequorea",
+          "strength": "clear",
+          "swapStatus": "consistent",
+          "fwd": { "felt_physics": "1", "temporal_arc": "1", "materiality": "1", "visual_poise": "1", "overall": "1", "confidence": "clear" },
+          "rev": { "felt_physics": "2", "temporal_arc": "2", "materiality": "2", "visual_poise": "2", "overall": "2", "confidence": "clear" }
+        },
+        "claude": {
+          "winner": "aequorea",
+          "strength": "clear",
+          "swapStatus": "consistent",
+          "fwd": { "felt_physics": "1", "temporal_arc": "1", "materiality": "1", "visual_poise": "2", "overall": "1", "confidence": "clear" },
+          "rev": { "felt_physics": "2", "temporal_arc": "2", "materiality": "2", "visual_poise": "1", "overall": "2", "confidence": "clear" }
+        }
+      },
+      "T02_suminagashi": {
+        "opponent": "Suminagashi (continuum-flow-v1)",
+        "gemini": {
+          "winner": "aequorea",
+          "strength": "slight",
+          "swapStatus": "consistent",
+          "fwd": { "felt_physics": "1", "temporal_arc": "1", "materiality": "2", "visual_poise": "2", "overall": "1", "confidence": "slight" },
+          "rev": { "felt_physics": "2", "temporal_arc": "2", "materiality": "1", "visual_poise": "1", "overall": "2", "confidence": "slight" }
+        },
+        "claude": {
+          "winner": "aequorea",
+          "strength": "moderate",
+          "swapStatus": "consistent",
+          "fwd": { "felt_physics": "1", "temporal_arc": "1", "materiality": "1", "visual_poise": "2", "overall": "1", "confidence": "slight" },
+          "rev": { "felt_physics": "2", "temporal_arc": "2", "materiality": "2", "visual_poise": "1", "overall": "2", "confidence": "clear" }
+        }
+      },
+      "T03_aurelia": {
+        "opponent": "Aurelia (shared-wake-v1)",
+        "gemini": {
+          "winner": "aurelia",
+          "strength": "clear",
+          "swapStatus": "consistent",
+          "fwd": { "felt_physics": "2", "temporal_arc": "2", "materiality": "2", "visual_poise": "2", "overall": "2", "confidence": "clear" },
+          "rev": { "felt_physics": "1", "temporal_arc": "1", "materiality": "1", "visual_poise": "1", "overall": "1", "confidence": "clear" }
+        },
+        "claude": {
+          "winner": "aequorea",
+          "strength": "moderate",
+          "swapStatus": "consistent",
+          "fwd": { "felt_physics": "2", "temporal_arc": "1", "materiality": "1", "visual_poise": "2", "overall": "1", "confidence": "slight" },
+          "rev": { "felt_physics": "2", "temporal_arc": "2", "materiality": "2", "visual_poise": "1", "overall": "2", "confidence": "clear" }
+        }
+      },
+      "T04_noctiluca": {
+        "opponent": "Noctiluca v2 (predator-prey-wake-v1)",
+        "gemini": {
+          "winner": "noctiluca",
+          "strength": "clear",
+          "swapStatus": "consistent",
+          "fwd": { "felt_physics": "2", "temporal_arc": "2", "materiality": "2", "visual_poise": "2", "overall": "2", "confidence": "clear" },
+          "rev": { "felt_physics": "1", "temporal_arc": "1", "materiality": "1", "visual_poise": "1", "overall": "1", "confidence": "clear" }
+        },
+        "claude": {
+          "winner": "aequorea",
+          "strength": "slight",
+          "swapStatus": "consistent",
+          "fwd": { "felt_physics": "tie", "temporal_arc": "1", "materiality": "1", "visual_poise": "2", "overall": "1", "confidence": "slight" },
+          "rev": { "felt_physics": "2", "temporal_arc": "2", "materiality": "2", "visual_poise": "1", "overall": "2", "confidence": "slight" }
+        }
+      }
+    }
+  }
+}
