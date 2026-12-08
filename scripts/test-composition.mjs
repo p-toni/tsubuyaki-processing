@@ -93,3 +93,44 @@ test('discoverMicroLawChains prunes incompatible/over-budget candidates cleanly 
   assert.ok(report.viableCount >= 1);
   assert.ok(report.viableChains.every((c) => c.pass && c.championReady && c.totalGzipBytes <= 1800));
 });
+
+test('rung9_candidate satisfies human-calibrated dual-tone, feathered silhouette, and 3-scale ecology gates', () => {
+  const r9 = verifyComposition(catalog, catalog.presets.rung9_candidate);
+  assert.equal(r9.pass, true);
+  assert.equal(r9.championReady, true);
+  assert.equal(r9.actualTier, 'micro-law');
+  assert.ok(r9.totalGzipBytes <= 1800);
+  assert.ok(r9.qualities.includes('dualToneMineralPalette'));
+  assert.ok(r9.qualities.includes('softFeatheredSilhouette'));
+  assert.ok(r9.qualities.includes('multiScaleEcology'));
+  assert.ok(r9.ablationSwitches.includes('SENSORY'));
+});
+
+test('Phase 2 non-Kirchhoff world presets pass strict micro-law checks and block cross-domain splicing', () => {
+  for (const key of [
+    'world1_morphogenesis_candidate',
+    'world2_active_matter_candidate',
+    'world3_wave_caustics_candidate',
+  ]) {
+    const res = verifyComposition(catalog, catalog.presets[key]);
+    assert.equal(res.pass, true, `${key} should pass`);
+    assert.equal(res.championReady, true, `${key} should be championReady`);
+    assert.equal(res.actualTier, 'micro-law', `${key} should be micro-law`);
+    assert.ok(res.totalGzipBytes <= 1800, `${key} gzip <= 1800`);
+    assert.ok(res.qualities.includes('dualToneMineralPalette'), `${key} avoids monochrome AI trap`);
+  }
+  const illegalSplice = verifyComposition(catalog, {
+    title: 'Illegal morphogenesis-to-kirchhoff splice',
+    targetTier: 'micro-law',
+    morphisms: [
+      'morpho_anisotropic_rd_driver',
+      'kirchhoff_basin_medium',
+      'webgl_refmap_compact_advection',
+      'webgl_damped_obsidian_ftle_display',
+      'webgl_flexing_winged_or_medusa_sdf',
+      'shell_webgl_p5_scaffolding',
+    ],
+  });
+  assert.equal(illegalSplice.pass, false);
+  assert.ok(illegalSplice.domainErrors.some((e) => e.includes('DOMAIN_BASIN_MISMATCH')));
+});

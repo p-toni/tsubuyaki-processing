@@ -75,6 +75,52 @@
       "constraints": {
         "resolution": 400
       }
+    },
+    "PreySchoolOverlay": {
+      "description": "64-96 flow-advected luminous schooling micro-prey with bow-wake vacuole evasion",
+      "constraints": {
+        "basin": "disk(R=182)",
+        "resolution": 400
+      }
+    },
+    "MorphoStateField": {
+      "description": "Anisotropic reaction-diffusion activator/inhibitor state inside morphogenetic disk",
+      "constraints": {
+        "basin": "morpho_disk(R=182)",
+        "resolution": 400
+      }
+    },
+    "MorphoFluxField": {
+      "description": "Coupled anisotropic diffusion tensor + growth-front gradient field",
+      "constraints": {
+        "basin": "morpho_disk(R=182)",
+        "resolution": 400
+      }
+    },
+    "ChiralSwarmState": {
+      "description": "Chiral dipolar active-matter rotors/swimmers with steric + dipolar torques",
+      "constraints": {
+        "basin": "active_disk(R=182)"
+      }
+    },
+    "ChiralOrderField": {
+      "description": "Local dipolar alignment / chiral vortex-strain field over active disk",
+      "constraints": {
+        "basin": "active_disk(R=182)"
+      }
+    },
+    "WaveRiderState": {
+      "description": "Active wave-riding agents coupled reciprocally to 2D damped wave height field",
+      "constraints": {
+        "basin": "wave_disk(R=182)"
+      }
+    },
+    "WaveHeightField400": {
+      "description": "2D CFL-stable damped wave PDE height & velocity buffer for optical caustics",
+      "constraints": {
+        "basin": "wave_disk(R=182)",
+        "resolution": 400
+      }
     }
   },
   "morphisms": [
@@ -304,7 +350,8 @@
       ],
       "qualities": [
         "articulatedSilhouette",
-        "negativeSpacePreserved"
+        "negativeSpacePreserved",
+        "multiScaleEcology"
       ],
       "failureModes": []
     },
@@ -377,7 +424,7 @@
       "id": "kirchhoff_pulsing_pair_compact",
       "role": "driver",
       "rung": "Rung 8",
-      "status": "proposed_r8",
+      "status": "verified_r8",
       "gzipBytesEst": 460,
       "drawMsEst": 0.05,
       "inputs": [
@@ -605,7 +652,7 @@
       "id": "webgl_refmap_compact_advection",
       "role": "advection",
       "rung": "Rung 8",
-      "status": "proposed_r8",
+      "status": "verified_r8",
       "gzipBytesEst": 340,
       "drawMsEst": 0.03,
       "inputs": [
@@ -707,7 +754,8 @@
       ],
       "ablationSwitches": [],
       "qualities": [
-        "realtimeGpu"
+        "realtimeGpu",
+        "dualToneMineralPalette"
       ],
       "failureModes": [
         {
@@ -721,7 +769,7 @@
       "id": "webgl_damped_obsidian_ftle_display",
       "role": "display",
       "rung": "Rung 8",
-      "status": "proposed_r8",
+      "status": "verified_r8",
       "gzipBytesEst": 230,
       "drawMsEst": 0.02,
       "inputs": [
@@ -832,7 +880,7 @@
       "id": "webgl_flexing_winged_or_medusa_sdf",
       "role": "body",
       "rung": "Rung 8",
-      "status": "proposed_r8",
+      "status": "verified_r8",
       "gzipBytesEst": 420,
       "drawMsEst": 0.06,
       "inputs": [
@@ -902,6 +950,546 @@
         "realtimeGpu"
       ],
       "failureModes": []
+    },
+    {
+      "id": "rung9_kirchhoff_ecology_driver",
+      "role": "driver",
+      "rung": "Rung 9",
+      "status": "proposed_r9",
+      "gzipBytesEst": 550,
+      "drawMsEst": 0.25,
+      "inputs": [
+        "KirchhoffVelocityField"
+      ],
+      "outputs": [
+        "KirchhoffVortexState",
+        "SwimmerPoses",
+        "PreySchoolOverlay"
+      ],
+      "domainConstraints": {
+        "basin": "disk(R=182)",
+        "maxVortices": 20
+      },
+      "requiredInvariants": [
+        "maxDiv < 1e-11",
+        "maxSlip < 1e-14",
+        "minPairDist >= 34",
+        "combinedPath >= 1400",
+        "meanPeakWakeDiv >= 50",
+        "vacuoleRatio >= 3.0",
+        "controlZeroAll"
+      ],
+      "ablationSwitches": [
+        "COUPLING",
+        "INTER_WAKE",
+        "SENSORY"
+      ],
+      "qualities": [
+        "articulatedKinematics",
+        "multiScaleEcology"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "webgl_dualtone_obsidian_refmap_display",
+      "role": "display",
+      "rung": "Rung 9",
+      "status": "proposed_r9",
+      "gzipBytesEst": 240,
+      "drawMsEst": 0.03,
+      "inputs": [
+        "ScalarContinuum400",
+        "BodyOverlay",
+        "PreySchoolOverlay"
+      ],
+      "outputs": [
+        "FrameStream400"
+      ],
+      "domainConstraints": {
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "ftleBounded",
+        "negativeSpacePreserved",
+        "strictVitalityPass"
+      ],
+      "ablationSwitches": [],
+      "qualities": [
+        "ftleBounded",
+        "negativeSpacePreserved",
+        "dualToneMineralPalette",
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "webgl_soft_feathered_manta_sdf",
+      "role": "body",
+      "rung": "Rung 9",
+      "status": "proposed_r9",
+      "gzipBytesEst": 330,
+      "drawMsEst": 0.06,
+      "inputs": [
+        "SwimmerPoses"
+      ],
+      "outputs": [
+        "BodyOverlay"
+      ],
+      "domainConstraints": {
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "articulatedSilhouette",
+        "strictVitalityPass"
+      ],
+      "ablationSwitches": [],
+      "qualities": [
+        "articulatedSilhouette",
+        "softFeatheredSilhouette",
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "morpho_anisotropic_rd_driver",
+      "role": "driver",
+      "rung": "World 1",
+      "status": "proposed_w1",
+      "gzipBytesEst": 360,
+      "drawMsEst": 0.05,
+      "inputs": [
+        "MorphoFluxField"
+      ],
+      "outputs": [
+        "MorphoStateField"
+      ],
+      "domainConstraints": {
+        "basin": "morpho_disk(R=182)"
+      },
+      "requiredInvariants": [
+        "boundedConcentration",
+        "nonTrivialGrowthArea",
+        "controlZeroGrowth"
+      ],
+      "ablationSwitches": [
+        "COUPLING"
+      ],
+      "qualities": [
+        "dualToneMineralPalette"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "morpho_rd_medium",
+      "role": "medium",
+      "rung": "World 1",
+      "status": "proposed_w1",
+      "gzipBytesEst": 220,
+      "drawMsEst": 0.05,
+      "inputs": [
+        "MorphoStateField"
+      ],
+      "outputs": [
+        "MorphoFluxField"
+      ],
+      "domainConstraints": {
+        "basin": "morpho_disk(R=182)"
+      },
+      "requiredInvariants": [
+        "cflDiffusionStable",
+        "noNaNOrOverflow"
+      ],
+      "ablationSwitches": [
+        "COUPLING"
+      ],
+      "qualities": [
+        "continuous400pxAdvection"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "webgl_morpho_rd_advection",
+      "role": "advection",
+      "rung": "World 1",
+      "status": "proposed_w1",
+      "gzipBytesEst": 380,
+      "drawMsEst": 0.2,
+      "inputs": [
+        "MorphoFluxField",
+        "RenderBufferConfig"
+      ],
+      "outputs": [
+        "ScalarContinuum400"
+      ],
+      "domainConstraints": {
+        "basin": "morpho_disk(R=182)",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "controlStaticField"
+      ],
+      "ablationSwitches": [
+        "COUPLING"
+      ],
+      "qualities": [
+        "continuous400pxAdvection",
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "webgl_morpho_coral_display",
+      "role": "display",
+      "rung": "World 1",
+      "status": "proposed_w1",
+      "gzipBytesEst": 310,
+      "drawMsEst": 0.04,
+      "inputs": [
+        "ScalarContinuum400",
+        "BodyOverlay"
+      ],
+      "outputs": [
+        "FrameStream400"
+      ],
+      "domainConstraints": {
+        "basin": "morpho_disk(R=182)",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "strictVitalityPass"
+      ],
+      "ablationSwitches": [],
+      "qualities": [
+        "negativeSpacePreserved",
+        "dualToneMineralPalette",
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "webgl_morpho_growth_relief_body",
+      "role": "body",
+      "rung": "World 1",
+      "status": "proposed_w1",
+      "gzipBytesEst": 210,
+      "drawMsEst": 0.03,
+      "inputs": [
+        "MorphoStateField"
+      ],
+      "outputs": [
+        "BodyOverlay"
+      ],
+      "domainConstraints": {
+        "basin": "morpho_disk(R=182)",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "articulatedSilhouette"
+      ],
+      "ablationSwitches": [],
+      "qualities": [
+        "articulatedSilhouette",
+        "softFeatheredSilhouette",
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "chiral_dipolar_swarm_driver",
+      "role": "driver",
+      "rung": "World 2",
+      "status": "proposed_w2",
+      "gzipBytesEst": 480,
+      "drawMsEst": 0.3,
+      "inputs": [
+        "ChiralOrderField"
+      ],
+      "outputs": [
+        "ChiralSwarmState"
+      ],
+      "domainConstraints": {
+        "basin": "active_disk(R=182)"
+      },
+      "requiredInvariants": [
+        "boundedActiveBasin",
+        "emergentOrderGain",
+        "controlZeroInteractionOrder"
+      ],
+      "ablationSwitches": [
+        "COUPLING"
+      ],
+      "qualities": [
+        "multiScaleEcology"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "chiral_dipolar_medium",
+      "role": "medium",
+      "rung": "World 2",
+      "status": "proposed_w2",
+      "gzipBytesEst": 220,
+      "drawMsEst": 0.1,
+      "inputs": [
+        "ChiralSwarmState"
+      ],
+      "outputs": [
+        "ChiralOrderField"
+      ],
+      "domainConstraints": {
+        "basin": "active_disk(R=182)"
+      },
+      "requiredInvariants": [
+        "pairwiseForceAntisymmetry",
+        "finiteSpeedBound"
+      ],
+      "ablationSwitches": [
+        "COUPLING"
+      ],
+      "qualities": [],
+      "failureModes": []
+    },
+    {
+      "id": "webgl_chiral_trail_advection",
+      "role": "advection",
+      "rung": "World 2",
+      "status": "proposed_w2",
+      "gzipBytesEst": 320,
+      "drawMsEst": 0.08,
+      "inputs": [
+        "ChiralOrderField",
+        "RenderBufferConfig"
+      ],
+      "outputs": [
+        "ScalarContinuum400"
+      ],
+      "domainConstraints": {
+        "basin": "active_disk(R=182)",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "controlStaticOrUncoupled"
+      ],
+      "ablationSwitches": [
+        "COUPLING"
+      ],
+      "qualities": [
+        "continuous400pxAdvection",
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "webgl_chiral_optical_display",
+      "role": "display",
+      "rung": "World 2",
+      "status": "proposed_w2",
+      "gzipBytesEst": 260,
+      "drawMsEst": 0.04,
+      "inputs": [
+        "ScalarContinuum400",
+        "BodyOverlay"
+      ],
+      "outputs": [
+        "FrameStream400"
+      ],
+      "domainConstraints": {
+        "basin": "active_disk(R=182)",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "strictVitalityPass"
+      ],
+      "ablationSwitches": [],
+      "qualities": [
+        "negativeSpacePreserved",
+        "dualToneMineralPalette",
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "webgl_chiral_rotor_body",
+      "role": "body",
+      "rung": "World 2",
+      "status": "proposed_w2",
+      "gzipBytesEst": 240,
+      "drawMsEst": 0.05,
+      "inputs": [
+        "ChiralSwarmState"
+      ],
+      "outputs": [
+        "BodyOverlay"
+      ],
+      "domainConstraints": {
+        "basin": "active_disk(R=182)",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "articulatedSilhouette"
+      ],
+      "ablationSwitches": [],
+      "qualities": [
+        "articulatedSilhouette",
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "wave_rider_ecology_driver",
+      "role": "driver",
+      "rung": "World 3",
+      "status": "proposed_w3",
+      "gzipBytesEst": 460,
+      "drawMsEst": 0.15,
+      "inputs": [
+        "WaveHeightField400"
+      ],
+      "outputs": [
+        "WaveRiderState"
+      ],
+      "domainConstraints": {
+        "basin": "wave_disk(R=182)"
+      },
+      "requiredInvariants": [
+        "cflWaveStable",
+        "finiteWaveEnergy",
+        "controlZeroReciprocalSurf"
+      ],
+      "ablationSwitches": [
+        "COUPLING"
+      ],
+      "qualities": [
+        "articulatedKinematics"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "damped_wave_pde_medium",
+      "role": "medium",
+      "rung": "World 3",
+      "status": "proposed_w3",
+      "gzipBytesEst": 210,
+      "drawMsEst": 0.08,
+      "inputs": [
+        "WaveRiderState"
+      ],
+      "outputs": [
+        "WaveHeightField400"
+      ],
+      "domainConstraints": {
+        "basin": "wave_disk(R=182)",
+        "resolution": 400
+      },
+      "requiredInvariants": [
+        "cflWaveStable",
+        "boundedAmplitude"
+      ],
+      "ablationSwitches": [
+        "COUPLING"
+      ],
+      "qualities": [
+        "continuous400pxAdvection"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "webgl_wave_pde_advection",
+      "role": "advection",
+      "rung": "World 3",
+      "status": "proposed_w3",
+      "gzipBytesEst": 340,
+      "drawMsEst": 0.1,
+      "inputs": [
+        "WaveHeightField400",
+        "RenderBufferConfig"
+      ],
+      "outputs": [
+        "ScalarContinuum400"
+      ],
+      "domainConstraints": {
+        "basin": "wave_disk(R=182)",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "controlZeroWaveExcitation"
+      ],
+      "ablationSwitches": [
+        "COUPLING"
+      ],
+      "qualities": [
+        "continuous400pxAdvection",
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "webgl_caustic_refraction_display",
+      "role": "display",
+      "rung": "World 3",
+      "status": "proposed_w3",
+      "gzipBytesEst": 270,
+      "drawMsEst": 0.04,
+      "inputs": [
+        "ScalarContinuum400",
+        "BodyOverlay"
+      ],
+      "outputs": [
+        "FrameStream400"
+      ],
+      "domainConstraints": {
+        "basin": "wave_disk(R=182)",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "strictVitalityPass"
+      ],
+      "ablationSwitches": [],
+      "qualities": [
+        "negativeSpacePreserved",
+        "dualToneMineralPalette",
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "webgl_wave_rider_body",
+      "role": "body",
+      "rung": "World 3",
+      "status": "proposed_w3",
+      "gzipBytesEst": 250,
+      "drawMsEst": 0.05,
+      "inputs": [
+        "WaveRiderState"
+      ],
+      "outputs": [
+        "BodyOverlay"
+      ],
+      "domainConstraints": {
+        "basin": "wave_disk(R=182)",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "articulatedSilhouette"
+      ],
+      "ablationSwitches": [],
+      "qualities": [
+        "articulatedSilhouette",
+        "softFeatheredSilhouette",
+        "realtimeGpu"
+      ],
+      "failureModes": []
     }
   ],
   "presets": {
@@ -964,6 +1552,58 @@
         "webgl_flexing_winged_or_medusa_sdf",
         "shell_webgl_p5_scaffolding"
       ]
+    },
+    "rung9_candidate": {
+      "title": "Rung 9 Candidate (Dual-Tone 3-Scale Ecology WebGL micro-law)",
+      "targetTier": "micro-law",
+      "morphisms": [
+        "rung9_kirchhoff_ecology_driver",
+        "kirchhoff_basin_medium",
+        "webgl_refmap_compact_advection",
+        "webgl_dualtone_obsidian_refmap_display",
+        "webgl_soft_feathered_manta_sdf",
+        "shell_webgl_p5_scaffolding"
+      ]
+    },
+    "world1_morphogenesis_candidate": {
+      "title": "World 1 Candidate (Anisotropic Reaction-Diffusion Morphogenesis)",
+      "targetTier": "micro-law",
+      "morphisms": [
+        "morpho_anisotropic_rd_driver",
+        "morpho_rd_medium",
+        "webgl_morpho_rd_advection",
+        "webgl_morpho_coral_display",
+        "webgl_morpho_growth_relief_body",
+        "shell_webgl_p5_scaffolding"
+      ]
+    },
+    "world2_active_matter_candidate": {
+      "title": "World 2 Candidate (Chiral Dipolar Active-Matter Swarm)",
+      "targetTier": "micro-law",
+      "morphisms": [
+        "chiral_dipolar_swarm_driver",
+        "chiral_dipolar_medium",
+        "webgl_chiral_trail_advection",
+        "webgl_chiral_optical_display",
+        "webgl_chiral_rotor_body",
+        "shell_webgl_p5_scaffolding"
+      ]
+    },
+    "world3_wave_caustics_candidate": {
+      "title": "World 3 Candidate (Wave-Particle Optical Caustics Ecology)",
+      "targetTier": "micro-law",
+      "morphisms": [
+        "wave_rider_ecology_driver",
+        "damped_wave_pde_medium",
+        "webgl_wave_pde_advection",
+        "webgl_caustic_refraction_display",
+        "webgl_wave_rider_body",
+        "shell_webgl_p5_scaffolding"
+      ]
     }
+  },
+  "calibrationPolicy": {
+    "engineeringGates": "Hard pass/fail checks cover domain/basin/backend compatibility, micro-law gzip (<= 1800 B) and 60fps runtime (<= 16.6 ms), and numeric Grade-1 conservation/ablation invariants.",
+    "humanAestheticCalibration": "Blind human ballots (F01-F03, M01-M03) override AI-only stylistic preferences. M02 (Aequorea > Mobula despite a 4/4 AI sweep) exposed monochrome blue dark-glow bias in AI judges; dual-tone warm/cool mineral marbling, soft feathered silhouettes, and multi-scale ecological depth are human-verified targets."
   }
 }
