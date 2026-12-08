@@ -9,7 +9,7 @@ Did substituting Rung 7 [`Aequorea`](../webgl-micro-law-v1/README.md)'s two empi
 - **Direct FormalGen lift (`4/4` unanimous sweep over Rung 7 `Aequorea`, `0` order flips across all 20 trials):** Blind native-video Gemini swept `Mobula` **`clear`/`clear` across all 4 axes** over `Aequorea`, literally naming both compositional substitutions verbatim (*"expressive manta-like organisms whose flexing tails shed believable vortex wakes with silky, artifact-free blue currents, strong figure-ground contrast, and deliberate dark negative space"* vs `Aequorea`'s *"filament ringing/aliasing"* and *"stiff, crudely outlined teardrop shapes"*).
 - **Frontier closing vs `Aurelia` & `Noctiluca v2`:** On Claude strips, `Mobula` swept both `Aurelia` and `Noctiluca v2` **`clear`/`clear` across all 4 axes**. On native-video Gemini MP4, `Mobula` took **`visual_poise` `2/2` and `temporal_arc` `1/2`** from `Aurelia` (narrowing `Aurelia` from `clear/clear` to `clear/slight`), while `Noctiluca v2` held Gemini `clear/clear` on soft translucent rims and schooling prey ecology.
 
-> **[Watch `mobula.mp4`](./mobula.mp4)** · [`v2.js` (`1,789 B` gzip)](./v2.js) · [`v1.js` (`2,091 B`)](./v1.js) · [`brief.md`](./brief.md) · [`selection.md`](./selection.md) · [`result.json`](./result.json) · [`check-mobula-law.mjs`](./check-mobula-law.mjs)
+> **[Watch `mobula.mp4`](./mobula.mp4)** · [`v2.js` (`1,789 B` gzip)](./v2.js) · [`v1.js` (`2,091 B`)](./v1.js) · [`brief.md`](./brief.md) · [`selection.md`](./selection.md) · [`result.json`](./result.json) · [`check-mobula-law.mjs`](./check-mobula-law.mjs) · [`human-faceoff-ballot.json`](./human-faceoff-ballot.json) · [`human-faceoff-manifest.json`](./human-faceoff-manifest.json)
 
 ![Mobula Title Bout Comparison Grid](./comparison.jpg)
 *Row 1: `Noctiluca v2` (`8.6 kB`, `54–71 ms` CPU) · Row 2: `Aurelia` (`20.9 kB`, `35 ms` CPU) · Row 3: `Aequorea` (Rung 7, `1,797 B`, `0.1 ms` GPU) · Row 4: **`Mobula` (Rung 8 `W*`, `1,789 B`, `0.1 ms` GPU)**. Columns sampled at `00:00`, `00:03`, `00:06`, `00:09`, `00:11`.*
@@ -58,4 +58,20 @@ Layer-1 [`check-vitality.mjs --strict`](../../scripts/check-vitality.mjs):
 | `T03` | [`Aurelia`](../shared-wake-v1/README.md) (Rung 5 Canvas2D) | **`Aurelia` (`clear`/`slight`)** (`Mobula` won `visual_poise` `2/2`, `temporal_arc` `1/2`) | **`Mobula` (`clear`/`clear`, 4/4 axes)** | **`1–1` Split (Narrowed Gemini Margin)** |
 | `T04` | [`Noctiluca v2`](../predator-prey-wake-v1/README.md) (Rung 6 Canvas2D) | **`Noctiluca v2` (`clear`/`clear`)** | **`Mobula` (`clear`/`clear`, 4/4 axes)** | **`1–1` Split (Claude Sweep)** |
 
-Awaiting final **3-pair blind human face-off** (`Mobula` vs `Aequorea`, `Aurelia`, `Noctiluca v2`) on port `8789`.
+---
+
+## 4. Blind Human Face-Off (`M01–M03`) & Honest FormalGen Verdict
+
+Unsealing the strictly blind 3-pair human ballot ([`human-faceoff-ballot.json`](./human-faceoff-ballot.json)) against its SHA-256-verified manifest ([`human-faceoff-manifest.json`](./human-faceoff-manifest.json), `d0c14db8cfc0342805130b83100df085f30f8fb59d70f5fe3bd4fd7feda961be`, `shasum -a 256 -c`: `OK`):
+
+| Pair | Blind `A` vs `B` | Human Choice | Winner | Gemini (`60 fps` `.mp4`) | Claude (`1 fps`) |
+| --- | --- | --- | --- | --- | --- |
+| `M01` | `Aurelia` vs `Mobula` | `B` | **`Mobula`** | `Aurelia` (disagree) | `Mobula` (match) |
+| `M02` | `Aequorea` vs `Mobula` | `A` | **[`Aequorea`](../webgl-micro-law-v1/README.md)** | `Mobula` (disagree) | `Mobula` (disagree) |
+| `M03` | `Noctiluca v2` vs `Mobula` | `A` | **[`Noctiluca v2`](../predator-prey-wake-v1/README.md)** | `Noctiluca v2` (match) | `Mobula` (disagree) |
+
+### What Actually Worked — and What the Human Ballot Caught
+1. **First WebGL `micro-law` (`1,789 B`, `0.1 ms`) to beat [`Aurelia`](../shared-wake-v1/README.md) (`20.9 kB`, `35 ms`) blindly (`M01`):** Reversed Rung 7 `Aequorea`'s loss to `Aurelia` (`F01`), confirming real visual progress in flexing silhouette legibility and sustained contrast.
+2. **Engineering predictions were razor-accurate (`0.51%` gzip error):** FormalGen's typed budget + domain model nailed `1,780 B → 1,789 B` gzip, caught the `v1` naive-swap overshoot (`2,091 B`) before writing code, hit `0.1 ms` GPU draw, and kept `0` order flips across all 20 AI trials.
+3. **Human beat AI echo-chamber on `M02`:** Both AI families swept `Mobula` over `Aequorea` **`4/4`**, yet the human picked **`Aequorea`** (`M02`) and **`Noctiluca v2`** (`M03`) — showing that encoding AI-only aesthetic critiques into catalog failure modes steered `Mobula` toward monochrome blue dark-glow (an AI bias already exposed in Set C), sacrificing `Aequorea`'s dual-tone amber-gold/cyan marbling richness. Across all 6 Rung 7+8 blind human face-offs, Gemini matched **`4/6` (`66.7%`)** and Claude **`2/6` (`33.3%`)**.
+4. **Clear Rung 9 Synthesis Target:** Keep `Mobula`'s flexing manta silhouettes + `0.1 ms` WebGL2 budget (`<= 1,800 B`), restore **`Aequorea`'s warm multi-hue *suminagashi* mineral marbling**, soften the bright white ray rim, and add compact GPU flow-coupled schooling specks (`Noctiluca v2`).

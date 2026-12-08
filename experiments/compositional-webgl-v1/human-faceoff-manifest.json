@@ -1,0 +1,24 @@
+{
+  "schema": "human-faceoff-sealed-manifest-v1",
+  "createdAt": "2026-12-08T19:30:24.536Z",
+  "pairs": [
+    {
+      "id": "M01",
+      "matchupKey": "mobula_vs_aurelia",
+      "A": "aurelia",
+      "B": "mobula"
+    },
+    {
+      "id": "M02",
+      "matchupKey": "mobula_vs_aequorea",
+      "A": "aequorea",
+      "B": "mobula"
+    },
+    {
+      "id": "M03",
+      "matchupKey": "mobula_vs_noctiluca",
+      "A": "noctiluca",
+      "B": "mobula"
+    }
+  ]
+}

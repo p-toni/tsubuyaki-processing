@@ -30,3 +30,18 @@ Native-video Gemini's blind critiques against `Aurelia` and `Noctiluca v2` pinpo
 3. **Secondary fluid-advected ecology / tentacles:** Adding either GPU trailing advected tentacles (`Aurelia`) or a compact instanced schooling layer (`Noctiluca v2`) gives native-video viewers direct multi-scale proof of fluid coupling beyond the dye field.
 
 Staged for strictly blind 3-pair human face-off (`Mobula` vs `Aequorea`, `Aurelia`, `Noctiluca v2`) on port `8789`.
+
+## 4. Blind Human Face-Off Unsealing (`M01–M03`)
+
+After Stage 2 froze `W* = v2.js`, the user completed a strictly blind 3-pair ballot ([`human-faceoff-ballot.json`](./human-faceoff-ballot.json)) verified against its SHA-256-sealed manifest ([`human-faceoff-manifest.json`](./human-faceoff-manifest.json), `d0c14db8cfc0342805130b83100df085f30f8fb59d70f5fe3bd4fd7feda961be`, `shasum -a 256 -c`: `OK`):
+
+| Pair | Blind `A` vs `B` | Human Choice | Human Winner | Gemini (`60 fps` `.mp4`) | Claude (`1 fps`) |
+| --- | --- | --- | --- | --- | --- |
+| `M01` | `Aurelia` vs `Mobula` | `B` | **`Mobula`** | `Aurelia` (disagree) | `Mobula` (match) |
+| `M02` | `Aequorea` vs `Mobula` | `A` | **[`Aequorea`](../webgl-micro-law-v1/README.md)** | `Mobula` (disagree) | `Mobula` (disagree) |
+| `M03` | `Noctiluca v2` vs `Mobula` | `A` | **[`Noctiluca v2`](../predator-prey-wake-v1/README.md)** | `Noctiluca v2` (match) | `Mobula` (disagree) |
+
+- **Human breakthrough (`M01`):** **`Mobula` (`1,789 B` gzip, `0.1 ms` WebGL2) defeated [`Aurelia`](../shared-wake-v1/README.md) (`20.9 kB` Canvas2D, `35 ms`) on blind human review** — reversing Rung 7 `Aequorea`'s loss to `Aurelia` (`F01`).
+- **Crucial calibration check (`M02`):** Despite `Mobula` sweeping `Aequorea` **`4/4`** across BOTH Gemini (`clear`/`clear` all 4 axes) and Claude (`slight`/`clear`), the human picked **`Aequorea` over `Mobula`** — echoing our Set C calibration finding (`human-calibration-ballot-setC.json`): AI judges systematically reward monochrome blue-on-black dark-glow contrast, whereas human taste values `Aequorea`'s dual-tone amber-gold + cerulean *suminagashi* marbling richness alongside `Noctiluca v2`'s multi-species ecology (`M03`).
+- **Cumulative human-vs-AI alignment across Rung 7 + Rung 8 (`6` blind pairs):** Gemini **`4/6` (`66.7%`)**, Claude **`2/6` (`33.3%`)**.
+- **Lesson for FormalGen compositional catalogs:** Pre-coded **engineering invariants & budgets** (`1,780 B` predicted → `1,789 B` actual, `0.51%` error; `0.18 ms` → `0.1 ms`) transferred with surgical precision, whereas encoding **AI-only aesthetic complaints** into hard catalog vetoes risks over-optimizing toward AI dark-glow preferences unless anchored by blind human ballots.

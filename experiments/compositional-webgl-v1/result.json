@@ -242,5 +242,50 @@
         }
       }
     }
+  },
+  "humanFaceOff": {
+    "manifestFile": "human-faceoff-manifest.json",
+    "manifestSha256": "d0c14db8cfc0342805130b83100df085f30f8fb59d70f5fe3bd4fd7feda961be",
+    "ballotFile": "human-faceoff-ballot.json",
+    "submittedAt": "2026-12-08T20:32:05.472Z",
+    "pairs": [
+      {
+        "id": "M01",
+        "matchupKey": "mobula_vs_aurelia",
+        "A": "aurelia",
+        "B": "mobula",
+        "humanChoice": "B",
+        "humanWinner": "mobula",
+        "geminiWinner": "aurelia",
+        "claudeWinner": "mobula"
+      },
+      {
+        "id": "M02",
+        "matchupKey": "mobula_vs_aequorea",
+        "A": "aequorea",
+        "B": "mobula",
+        "humanChoice": "A",
+        "humanWinner": "aequorea",
+        "geminiWinner": "mobula",
+        "claudeWinner": "mobula"
+      },
+      {
+        "id": "M03",
+        "matchupKey": "mobula_vs_noctiluca",
+        "A": "noctiluca",
+        "B": "mobula",
+        "humanChoice": "A",
+        "humanWinner": "noctiluca",
+        "geminiWinner": "noctiluca",
+        "claudeWinner": "mobula"
+      }
+    ],
+    "agreement": {
+      "humanVsGemini": "1/3 (33.3%)",
+      "humanVsClaude": "1/3 (33.3%)",
+      "cumulativeR7PlusR8Gemini": "4/6 (66.7%)",
+      "cumulativeR7PlusR8Claude": "2/6 (33.3%)"
+    },
+    "keyTakeaway": "Mobula became the first WebGL micro-law (1,789 B, 0.1 ms) to beat Aurelia (20.9 kB, 35 ms) in blind human evaluation (M01), while human preference for Aequorea over Mobula (M02) despite a 4/4 AI sweep exposed a subtle risk of FormalGen-style aesthetic rule encoding: optimizing out AI-flagged FTLE density into monochrome blue dark-glow pleased AI judges more than the human eye, which still values Aequorea's warm dual-tone marbling and Noctiluca v2's multi-species predator-prey ecology (M03)."
   }
 }

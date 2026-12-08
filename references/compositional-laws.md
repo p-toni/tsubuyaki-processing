@@ -42,3 +42,9 @@ Running `--discover --tier micro-law` evaluates **`3,200`** combinations (`drive
 6. `shell_webgl_p5_scaffolding` (`190 B`, `0.01 ms`) — WebGL2 `FLOAT`/`HALF_FLOAT` FBO ping-pong loop (`60 fps`)
 
 All code verification still flows through the real downstream gates: [`check-complexity.mjs`](../scripts/check-complexity.mjs), [`check-vitality.mjs`](../scripts/check-vitality.mjs), physical invariant checks, native-video Gemini `Swap-Pair`, and blind human face-offs.
+
+## Empirical Calibration from Rung 8 ([`Mobula`](../experiments/compositional-webgl-v1/README.md))
+
+Executing `rung8_candidate` end-to-end in [`experiments/compositional-webgl-v1/`](../experiments/compositional-webgl-v1/README.md) tested the catalog's real-world accuracy:
+- **Engineering predictions succeeded tightly:** Predicted **`1,780 B`** gzip vs **`1,789 B`** actual (`+9 B` / `0.51%` error), caught `v1.js`'s naive-swap overshoot (`2,091 B` vs `2,000 B` predicted), predicted `0.18 ms` vs `0.1 ms` actual GPU draw, and swept Rung 7 `Aequorea` **`4/4`** across AI judges (`0` order flips in `20` trials).
+- **Blind human ballot ([`human-faceoff-ballot.json`](../experiments/compositional-webgl-v1/human-faceoff-ballot.json)) revealed an essential guardrail:** `Mobula` became the **first WebGL `micro-law` (`1,789 B`, `0.1 ms`) to beat [`Aurelia`](../experiments/shared-wake-v1/README.md) (`20.9 kB`, `35 ms`) blindly (`M01`)**, while the human preferred **`Aequorea` over `Mobula` (`M02`)** and **`Noctiluca v2` over `Mobula` (`M03`)**. Lesson: treat `mechanism-catalog.json` as an exact **engineering/domain/budget** compiler, and ground aesthetic failure modes in **blind human ballots** rather than AI judge critiques alone (to avoid optimizing into AI monochrome dark-glow bias).
