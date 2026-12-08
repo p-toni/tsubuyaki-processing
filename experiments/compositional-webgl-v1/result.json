@@ -1,0 +1,246 @@
+{
+  "study": "compositional-webgl-v1",
+  "title": "Mobula",
+  "tier": "micro-law",
+  "runtime": {
+    "p5Version": "1.11.3",
+    "renderer": "WEBGL2",
+    "glVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "canvas": [400, 400],
+    "fps": 60,
+    "horizonFrames": 720,
+    "horizonSec": 12
+  },
+  "formalGenImpact": {
+    "preset": "rung8_candidate",
+    "predictedGzipBytes": 1780,
+    "actualGzipBytes": 1789,
+    "gzipErrorBytes": 9,
+    "gzipErrorPct": 0.51,
+    "predictedDrawMs": 0.18,
+    "actualDrawMsMedian": 0.1,
+    "naiveSubstitutePredictedGzip": 2000,
+    "v1ActualBeforeCompactDriverGzip": 2091,
+    "resolvedRung7FailureModes": [
+      "RIGID_TEARDROP_LOSES_TO_ARTICULATED",
+      "LATE_FTLE_RINGING_AND_CROWDING"
+    ],
+    "directLiftVsAequorea": {
+      "gemini": "mobula clear/clear (4/4 axes both orders)",
+      "claude": "mobula slight/clear (2/2 consistent)"
+    },
+    "newlyDiagnosedNextMechanisms": [
+      "soft_translucent_rim_without_thick_outline",
+      "secondary_flow_coupled_ecology_or_tentacles",
+      "singularity_free_initial_field_no_atan_pinch"
+    ]
+  },
+  "sources": {
+    "brief": {
+      "file": "brief.md",
+      "sha256": "68792c1b1c555837e3db734b6ab4c810a300133ce7d8c7bda3b9860dc036468b"
+    },
+    "v1": {
+      "file": "v1.js",
+      "selected": false,
+      "tier": "lab-study",
+      "sha256": "3f9c72f966348812d8af5f3371a131e45a25109594727b9f20cfdbe991d473b9",
+      "rawCodePoints": 6438,
+      "nonEmptyLines": 87,
+      "tokenCount": 1656,
+      "canonicalBytes": 4476,
+      "gzipBytes": 2091,
+      "statementEst": 136,
+      "drawMsMedian": 0,
+      "drawMsP95": 0.1,
+      "drawMsMax": 1.2,
+      "errors": []
+    },
+    "v2": {
+      "file": "v2.js",
+      "selected": true,
+      "tier": "micro-law",
+      "sha256": "a8d90182ac9a7d4091dd49aa2db4aeed80ccf16f802a6ec5325e76aca68ef85c",
+      "rawCodePoints": 5378,
+      "nonEmptyLines": 78,
+      "tokenCount": 1453,
+      "rawTokensWithGlslSplit": 2501,
+      "canonicalBytes": 3682,
+      "gzipBytes": 1789,
+      "statementEst": 122,
+      "isPureMinificationVsAequoreaV1": false,
+      "drawMsMedian": 0.1,
+      "drawMsP95": 0.1,
+      "drawMsMax": 0.8,
+      "errors": []
+    },
+    "mobulaMp4": {
+      "file": "mobula.mp4",
+      "sha256": "61e82eeb23136169cd967401581c201257529f259fc4e3fd6eaa8ff70673551d",
+      "framesWritten": 720
+    },
+    "control": {
+      "couplingFlag": 0,
+      "mp4Sha256": "fbb371c77e0b9fa209ca7aaf2956d8ef0a15f347b46faa08bd52a35715d29ad4",
+      "drawMsMedian": 0,
+      "drawMsP95": 0.1,
+      "drawMsMax": 0.2,
+      "errors": []
+    }
+  },
+  "vitality": {
+    "v1": {
+      "overallL1": 0.05296,
+      "lateToPeakRatio": 0.969,
+      "motionSpikiness": 1.18,
+      "secondHalfNoveltyL1": 0.0616,
+      "firstToLastDeltaL1": 0.08407,
+      "varianceRetention4xTo1x": 0.844,
+      "vetoes": [],
+      "warnings": [],
+      "pass": true
+    },
+    "v2": {
+      "overallL1": 0.07077,
+      "earlyL1": 0.0439,
+      "midL1": 0.08213,
+      "lateL1": 0.08283,
+      "lateToPeakRatio": 1,
+      "motionSpikiness": 1.2,
+      "secondHalfNoveltyL1": 0.08971,
+      "firstToLastDeltaL1": 0.13565,
+      "scaleRetention4xTo1x": 1.646,
+      "varianceRetention4xTo1x": 0.902,
+      "vetoes": [],
+      "warnings": [],
+      "pass": true
+    },
+    "v2Control": {
+      "overallL1": 0.00655,
+      "lateToPeakRatio": 0.996,
+      "motionSpikiness": 1.16,
+      "secondHalfNoveltyL1": 0.00109,
+      "firstToLastDeltaL1": 0.00332,
+      "varianceRetention4xTo1x": 0.752,
+      "warnings": ["TIGHT_LOOP_OR_PLATEAU: second-half frames closely repeat first-half states"]
+    }
+  },
+  "physicsInvariants": {
+    "verifier": "check-mobula-law.mjs",
+    "pass": true,
+    "intact": {
+      "maxDiv": 3.219646771412954e-12,
+      "maxSlip": 2.9976021664879227e-15,
+      "maxVortexR": 174,
+      "maxSwimR": 132,
+      "minPairDist": 118.62,
+      "swimPath": [1256.47, 1122.75],
+      "combinedPath": 2379.22,
+      "vorticesTotalSpawned": 74
+    },
+    "counterfactuals": {
+      "peakWakeDiv": [214.26, 234.29],
+      "meanPeakWakeDiv": 224.27,
+      "controlCombinedPath": 0,
+      "controlVortices": 0,
+      "controlMaxPhaseDiff": 0
+    }
+  },
+  "stage1Selection": {
+    "matchup": "v1 vs v2",
+    "selected": "v2",
+    "orderFlips": 0,
+    "gemini": {
+      "verdict": "v2",
+      "strength": "clear",
+      "swapStatus": "consistent",
+      "s1_t01_v1_vs_v2": { "felt_physics": "2", "temporal_arc": "2", "materiality": "2", "visual_poise": "2", "overall": "2", "confidence": "clear" },
+      "s1_t02_v2_vs_v1": { "felt_physics": "1", "temporal_arc": "1", "materiality": "1", "visual_poise": "1", "overall": "1", "confidence": "clear" }
+    },
+    "claude": {
+      "verdict": "v2",
+      "strength": "slight",
+      "swapStatus": "consistent",
+      "s1_t01_v1_vs_v2": { "felt_physics": "2", "temporal_arc": "2", "materiality": "1", "visual_poise": "2", "overall": "2", "confidence": "slight" },
+      "s1_t02_v2_vs_v1": { "felt_physics": "1", "temporal_arc": "1", "materiality": "2", "visual_poise": "1", "overall": "1", "confidence": "slight" }
+    }
+  },
+  "stage2TitleBout": {
+    "totalTrials": 16,
+    "orderFlips": 0,
+    "gatesPassed": {
+      "T01_unanimousControl": true,
+      "T02_beatsAequoreaUnanimously": true
+    },
+    "bouts": {
+      "T01_v2_control": {
+        "opponent": "v2-control (COUPLING=0)",
+        "gemini": {
+          "winner": "mobula",
+          "strength": "clear",
+          "swapStatus": "consistent",
+          "fwd": { "felt_physics": "1", "temporal_arc": "1", "materiality": "1", "visual_poise": "1", "overall": "1", "confidence": "clear" },
+          "rev": { "felt_physics": "2", "temporal_arc": "2", "materiality": "2", "visual_poise": "2", "overall": "2", "confidence": "clear" }
+        },
+        "claude": {
+          "winner": "mobula",
+          "strength": "clear",
+          "swapStatus": "consistent",
+          "fwd": { "felt_physics": "1", "temporal_arc": "1", "materiality": "1", "visual_poise": "2", "overall": "1", "confidence": "clear" },
+          "rev": { "felt_physics": "2", "temporal_arc": "2", "materiality": "2", "visual_poise": "1", "overall": "2", "confidence": "clear" }
+        }
+      },
+      "T02_aequorea": {
+        "opponent": "Aequorea (Rung 7, webgl-micro-law-v1)",
+        "gemini": {
+          "winner": "mobula",
+          "strength": "clear",
+          "swapStatus": "consistent",
+          "fwd": { "felt_physics": "1", "temporal_arc": "1", "materiality": "1", "visual_poise": "1", "overall": "1", "confidence": "clear" },
+          "rev": { "felt_physics": "2", "temporal_arc": "2", "materiality": "2", "visual_poise": "2", "overall": "2", "confidence": "clear" }
+        },
+        "claude": {
+          "winner": "mobula",
+          "strength": "moderate",
+          "swapStatus": "consistent",
+          "fwd": { "felt_physics": "1", "temporal_arc": "2", "materiality": "2", "visual_poise": "1", "overall": "1", "confidence": "slight" },
+          "rev": { "felt_physics": "2", "temporal_arc": "2", "materiality": "2", "visual_poise": "2", "overall": "2", "confidence": "clear" }
+        }
+      },
+      "T03_aurelia": {
+        "opponent": "Aurelia (Rung 5, shared-wake-v1)",
+        "gemini": {
+          "winner": "aurelia",
+          "strength": "moderate",
+          "swapStatus": "consistent",
+          "fwd": { "felt_physics": "2", "temporal_arc": "2", "materiality": "2", "visual_poise": "1", "overall": "2", "confidence": "clear" },
+          "rev": { "felt_physics": "1", "temporal_arc": "2", "materiality": "1", "visual_poise": "2", "overall": "1", "confidence": "slight" }
+        },
+        "claude": {
+          "winner": "mobula",
+          "strength": "clear",
+          "swapStatus": "consistent",
+          "fwd": { "felt_physics": "1", "temporal_arc": "1", "materiality": "1", "visual_poise": "1", "overall": "1", "confidence": "clear" },
+          "rev": { "felt_physics": "2", "temporal_arc": "2", "materiality": "2", "visual_poise": "2", "overall": "2", "confidence": "clear" }
+        }
+      },
+      "T04_noctiluca": {
+        "opponent": "Noctiluca v2 (Rung 6, predator-prey-wake-v1)",
+        "gemini": {
+          "winner": "noctiluca",
+          "strength": "clear",
+          "swapStatus": "consistent",
+          "fwd": { "felt_physics": "2", "temporal_arc": "2", "materiality": "2", "visual_poise": "2", "overall": "2", "confidence": "clear" },
+          "rev": { "felt_physics": "1", "temporal_arc": "1", "materiality": "1", "visual_poise": "1", "overall": "1", "confidence": "clear" }
+        },
+        "claude": {
+          "winner": "mobula",
+          "strength": "clear",
+          "swapStatus": "consistent",
+          "fwd": { "felt_physics": "1", "temporal_arc": "1", "materiality": "1", "visual_poise": "1", "overall": "1", "confidence": "clear" },
+          "rev": { "felt_physics": "2", "temporal_arc": "2", "materiality": "2", "visual_poise": "2", "overall": "2", "confidence": "clear" }
+        }
+      }
+    }
+  }
+}
