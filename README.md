@@ -46,6 +46,7 @@ An optional command can produce a first compact draft of a selected arithmetic s
 - [Discovery state](references/discovery-state.md) provides optional reproducible bookkeeping for resumable searches and experiments. Create state with the CLI's `init` command.
 - [Compression promotion](references/compression-promotion.md) defines the three Form Tiers (`tweet`, `micro-law`, `lab-study`), canonical `gzipBytes`, the ban on `maxErr = 0` minification gates, and the iterative mechanism-deletion loop.
 - [Preservation contract](references/preservation-contract.md) defines Grade-0 dynamical/vitality survival and Grade-1 causal control verification.
+- [Compositional laws](references/compositional-laws.md) and [`scripts/check-composition.mjs`](scripts/check-composition.mjs) implement lightweight typed mechanism composition, mutation impact checks, and pre-render pruning (`arXiv:2611.41809v1` adaptation without Lean).
 - [Research roadmap](references/research-roadmap.md) documents active priorities, milestones, and negative-evidence boundaries.
 - [Autonomous discovery prototype](prototypes/autonomous-discovery/README.md) is a separate research runtime. It does not implement the final golf boundary and is not required to use the skill.
 
@@ -80,6 +81,7 @@ node scripts/test-discovery-state.mjs
 node --test scripts/test-png.mjs
 node --test scripts/test-complexity.mjs
 node --test scripts/test-vitality.mjs
+node --test scripts/test-composition.mjs
 node --test experiments/video-judge-qualification-v1/test-score-swap-pair.mjs
 ```
 

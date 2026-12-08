@@ -1,0 +1,969 @@
+{
+  "schema": "tsubuyaki-mechanism-catalog-v1",
+  "inspiredBy": "FormalGen (Marom & Buehler 2026, arXiv:2611.41809v1) — typed objects, compositional morphisms, pre-render constraint pruning, and mechanism-level mutations without interactive theorem-prover overhead.",
+  "tierBudgets": {
+    "tweet": {
+      "maxGzipBytes": 280,
+      "maxDrawMs": 16.6
+    },
+    "micro-law": {
+      "maxGzipBytes": 1800,
+      "maxDrawMs": 16.6
+    },
+    "lab-study": {
+      "maxGzipBytes": 100000,
+      "maxDrawMs": 200
+    }
+  },
+  "objects": {
+    "KirchhoffVortexState": {
+      "description": "Array of regularized Lamb-Oseen point vortices (x, y, gamma, coreDelta2) inside basin disk",
+      "constraints": {
+        "basin": "disk(R=182)",
+        "incompressible": true
+      }
+    },
+    "KirchhoffVelocityField": {
+      "description": "Incompressible velocity + vorticity field (u, v, omega) with circle-theorem image vortices",
+      "constraints": {
+        "basin": "disk(R=182)",
+        "incompressible": true,
+        "zeroWallSlip": true
+      }
+    },
+    "PeriodicSpectralField": {
+      "description": "Periodic 2D spectral velocity / growth field over doubly-periodic torus",
+      "constraints": {
+        "basin": "torus_128",
+        "incompressible": true
+      }
+    },
+    "SwimmerPoses": {
+      "description": "Swimmer body frames, kinematics (x, y, theta, phase), and flexing wave parameters",
+      "constraints": {
+        "basin": "disk(R=182)"
+      }
+    },
+    "ScalarContinuum400": {
+      "description": "400x400 advected scalar pigment / Lagrangian reference map + FTLE shear channel",
+      "constraints": {
+        "resolution": 400,
+        "continuousAdvection": true
+      }
+    },
+    "ScalarContinuum200": {
+      "description": "200x200 coarse scalar field upscaled to 400x400 display",
+      "constraints": {
+        "resolution": 200,
+        "continuousAdvection": true
+      }
+    },
+    "BodyOverlay": {
+      "description": "Organism surface geometry / SDF shader contribution ready for compositing",
+      "constraints": {
+        "resolution": 400
+      }
+    },
+    "RenderBufferConfig": {
+      "description": "P5 runtime canvas, FBO ping-pong, and loop dispatch configuration",
+      "constraints": {
+        "resolution": 400
+      }
+    },
+    "FrameStream400": {
+      "description": "Final 400x400 rendered RGBA frame stream",
+      "constraints": {
+        "resolution": 400
+      }
+    }
+  },
+  "morphisms": [
+    {
+      "id": "suminagashi_passive_vortices",
+      "role": "driver",
+      "rung": "Rung 0",
+      "status": "archived",
+      "gzipBytesEst": 320,
+      "drawMsEst": 0.02,
+      "inputs": [
+        "KirchhoffVelocityField"
+      ],
+      "outputs": [
+        "KirchhoffVortexState"
+      ],
+      "domainConstraints": {
+        "basin": "disk(R=182)"
+      },
+      "requiredInvariants": [
+        "maxDiv < 1e-11",
+        "maxSlip < 1e-14"
+      ],
+      "ablationSwitches": [
+        "COUPLING"
+      ],
+      "qualities": [],
+      "failureModes": [
+        {
+          "code": "NO_LIVING_AGENCY",
+          "severity": "warn",
+          "note": "Passive point vortices without embodied swimmers; defeated 4/4 by Aequorea and 3/3 by humans vs living ecosystems."
+        }
+      ]
+    },
+    {
+      "id": "pelagia_bell_vortex_driver",
+      "role": "driver",
+      "rung": "Rung 1",
+      "status": "archived",
+      "gzipBytesEst": 980,
+      "drawMsEst": 0.8,
+      "inputs": [
+        "KirchhoffVelocityField"
+      ],
+      "outputs": [
+        "KirchhoffVortexState"
+      ],
+      "domainConstraints": {
+        "basin": "disk(R=182)"
+      },
+      "requiredInvariants": [
+        "maxDiv < 1e-11",
+        "maxSlip < 1e-14",
+        "controlZeroDisplacement"
+      ],
+      "ablationSwitches": [
+        "COUPLING"
+      ],
+      "qualities": [
+        "articulatedSilhouette"
+      ],
+      "failureModes": [
+        {
+          "code": "SINGLE_ORGANISM_SOLO_WAKE",
+          "severity": "warn",
+          "note": "No inter-organism wake ecology."
+        }
+      ]
+    },
+    {
+      "id": "nishikigoi_cpg_rft_swimmer",
+      "role": "driver",
+      "rung": "Rung 2",
+      "status": "archived",
+      "gzipBytesEst": 1420,
+      "drawMsEst": 0.6,
+      "inputs": [
+        "KirchhoffVelocityField"
+      ],
+      "outputs": [
+        "KirchhoffVortexState"
+      ],
+      "domainConstraints": {
+        "basin": "disk(R=182)"
+      },
+      "requiredInvariants": [
+        "anisotropicDragRatio == 8.5",
+        "isotropicZeroSwim"
+      ],
+      "ablationSwitches": [
+        "C_PERP_ANISOTROPY"
+      ],
+      "qualities": [
+        "articulatedSilhouette"
+      ],
+      "failureModes": [
+        {
+          "code": "SHALLOW_WAVE_NO_VORTEX_MARBLING",
+          "severity": "warn",
+          "note": "Coupled to linear height wave rather than vorticity marbling."
+        }
+      ]
+    },
+    {
+      "id": "physarum_kirchhoff_tero_network",
+      "role": "driver",
+      "rung": "Rung 3",
+      "status": "archived",
+      "gzipBytesEst": 1850,
+      "drawMsEst": 24,
+      "inputs": [
+        "KirchhoffVelocityField"
+      ],
+      "outputs": [
+        "KirchhoffVortexState"
+      ],
+      "domainConstraints": {
+        "basin": "disk(R=182)"
+      },
+      "requiredInvariants": [
+        "kirchRel < 0.01",
+        "feedbackZeroGini == 0"
+      ],
+      "ablationSwitches": [
+        "FEEDBACK"
+      ],
+      "qualities": [],
+      "failureModes": [
+        {
+          "code": "MESH_FACETING_OVER_BUDGET",
+          "severity": "warn",
+          "note": "Graph solver exceeds micro-law gzip budget."
+        }
+      ]
+    },
+    {
+      "id": "opalia_flow_lenia_fft",
+      "role": "driver",
+      "rung": "Rung 4",
+      "status": "archived",
+      "gzipBytesEst": 1520,
+      "drawMsEst": 22,
+      "inputs": [
+        "PeriodicSpectralField"
+      ],
+      "outputs": [
+        "SwimmerPoses"
+      ],
+      "domainConstraints": {
+        "basin": "torus_128",
+        "periodic": true
+      },
+      "requiredInvariants": [
+        "massConservationErr == 0",
+        "affinityZeroDissolves"
+      ],
+      "ablationSwitches": [
+        "AFFINITY"
+      ],
+      "qualities": [
+        "negativeSpacePreserved"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "aurelia_shared_kirchhoff_medusae",
+      "role": "driver",
+      "rung": "Rung 5",
+      "status": "archived",
+      "gzipBytesEst": 1350,
+      "drawMsEst": 4.2,
+      "inputs": [
+        "KirchhoffVelocityField"
+      ],
+      "outputs": [
+        "KirchhoffVortexState",
+        "SwimmerPoses"
+      ],
+      "domainConstraints": {
+        "basin": "disk(R=182)",
+        "maxVortices": 36
+      },
+      "requiredInvariants": [
+        "maxDiv < 1e-11",
+        "maxSlip < 1e-14",
+        "minPairDist >= 34",
+        "wakeDeflection >= 50"
+      ],
+      "ablationSwitches": [
+        "J",
+        "INTER_WAKE"
+      ],
+      "qualities": [
+        "articulatedSilhouette",
+        "negativeSpacePreserved"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "noctiluca_predator_prey_ecology",
+      "role": "driver",
+      "rung": "Rung 6",
+      "status": "archived",
+      "gzipBytesEst": 1400,
+      "drawMsEst": 8,
+      "inputs": [
+        "KirchhoffVelocityField"
+      ],
+      "outputs": [
+        "KirchhoffVortexState",
+        "SwimmerPoses"
+      ],
+      "domainConstraints": {
+        "basin": "disk(R=182)",
+        "maxVortices": 42
+      },
+      "requiredInvariants": [
+        "maxDiv < 1e-11",
+        "maxSlip < 1e-14",
+        "minPairDist >= 34",
+        "vacuoleRatio >= 10"
+      ],
+      "ablationSwitches": [
+        "J",
+        "SENSORY"
+      ],
+      "qualities": [
+        "articulatedSilhouette",
+        "negativeSpacePreserved"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "noctiluca_d2_distilled_ecology",
+      "role": "driver",
+      "rung": "Rung 7a",
+      "status": "archived",
+      "gzipBytesEst": 844,
+      "drawMsEst": 1.15,
+      "inputs": [
+        "KirchhoffVelocityField"
+      ],
+      "outputs": [
+        "KirchhoffVortexState",
+        "SwimmerPoses"
+      ],
+      "domainConstraints": {
+        "basin": "disk(R=182)",
+        "maxVortices": 24
+      },
+      "requiredInvariants": [
+        "maxDiv < 1e-11",
+        "maxSlip < 1e-14",
+        "vacuoleRatio >= 4"
+      ],
+      "ablationSwitches": [
+        "J",
+        "SENSORY"
+      ],
+      "qualities": [
+        "negativeSpacePreserved"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "aequorea_kirchhoff_pair_driver",
+      "role": "driver",
+      "rung": "Rung 7c",
+      "status": "archived",
+      "gzipBytesEst": 590,
+      "drawMsEst": 0.04,
+      "inputs": [
+        "KirchhoffVelocityField"
+      ],
+      "outputs": [
+        "KirchhoffVortexState",
+        "SwimmerPoses"
+      ],
+      "domainConstraints": {
+        "basin": "disk(R=182)",
+        "maxVortices": 20
+      },
+      "requiredInvariants": [
+        "maxDiv < 1e-11",
+        "maxSlip < 1e-14",
+        "minPairDist >= 34",
+        "combinedPath >= 1400",
+        "meanPeakWakeDiv >= 50",
+        "controlZeroAll"
+      ],
+      "ablationSwitches": [
+        "COUPLING",
+        "INTER_WAKE"
+      ],
+      "qualities": [],
+      "failureModes": []
+    },
+    {
+      "id": "kirchhoff_pulsing_pair_compact",
+      "role": "driver",
+      "rung": "Rung 8",
+      "status": "proposed_r8",
+      "gzipBytesEst": 460,
+      "drawMsEst": 0.05,
+      "inputs": [
+        "KirchhoffVelocityField"
+      ],
+      "outputs": [
+        "KirchhoffVortexState",
+        "SwimmerPoses"
+      ],
+      "domainConstraints": {
+        "basin": "disk(R=182)",
+        "maxVortices": 20
+      },
+      "requiredInvariants": [
+        "maxDiv < 1e-11",
+        "maxSlip < 1e-14",
+        "minPairDist >= 34",
+        "combinedPath >= 1400",
+        "meanPeakWakeDiv >= 50",
+        "controlZeroAll"
+      ],
+      "ablationSwitches": [
+        "COUPLING",
+        "INTER_WAKE"
+      ],
+      "qualities": [
+        "articulatedKinematics"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "kirchhoff_basin_medium",
+      "role": "medium",
+      "rung": "Rung 0-7",
+      "status": "verified",
+      "gzipBytesEst": 140,
+      "drawMsEst": 0.01,
+      "inputs": [
+        "KirchhoffVortexState"
+      ],
+      "outputs": [
+        "KirchhoffVelocityField"
+      ],
+      "domainConstraints": {
+        "basin": "disk(R=182)",
+        "incompressible": true,
+        "zeroWallSlip": true
+      },
+      "requiredInvariants": [
+        "maxDiv < 1e-11",
+        "maxSlip < 1e-14",
+        "maxVortexR < 182"
+      ],
+      "ablationSwitches": [
+        "COUPLING"
+      ],
+      "qualities": [
+        "incompressible",
+        "zeroWallSlip"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "torus_periodic_fft_medium",
+      "role": "medium",
+      "rung": "Rung 4",
+      "status": "archived",
+      "gzipBytesEst": 380,
+      "drawMsEst": 14,
+      "inputs": [
+        "KirchhoffVortexState"
+      ],
+      "outputs": [
+        "PeriodicSpectralField"
+      ],
+      "domainConstraints": {
+        "basin": "torus_128",
+        "periodic": true
+      },
+      "requiredInvariants": [
+        "spectralDiv < 1e-14"
+      ],
+      "ablationSwitches": [
+        "FLUID_COUPLING"
+      ],
+      "qualities": [
+        "incompressible"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "cpu_maccormack_400_advection",
+      "role": "advection",
+      "rung": "Rung 5-6",
+      "status": "archived",
+      "gzipBytesEst": 650,
+      "drawMsEst": 42,
+      "inputs": [
+        "KirchhoffVelocityField"
+      ],
+      "outputs": [
+        "ScalarContinuum400"
+      ],
+      "domainConstraints": {
+        "basin": "disk(R=182)",
+        "resolution": 400,
+        "backend": "canvas2d"
+      },
+      "requiredInvariants": [
+        "controlZeroPigmentDrift"
+      ],
+      "ablationSwitches": [
+        "COUPLING"
+      ],
+      "qualities": [
+        "continuous400pxAdvection",
+        "negativeSpacePreserved"
+      ],
+      "failureModes": [
+        {
+          "code": "CPU_EXCEEDS_60FPS",
+          "severity": "fatal",
+          "note": "400x400 CPU Float32 MacCormack takes ~42-71 ms/frame (> 16.6 ms real-time budget)."
+        }
+      ]
+    },
+    {
+      "id": "cpu_upscaled_200_advection",
+      "role": "advection",
+      "rung": "Rung 7a",
+      "status": "archived",
+      "gzipBytesEst": 360,
+      "drawMsEst": 2,
+      "inputs": [
+        "KirchhoffVelocityField"
+      ],
+      "outputs": [
+        "ScalarContinuum200"
+      ],
+      "domainConstraints": {
+        "basin": "disk(R=182)",
+        "resolution": 200,
+        "backend": "canvas2d"
+      },
+      "requiredInvariants": [
+        "controlZeroPigmentDrift"
+      ],
+      "ablationSwitches": [
+        "J"
+      ],
+      "qualities": [],
+      "failureModes": [
+        {
+          "code": "UPSCALED_200PX_SOFTNESS",
+          "severity": "fatal",
+          "note": "200x200 upscaled silk loses hairline sharpness; lost unanimously to 400x400 Noctiluca v2."
+        }
+      ]
+    },
+    {
+      "id": "nematis_active_nematics_grid",
+      "role": "advection",
+      "rung": "Rung 7b",
+      "status": "archived",
+      "gzipBytesEst": 780,
+      "drawMsEst": 1.2,
+      "inputs": [
+        "KirchhoffVelocityField"
+      ],
+      "outputs": [
+        "ScalarContinuum200"
+      ],
+      "domainConstraints": {
+        "basin": "disk(R=182)",
+        "resolution": 200,
+        "backend": "canvas2d"
+      },
+      "requiredInvariants": [
+        "discreteDiv < 1e-14"
+      ],
+      "ablationSwitches": [
+        "ACTIVE_STRESS"
+      ],
+      "qualities": [],
+      "failureModes": [
+        {
+          "code": "UNIFORM_TURBULENCE_SATURATION",
+          "severity": "fatal",
+          "note": "Globally fills disk with coarse pixel turbulence and destroys negative space; killed in Rung 7b."
+        }
+      ]
+    },
+    {
+      "id": "webgl_refmap_ftle_advection",
+      "role": "advection",
+      "rung": "Rung 7c",
+      "status": "verified",
+      "gzipBytesEst": 410,
+      "drawMsEst": 0.03,
+      "inputs": [
+        "KirchhoffVelocityField",
+        "RenderBufferConfig"
+      ],
+      "outputs": [
+        "ScalarContinuum400"
+      ],
+      "domainConstraints": {
+        "basin": "disk(R=182)",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "controlZeroFieldEvolution"
+      ],
+      "ablationSwitches": [
+        "COUPLING"
+      ],
+      "qualities": [
+        "continuous400pxAdvection",
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "webgl_refmap_compact_advection",
+      "role": "advection",
+      "rung": "Rung 8",
+      "status": "proposed_r8",
+      "gzipBytesEst": 340,
+      "drawMsEst": 0.03,
+      "inputs": [
+        "KirchhoffVelocityField",
+        "RenderBufferConfig"
+      ],
+      "outputs": [
+        "ScalarContinuum400"
+      ],
+      "domainConstraints": {
+        "basin": "disk(R=182)",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "controlZeroFieldEvolution"
+      ],
+      "ablationSwitches": [
+        "COUPLING"
+      ],
+      "qualities": [
+        "continuous400pxAdvection",
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "cpu_canvas2d_silk_display",
+      "role": "display",
+      "rung": "Rung 5-7a",
+      "status": "archived",
+      "gzipBytesEst": 290,
+      "drawMsEst": 16,
+      "inputs": [
+        "ScalarContinuum400",
+        "BodyOverlay"
+      ],
+      "outputs": [
+        "FrameStream400"
+      ],
+      "domainConstraints": {
+        "resolution": 400,
+        "backend": "canvas2d"
+      },
+      "requiredInvariants": [
+        "negativeSpacePreserved"
+      ],
+      "ablationSwitches": [],
+      "qualities": [
+        "negativeSpacePreserved"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "cpu_canvas2d_200_display",
+      "role": "display",
+      "rung": "Rung 7a",
+      "status": "archived",
+      "gzipBytesEst": 180,
+      "drawMsEst": 0.1,
+      "inputs": [
+        "ScalarContinuum200",
+        "BodyOverlay"
+      ],
+      "outputs": [
+        "FrameStream400"
+      ],
+      "domainConstraints": {
+        "resolution": 200,
+        "backend": "canvas2d"
+      },
+      "requiredInvariants": [],
+      "ablationSwitches": [],
+      "qualities": [
+        "negativeSpacePreserved"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "webgl_unbounded_ftle_display",
+      "role": "display",
+      "rung": "Rung 7c",
+      "status": "verified",
+      "gzipBytesEst": 250,
+      "drawMsEst": 0.01,
+      "inputs": [
+        "ScalarContinuum400",
+        "BodyOverlay"
+      ],
+      "outputs": [
+        "FrameStream400"
+      ],
+      "domainConstraints": {
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "strictVitalityPass"
+      ],
+      "ablationSwitches": [],
+      "qualities": [
+        "realtimeGpu"
+      ],
+      "failureModes": [
+        {
+          "code": "LATE_FTLE_RINGING_AND_CROWDING",
+          "severity": "warn",
+          "note": "Unbounded log(FTLE) gradient produces high-frequency late-frame crowding/ringing after 00:08."
+        }
+      ]
+    },
+    {
+      "id": "webgl_damped_obsidian_ftle_display",
+      "role": "display",
+      "rung": "Rung 8",
+      "status": "proposed_r8",
+      "gzipBytesEst": 230,
+      "drawMsEst": 0.02,
+      "inputs": [
+        "ScalarContinuum400",
+        "BodyOverlay"
+      ],
+      "outputs": [
+        "FrameStream400"
+      ],
+      "domainConstraints": {
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "ftleBounded",
+        "negativeSpacePreserved",
+        "strictVitalityPass"
+      ],
+      "ablationSwitches": [],
+      "qualities": [
+        "ftleBounded",
+        "negativeSpacePreserved",
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "cpu_veined_manta_body",
+      "role": "body",
+      "rung": "Rung 5-6",
+      "status": "archived",
+      "gzipBytesEst": 260,
+      "drawMsEst": 2,
+      "inputs": [
+        "SwimmerPoses"
+      ],
+      "outputs": [
+        "BodyOverlay"
+      ],
+      "domainConstraints": {
+        "resolution": 400,
+        "backend": "canvas2d"
+      },
+      "requiredInvariants": [],
+      "ablationSwitches": [],
+      "qualities": [
+        "articulatedSilhouette"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "cpu_solid_bezier_body",
+      "role": "body",
+      "rung": "Rung 7a",
+      "status": "archived",
+      "gzipBytesEst": 135,
+      "drawMsEst": 0.05,
+      "inputs": [
+        "SwimmerPoses"
+      ],
+      "outputs": [
+        "BodyOverlay"
+      ],
+      "domainConstraints": {
+        "resolution": 400,
+        "backend": "canvas2d"
+      },
+      "requiredInvariants": [],
+      "ablationSwitches": [],
+      "qualities": [],
+      "failureModes": [
+        {
+          "code": "SOLID_VECTOR_BODY_SIMPLIFICATION",
+          "severity": "warn",
+          "note": "Lacks translucent glass rim and internal fin/bell articulation."
+        }
+      ]
+    },
+    {
+      "id": "webgl_rigid_teardrop_sdf",
+      "role": "body",
+      "rung": "Rung 7c",
+      "status": "archived",
+      "gzipBytesEst": 210,
+      "drawMsEst": 0.01,
+      "inputs": [
+        "SwimmerPoses"
+      ],
+      "outputs": [
+        "BodyOverlay"
+      ],
+      "domainConstraints": {
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [],
+      "ablationSwitches": [],
+      "qualities": [],
+      "failureModes": [
+        {
+          "code": "RIGID_TEARDROP_LOSES_TO_ARTICULATED",
+          "severity": "fatal",
+          "note": "36-px teardrop outline SDF lost 3/3 to flexing silhouettes on both Gemini and blind human face-off (F01, F03)."
+        }
+      ]
+    },
+    {
+      "id": "webgl_flexing_winged_or_medusa_sdf",
+      "role": "body",
+      "rung": "Rung 8",
+      "status": "proposed_r8",
+      "gzipBytesEst": 420,
+      "drawMsEst": 0.06,
+      "inputs": [
+        "SwimmerPoses"
+      ],
+      "outputs": [
+        "BodyOverlay"
+      ],
+      "domainConstraints": {
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "articulatedSilhouette",
+        "strictVitalityPass"
+      ],
+      "ablationSwitches": [],
+      "qualities": [
+        "articulatedSilhouette",
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "shell_canvas2d_p5",
+      "role": "shell",
+      "rung": "Rung 0-7a",
+      "status": "archived",
+      "gzipBytesEst": 140,
+      "drawMsEst": 0.1,
+      "inputs": [],
+      "outputs": [
+        "RenderBufferConfig"
+      ],
+      "domainConstraints": {
+        "resolution": 400,
+        "backend": "canvas2d"
+      },
+      "requiredInvariants": [
+        "fps == 60"
+      ],
+      "ablationSwitches": [],
+      "qualities": [],
+      "failureModes": []
+    },
+    {
+      "id": "shell_webgl_p5_scaffolding",
+      "role": "shell",
+      "rung": "Rung 7c-8",
+      "status": "verified",
+      "gzipBytesEst": 190,
+      "drawMsEst": 0.01,
+      "inputs": [],
+      "outputs": [
+        "RenderBufferConfig"
+      ],
+      "domainConstraints": {
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "fps == 60",
+        "webglFloatOrHalfFloat"
+      ],
+      "ablationSwitches": [],
+      "qualities": [
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    }
+  ],
+  "presets": {
+    "aequorea_v2": {
+      "title": "Aequorea v2 (Rung 7c)",
+      "targetTier": "micro-law",
+      "morphisms": [
+        "aequorea_kirchhoff_pair_driver",
+        "kirchhoff_basin_medium",
+        "webgl_refmap_ftle_advection",
+        "webgl_unbounded_ftle_display",
+        "webgl_rigid_teardrop_sdf",
+        "shell_webgl_p5_scaffolding"
+      ]
+    },
+    "noctiluca_v2": {
+      "title": "Noctiluca v2 (Rung 6 champion)",
+      "targetTier": "lab-study",
+      "morphisms": [
+        "noctiluca_predator_prey_ecology",
+        "kirchhoff_basin_medium",
+        "cpu_maccormack_400_advection",
+        "cpu_canvas2d_silk_display",
+        "cpu_veined_manta_body",
+        "shell_canvas2d_p5"
+      ]
+    },
+    "noctiluca_d2": {
+      "title": "Noctiluca d2 (Rung 7a distillation)",
+      "targetTier": "micro-law",
+      "morphisms": [
+        "noctiluca_d2_distilled_ecology",
+        "kirchhoff_basin_medium",
+        "cpu_upscaled_200_advection",
+        "cpu_canvas2d_200_display",
+        "cpu_solid_bezier_body",
+        "shell_canvas2d_p5"
+      ]
+    },
+    "invalid_torus_to_disk": {
+      "title": "Invalid cross-domain splice (Flow-Lenia torus into Kirchhoff disk)",
+      "targetTier": "micro-law",
+      "morphisms": [
+        "opalia_flow_lenia_fft",
+        "kirchhoff_basin_medium",
+        "webgl_refmap_compact_advection",
+        "webgl_damped_obsidian_ftle_display",
+        "webgl_flexing_winged_or_medusa_sdf",
+        "shell_webgl_p5_scaffolding"
+      ]
+    },
+    "rung8_candidate": {
+      "title": "Rung 8 Candidate (Flexing Silhouette WebGL micro-law)",
+      "targetTier": "micro-law",
+      "morphisms": [
+        "kirchhoff_pulsing_pair_compact",
+        "kirchhoff_basin_medium",
+        "webgl_refmap_compact_advection",
+        "webgl_damped_obsidian_ftle_display",
+        "webgl_flexing_winged_or_medusa_sdf",
+        "shell_webgl_p5_scaffolding"
+      ]
+    }
+  }
+}

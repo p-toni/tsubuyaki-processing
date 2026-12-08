@@ -77,6 +77,7 @@ Use diagnostics only for claims they can test:
 
 | Claim | Tool |
 | --- | --- |
+| Compositional compatibility, gzip/ms budget pruning, and mutation impact | `scripts/check-composition.mjs` |
 | Structural complexity, Form Tier, and minification detection | `scripts/check-complexity.mjs` |
 | Temporal vitality, stalling, looping, and white-noise collapse | `scripts/check-vitality.mjs` |
 | Density and framing | `scripts/check-visual.mjs` |
