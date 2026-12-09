@@ -1,0 +1,1 @@
+w=400;for(p=[],i=160;i--;)p[i]=[i*9%w,i*i%w,i%2?9:-9];draw=_=>{background(245,238,224,++i?28:createCanvas(w,w));p.map(q=>{[x,y,g]=q;u=.5-x/w;v=.5-y/w;for([a,b,h]of p)h/=(a-=x)*a+(b-=y)*b+49,u+=h*b,v-=h*a;stroke(99-g*9,9,9);line(q[0]+=u,q[1]+=v,x-5*u,y-5*v)})}//#つぶやきProcessing

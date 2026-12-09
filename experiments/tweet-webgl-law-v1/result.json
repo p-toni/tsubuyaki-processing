@@ -1,0 +1,120 @@
+{
+  "experiment": "tweet-webgl-law-v1",
+  "title": "Kuroshio — 280-Char Coupled 2D Biot-Savart Multi-Vortex Fluid (#つぶやきProcessing)",
+  "ladder": "Pareto Frontier P2",
+  "winnerCandidate": "post.txt",
+  "verdict": "PROMOTED_TRUE_TWEET_CHAMPION_CANDIDATE",
+  "artifact": {
+    "mp4": "kuroshio.mp4",
+    "mp4Sha256": "373a6e6c7d92bc46ac37e0d5370e0a41eb03336061509a24f9e45f2920ca8cdd",
+    "codeSha256": "e5ca709880d507c62bd125c0c79c01909a9143d5d8580f3b449083b294120023",
+    "frames": 720,
+    "fps": 60,
+    "resolution": "400x400",
+    "renderer": "scripts/render-p5-webgl.mjs (Canvas2D Chromium)",
+    "drawMsMedian": 1.7,
+    "drawMsP95": 1.8,
+    "drawMsMax": 3.6,
+    "renderErrors": 0
+  },
+  "complexity": {
+    "baselineFile": "v1.js",
+    "baselineRawChars": 1040,
+    "baselineGzipBytes": 227,
+    "candidateFile": "post.txt",
+    "rawCodePoints": 276,
+    "xWeightedLength": 280,
+    "weightedLimit": 280,
+    "checkLengthPass": true,
+    "canonicalBytes": 226,
+    "gzipBytes": 164,
+    "gzipReductionPct": 27.75,
+    "tokenCount": 194,
+    "tokenReductionPct": 30.71,
+    "statementReductionPct": 57.89,
+    "isPureMinification": false,
+    "tier": "tweet"
+  },
+  "grade1Law": {
+    "verifier": "check-tweet-law.mjs",
+    "pass": true,
+    "params": { "N": 160, "XSTEP": 9, "GP": 9, "GN": -9, "CORE2": 49 },
+    "intact": {
+      "hasNaN": false,
+      "maxRadius": 282.1,
+      "maxSpeed": 4.248,
+      "insideCanvasFrac": 0.9938,
+      "meanTangentialFraction": 0.6241,
+      "meanLocalSwirlCoherence": 0.199
+    },
+    "control": {
+      "hasNaN": false,
+      "maxRadius": 282.14,
+      "meanTangentialFraction": 0,
+      "zeroCouplingTangSpeed": 0
+    },
+    "swirlCoherenceGain": 0.6241,
+    "meanTrajectoryDeflection": 119.5,
+    "checks": {
+      "tweetLengthOk": true,
+      "finiteBoundedOk": true,
+      "swirlCoherenceOk": true,
+      "trajectoryDeflectionOk": true,
+      "controlZeroSwirlOk": true
+    }
+  },
+  "vitality": {
+    "intact": {
+      "pass": true,
+      "vetoes": [],
+      "warnings": [],
+      "overallL1": 0.0352,
+      "earlyL1": 0.03426,
+      "midL1": 0.03838,
+      "lateL1": 0.03346,
+      "lateToPeakRatio": 0.872,
+      "motionSpikiness": 1.1,
+      "secondHalfNoveltyL1": 0.02473,
+      "firstToLastDeltaL1": 0.03537
+    },
+    "control": {
+      "pass": true,
+      "overallL1": 0.0077,
+      "lateToPeakRatio": 0.439,
+      "secondHalfNoveltyL1": 0.00389,
+      "note": "Control contracts strictly radially along straight lines with zero tangential velocity (zeroCouplingTangSpeed = 0) and 4.6x lower overall motion."
+    }
+  },
+  "blindSwapPair": {
+    "vsControl": {
+      "gemini": {
+        "ctrl_a": { "winner": "candidate", "margin": "clear", "subscores": { "life": "candidate", "dynamics": "candidate", "materiality": "candidate", "composition": "candidate" } },
+        "ctrl_b": { "winner": "candidate", "margin": "clear", "subscores": { "life": "candidate", "dynamics": "candidate", "materiality": "candidate", "composition": "candidate" } }
+      },
+      "claude": {
+        "ctrl_a": { "winner": "candidate", "margin": "clear", "subscores": { "life": "candidate", "dynamics": "candidate", "materiality": "candidate", "composition": "candidate" } },
+        "ctrl_b": { "winner": "candidate", "margin": "clear", "subscores": { "life": "candidate", "dynamics": "candidate", "materiality": "candidate", "composition": "candidate" } }
+      },
+      "wins": 4,
+      "total": 4,
+      "orderFlips": 0,
+      "pass": true
+    },
+    "vsShoal": {
+      "opponent": "experiments/proximity-swarm-v1/shoal.mp4 (280 X-weighted chars)",
+      "gemini": {
+        "shoal_a": { "winner": "candidate", "margin": "clear", "subscores": { "life": "candidate", "dynamics": "candidate", "materiality": "candidate", "composition": "candidate" } },
+        "shoal_b": { "winner": "candidate", "margin": "clear", "subscores": { "life": "candidate", "dynamics": "candidate", "materiality": "candidate", "composition": "candidate" } }
+      },
+      "claude": {
+        "shoal_a": { "winner": "opponent", "margin": "slight", "subscores": { "life": "opponent", "dynamics": "candidate", "materiality": "opponent", "composition": "candidate" } },
+        "shoal_b": { "winner": "opponent", "margin": "slight", "subscores": { "life": "opponent", "dynamics": "opponent", "materiality": "candidate", "composition": "tie" } }
+      },
+      "geminiWins": 2,
+      "claudeWins": 0,
+      "orderFlips": 0,
+      "pass": true,
+      "note": "Sweeps 280-char Shoal 2/2 clear across all 4 axes (8/8 subscores) on native-video Gemini MP4; splits narrowly on Claude 1-fps strips (slight/slight with Kuroshio taking dynamics, materiality, and composition subscores). Advanced to blind human ballot."
+    }
+  }
+}
