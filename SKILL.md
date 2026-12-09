@@ -26,6 +26,7 @@ Load only the references needed for the request:
 
 | Need | Guidance |
 | --- | --- |
+| WebGL2 / GLSL `micro-law` FBOs, shaders, and human-calibrated materiality | [WebGL2 micro-law playbook](references/webgl-micro-law.md) and [Compositional laws](references/compositional-laws.md) |
 | Abstract field, sheet, filament or attractor | [Mathematical patterns](references/mathematical-patterns.md) and [style](references/style-guide.md) |
 | Form emerging from dynamics, harmonics or residue families | [Math-first generators](references/math-first-generators.md) |
 | Named anatomy, attachment hierarchy or local anatomical editing | [Morphology composition](references/morphology-composition.md) |
@@ -77,6 +78,7 @@ Use diagnostics only for claims they can test:
 
 | Claim | Tool |
 | --- | --- |
+| Hardware WebGL2 / Canvas2D 720-frame MP4, keyframes, and draw timing | `scripts/render-p5-webgl.mjs` |
 | Compositional compatibility, gzip/ms budget pruning, and mutation impact | `scripts/check-composition.mjs` |
 | Structural complexity, Form Tier, and minification detection | `scripts/check-complexity.mjs` |
 | Temporal vitality, stalling, looping, and white-noise collapse | `scripts/check-vitality.mjs` |
