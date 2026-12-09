@@ -12,6 +12,7 @@
 - **Grade-1 Verifier (`check-wave-law.mjs`):** 9/9 pass — exact CFL stability (`C2 = 0.36 <= 0.45`), finite bounded wave amplitudes (`maxAbsH = 0.6267`, `hasNaN = false`), true free dissipation (`freeDecayRatio = 0.3801 < 0.5`), sustained wave energy (`meanWaveEnergy = 96.1325`) & wave-propelled walker travel (`meanWalkerPath = 534.09 px`), one-way reciprocity proof (`WAVE_FORCE = 0` gives `0.00 px` walker path with `136.40` wave energy), and exact `0` wave energy & `0` walker displacement under `COUPLING = 0`.
 - **Vitality (`check-vitality.mjs --strict`):** `pass: true`, `0` vetoes, `0` warnings (`earlyL1 = 0.03168 → midL1 = 0.08615 → lateL1 = 0.09927`, `lateToPeakRatio = 1.0`, `secondHalfNoveltyL1 = 0.05949`, `varianceRetention4xTo1x = 0.937`); `COUPLING = 0` control flags `TIGHT_LOOP_OR_PLATEAU` (`overallL1 = 0.00056`, `secondHalfNoveltyL1 = 0.00033`).
 - **Blind Dual-Family Swap-Pair (`selection.md`):** After honestly killing `v2.js` (`0–4` clear/clear loss vs `Suminagashi`), Retry #1 (`v3.js`) swept `COUPLING = 0` control **4/4 clear** (`0` flips) and earned a **`1–1` tie on native-video Gemini against `Suminagashi`** (including a `clear` win in `sumi_a` across `life`, `dynamics`, and `materiality`, and `2/2` unanimous `life` wins on Gemini).
+- **Sealed Blind Human Face-Off ([`next-ladder-ballot.json`](../rung9-ecology-webgl-v1/next-ladder-ballot.json), `N02`):** **`Caustica` beat `Suminagashi` (`clear`, B > A)**.
 
 ## Files
 

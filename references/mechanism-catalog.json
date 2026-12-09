@@ -1562,7 +1562,8 @@
         "gzipBytes": 1799,
         "combinedJsGlslTokens": 2833,
         "drawMsMedian": 0.4,
-        "verdict": "MICRO_LAW_CHAMPION_BOUNDARY_REACHED_VS_LAB_STUDY",
+        "verdict": "HUMAN_BLIND_CHAMPION_SWEEP_3_OF_3_DETHRONES_NOCTILUCA",
+        "humanBlindBallot": "3/3 clear vs Noctiluca v2 (N01), Aurelia (N05), Aequorea (N06)",
         "mp4Sha256": "3b8f527ee1a1cf225a327f51020054d1e93311df8212968d175052800580a6fe"
       },
       "morphisms": [
@@ -1584,6 +1585,7 @@
         "combinedJsGlslTokens": 1426,
         "drawMsMedian": 0.1,
         "verdict": "PASS_CROSS_DOMAIN_MICRO_LAW",
+        "humanBlindBallot": "1/1 clear vs Suminagashi (N03)",
         "mp4Sha256": "0a213c6316254d8c5fb9ee835819dc0ca88dd47ec74d2091d152bb3a35c1b603"
       },
       "morphisms": [
@@ -1605,6 +1607,7 @@
         "combinedJsGlslTokens": 2246,
         "drawMsMedian": 0.1,
         "verdict": "PASS_CROSS_DOMAIN_MICRO_LAW_AFTER_RETRY_1",
+        "humanBlindBallot": "1/1 clear vs Suminagashi (N04)",
         "mp4Sha256": "ec87b2de41e0ccedc3947516c1913623897a8c4c108537ed7be7a4445183c4ec"
       },
       "morphisms": [
@@ -1626,6 +1629,7 @@
         "combinedJsGlslTokens": 2570,
         "drawMsMedian": 0.1,
         "verdict": "PASS_CROSS_DOMAIN_MICRO_LAW_AFTER_RETRY_1",
+        "humanBlindBallot": "1/1 clear vs Suminagashi (N02)",
         "mp4Sha256": "78dffe9c20cb2a2ee1f8d2178e4b85e53db92fae896e6a2946e1d9e82c57a0c1"
       },
       "morphisms": [
@@ -1640,6 +1644,6 @@
   },
   "calibrationPolicy": {
     "engineeringGates": "Hard pass/fail checks cover domain/basin/backend compatibility, micro-law gzip (<= 1800 B) and 60fps runtime (<= 16.6 ms), and numeric Grade-1 conservation/ablation invariants.",
-    "humanAestheticCalibration": "Blind human ballots (F01-F03, M01-M03) override AI-only stylistic preferences. M02 (Aequorea > Mobula despite a 4/4 AI sweep) exposed monochrome blue dark-glow bias in AI judges; dual-tone warm/cool mineral marbling, soft feathered silhouettes, and multi-scale ecological depth are human-verified targets."
+    "humanAestheticCalibration": "Blind human ballots (F01-F03, M01-M03, N01-N06) override AI-only stylistic preferences. M02 (Aequorea > Mobula despite a 4/4 AI sweep) exposed monochrome blue dark-glow bias in AI judges; calibrating Rung 9 and Ladder B Worlds 1-3 to dual-tone mineral materiality, soft feathered silhouettes, 3D specular optical craft, and multi-scale ecological depth produced a 6/6 clear blind human sweep (Glaucus > Noctiluca v2 / Aurelia / Aequorea; Lichena / Chiralis / Caustica > Suminagashi)."
   }
 }

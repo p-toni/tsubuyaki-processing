@@ -12,6 +12,7 @@
 - **Grade-1 Verifier (`check-chiral-law.mjs`):** 7/7 pass — exact internal force antisymmetry (`maxForceSum = 6.73e-15 < 1e-12`), steric non-overlap (`minPairDist = 8.99 >= 3.5`), emergent chain alignment gain **`+0.508`** (`0.6961` vs `0.1881`), chiral swirl order `0.7346`, pairwise trajectory divergence `139.26 px`, and exact `0` internal force & torque perturbation under `COUPLING = 0`.
 - **Vitality (`check-vitality.mjs --strict`):** `pass: true`, `0` vetoes, `0` warnings (`lateToPeakRatio = 1.0`, `secondHalfNoveltyL1 = 0.05901`, `varianceRetention4xTo1x = 0.881`); `COUPLING = 0` uncoupled control triggers `TIGHT_LOOP_OR_PLATEAU` (`secondHalfNoveltyL1 = 0.00193`).
 - **Blind Dual-Family Swap-Pair (`selection.md`):** After honestly killing `v2.js` (`0–4` clear/clear loss vs `Suminagashi`), Retry #1 (`v3.js`) swept `COUPLING = 0` control **4/4 clear** (`0` flips) and broke unanimous clear/clear loss against `Suminagashi` (Claude `sumi_b` `slight`).
+- **Sealed Blind Human Face-Off ([`next-ladder-ballot.json`](../rung9-ecology-webgl-v1/next-ladder-ballot.json), `N04`):** **`Chiralis` beat `Suminagashi` (`clear`, A > B)**.
 
 ## Files
 

@@ -98,6 +98,14 @@
         "claudeStrip": "suminagashi 2/2 clear",
         "outcome": "PASS_GEMINI_1_1_TIE_NON_UNANIMOUS"
       }
+    },
+    "humanBlindBallot": {
+      "pairId": "N02",
+      "manifestSha256": "84d15c193616e316c7f246207381d1b0aa6d134366858e3201f136811bac8170",
+      "winner": "caustica",
+      "opponent": "suminagashi",
+      "side": "B",
+      "margin": "clear"
     }
   }
 }

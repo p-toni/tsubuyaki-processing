@@ -1,0 +1,37 @@
+{
+  "schema": "next-ladder-ballot-v1",
+  "submittedAt": "2026-12-09T14:59:41.800Z",
+  "manifestSha256": "84d15c193616e316c7f246207381d1b0aa6d134366858e3201f136811bac8170",
+  "picks": {
+    "N01": {
+      "choice": "B",
+      "margin": "clear",
+      "note": ""
+    },
+    "N02": {
+      "choice": "B",
+      "margin": "clear",
+      "note": ""
+    },
+    "N03": {
+      "choice": "A",
+      "margin": "clear",
+      "note": ""
+    },
+    "N04": {
+      "choice": "A",
+      "margin": "clear",
+      "note": ""
+    },
+    "N05": {
+      "choice": "B",
+      "margin": "clear",
+      "note": ""
+    },
+    "N06": {
+      "choice": "A",
+      "margin": "clear",
+      "note": ""
+    }
+  }
+}

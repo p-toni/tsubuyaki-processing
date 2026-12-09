@@ -86,6 +86,14 @@
     "v3_promoted": {
       "vs_control": { "geminiMp4": "v3 2/2 clear", "claudeStrip": "v3 2/2 clear", "flips": 0, "outcome": "WIN_4_0_CLEAR" },
       "vs_suminagashi": { "geminiMp4": "suminagashi 2/2 clear", "claudeStrip": "suminagashi 1 clear / 1 slight", "flips": 0, "outcome": "PASS_NON_UNANIMOUS_CLEAR_LOSS" }
+    },
+    "humanBlindBallot": {
+      "pairId": "N04",
+      "manifestSha256": "84d15c193616e316c7f246207381d1b0aa6d134366858e3201f136811bac8170",
+      "winner": "chiralis",
+      "opponent": "suminagashi",
+      "side": "A",
+      "margin": "clear"
     }
   }
 }

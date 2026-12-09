@@ -6,7 +6,8 @@
   "winner": "v2.js",
   "artifact": "glaucus.mp4",
   "mp4Sha256": "3b8f527ee1a1cf225a327f51020054d1e93311df8212968d175052800580a6fe",
-  "verdict": "MICRO_LAW_CHAMPION_BOUNDARY_REACHED_VS_LAB_STUDY",
+  "verdict": "HUMAN_BLIND_CHAMPION_SWEEP_3_OF_3_DETHRONES_NOCTILUCA",
+  "aiStageVerdict": "MICRO_LAW_CHAMPION_BOUNDARY_REACHED_VS_LAB_STUDY",
   "tier": "micro-law",
   "complexity": {
     "rawCodePoints": 5873,
@@ -102,6 +103,15 @@
       "vs_aequorea": { "gemini": "v2 2/2 clear", "claude": "aequorea 2/2 slight", "flips": 0, "outcome": "SPLIT_GEMINI_CLEAR_WIN" },
       "vs_aurelia": { "gemini": "v2 2/2 clear", "claude": "aurelia 2/2 slight", "flips": 0, "outcome": "SPLIT_GEMINI_CLEAR_WIN" },
       "vs_noctiluca_v2": { "gemini": "noctiluca 2/2 clear", "claude": "1-1 slight tie", "flips": 0, "outcome": "BOUNDARY_REACHED_VS_LAB_STUDY" }
+    },
+    "humanBlindBallot": {
+      "manifestFile": "next-ladder-manifest.json",
+      "manifestSha256": "84d15c193616e316c7f246207381d1b0aa6d134366858e3201f136811bac8170",
+      "ballotFile": "next-ladder-ballot.json",
+      "ladderAScore": "3/3 clear",
+      "N01_vs_noctiluca_v2": { "winner": "glaucus", "side": "B", "margin": "clear" },
+      "N05_vs_aurelia": { "winner": "glaucus", "side": "B", "margin": "clear" },
+      "N06_vs_aequorea": { "winner": "glaucus", "side": "A", "margin": "clear" }
     }
   }
 }

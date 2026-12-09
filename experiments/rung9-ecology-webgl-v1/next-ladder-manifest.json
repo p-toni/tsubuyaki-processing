@@ -1,0 +1,58 @@
+{
+  "schema": "next-ladder-sealed-manifest-v1",
+  "createdAt": "2026-12-09T14:50:24.669Z",
+  "sourceSha256": {
+    "glaucus": "3b8f527ee1a1cf225a327f51020054d1e93311df8212968d175052800580a6fe",
+    "noctiluca": "446b0a8fbed1f8ae2f480457416959979168fd2c73ca22721911f554d66cdd3d",
+    "aequorea": "2a91b726023982bcde4f408ede06af935703d96fc279f9cb3027562545490ccc",
+    "aurelia": "1d58d3ffc573f5db2db15c7e19686b62390b1dd9e35b233874d6aec9b78c7bec",
+    "lichena": "0a213c6316254d8c5fb9ee835819dc0ca88dd47ec74d2091d152bb3a35c1b603",
+    "chiralis": "ec87b2de41e0ccedc3947516c1913623897a8c4c108537ed7be7a4445183c4ec",
+    "caustica": "78dffe9c20cb2a2ee1f8d2178e4b85e53db92fae896e6a2946e1d9e82c57a0c1",
+    "suminagashi": "6208f9a4315246163896e838c10eb49d43990cd70d704e750a01c948aaf04eab"
+  },
+  "pairs": [
+    {
+      "id": "N01",
+      "block": "ladder_a",
+      "matchupKey": "glaucus_vs_noctiluca",
+      "A": "noctiluca",
+      "B": "glaucus"
+    },
+    {
+      "id": "N02",
+      "block": "ladder_b",
+      "matchupKey": "caustica_vs_suminagashi",
+      "A": "suminagashi",
+      "B": "caustica"
+    },
+    {
+      "id": "N03",
+      "block": "ladder_b",
+      "matchupKey": "lichena_vs_suminagashi",
+      "A": "lichena",
+      "B": "suminagashi"
+    },
+    {
+      "id": "N04",
+      "block": "ladder_b",
+      "matchupKey": "chiralis_vs_suminagashi",
+      "A": "chiralis",
+      "B": "suminagashi"
+    },
+    {
+      "id": "N05",
+      "block": "ladder_a",
+      "matchupKey": "glaucus_vs_aurelia",
+      "A": "aurelia",
+      "B": "glaucus"
+    },
+    {
+      "id": "N06",
+      "block": "ladder_a",
+      "matchupKey": "glaucus_vs_aequorea",
+      "A": "glaucus",
+      "B": "aequorea"
+    }
+  ]
+}

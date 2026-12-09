@@ -15,7 +15,8 @@
   - Swept `COUPLING = 0` control **4/4 clear** (`0` flips).
   - Beat **`Aequorea`** (`1,797 B`) **2/2 clear** on native-video Gemini (`0` flips; Claude strips 0/2 slight).
   - Beat **`Aurelia`** (`1,355 B`) **2/2 clear** on native-video Gemini (`0` flips; Claude strips 0/2 slight).
-  - Tied **`Noctiluca v2`** (`2,175 B` lab-study) **1–1** on Claude strips and lost **0/2 clear** on native-video Gemini after 3 honest iterations (`v1 -> v2 -> v3`) → archived with honest **`MICRO_LAW_CHAMPION / BOUNDARY_REACHED_VS_LAB_STUDY`** verdict pending blind human ballot.
+  - Tied **`Noctiluca v2`** (`2,175 B` lab-study) **1–1** on Claude strips and lost **0/2 clear** on native-video Gemini after 3 honest iterations (`v1 -> v2 -> v3`) → archived AI-stage as `BOUNDARY_REACHED_VS_LAB_STUDY`.
+- **Sealed Blind Human Face-Off (`N01–N06`, [`next-ladder-ballot.json`](next-ladder-ballot.json), SHA-256 verified `OK`):** **`Glaucus` swept Ladder A `3/3` (`clear` on all three)** — defeating **`Noctiluca v2` (`N01`: B > A)**, **`Aurelia` (`N05`: B > A)**, and **`Aequorea` (`N06`: A > B)** blindly to become the **first `<= 1,800 B` WebGL2 `micro-law` (`0.4 ms`) to dethrone `Noctiluca v2` (`lab-study`) as overall human-validated champion**.
 
 ## Files
 
@@ -25,5 +26,6 @@
 - [check-rung9-law.mjs](check-rung9-law.mjs) — Grade-1 incompressible circle-theorem, wake-deflection, sensory-vacuole, and `COUPLING = 0` ablation verifier.
 - [selection.md](selection.md) — Complete Stage 1 and Stage 2 blind evaluation log.
 - [result.json](result.json) — Structured metrics and SHA-256 hashes.
+- [next-ladder-manifest.json](next-ladder-manifest.json), [next-ladder-manifest.json.sha256](next-ladder-manifest.json.sha256), [next-ladder-ballot.json](next-ladder-ballot.json) — SHA-256-sealed 6-pair blind human ballot (`N01–N06`) and unsealed results.
 - [glaucus.mp4](glaucus.mp4) — 720-frame hardware WebGL2 render.
 - [comparison.jpg](comparison.jpg) — 4×5 multi-rung keyframe comparison sheet.

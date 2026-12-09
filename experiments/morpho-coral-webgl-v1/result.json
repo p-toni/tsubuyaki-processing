@@ -78,6 +78,14 @@
       "claudeStrip": "1-1 slight tie (Lichena won sumi_b)",
       "flips": 0,
       "outcome": "PASS_NON_UNANIMOUS_LOSS"
+    },
+    "humanBlindBallot": {
+      "pairId": "N03",
+      "manifestSha256": "84d15c193616e316c7f246207381d1b0aa6d134366858e3201f136811bac8170",
+      "winner": "lichena",
+      "opponent": "suminagashi",
+      "side": "A",
+      "margin": "clear"
     }
   }
 }

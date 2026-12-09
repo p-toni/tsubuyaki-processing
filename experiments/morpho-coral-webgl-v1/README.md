@@ -12,6 +12,7 @@
 - **Grade-1 Verifier (`check-morpho-law.mjs`):** 8/8 pass — monotone 9-point anisotropic stencil (`maxLambda = 0.22848 <= 0.25`), strict `[0, 1]` bounds, `45.37×` area expansion (`1.14% → 51.72%`, preserving ~48% dark volcanic negative space), crisp ridge gradient `meanGradV = 0.0348`, and `controlMaxDelta = 0` under `COUPLING = 0`.
 - **Vitality (`check-vitality.mjs --strict`):** `pass: true`, `0` vetoes, `0` warnings (`lateToPeakRatio = 0.912`, `secondHalfNoveltyL1 = 0.07863`, `varianceRetention4xTo1x = 0.913`); `COUPLING = 0` control fails with `DEAD_STATIC`.
 - **Blind Dual-Family Swap-Pair (`selection.md`):** Swept `COUPLING = 0` control **4/4 clear** (`0` flips); **tied `Suminagashi` 1–1 on Claude strips** and **won `materiality` 2/2 on Gemini** (Suminagashi 2/2 clear overall) — passes all Ladder B gates.
+- **Sealed Blind Human Face-Off ([`next-ladder-ballot.json`](../rung9-ecology-webgl-v1/next-ladder-ballot.json), `N03`):** **`Lichena` beat `Suminagashi` (`clear`, A > B)**.
 
 ## Files
 
