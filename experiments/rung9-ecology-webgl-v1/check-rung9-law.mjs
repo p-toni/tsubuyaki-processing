@@ -15,8 +15,8 @@ import path from 'node:path';
 import vm from 'node:vm';
 
 const targetArg = process.argv[2] || 'v2.js';
-const SKETCH_PATH = path.isAbsolute(targetArg)
-  ? targetArg
+const SKETCH_PATH = fs.existsSync(targetArg)
+  ? path.resolve(targetArg)
   : path.resolve(path.dirname(new URL(import.meta.url).pathname), targetArg);
 
 function runSim({ COUPLING = 1, INTER_WAKE = 1, SENSORY = 1 } = {}) {

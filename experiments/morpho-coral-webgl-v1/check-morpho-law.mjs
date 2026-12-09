@@ -6,7 +6,7 @@ import vm from 'node:vm';
 
 const dir = path.dirname(new URL(import.meta.url).pathname);
 const sketchName = process.argv[2] || 'v2.js';
-const sketchPath = path.resolve(dir, sketchName);
+const sketchPath = fs.existsSync(sketchName) ? path.resolve(sketchName) : path.resolve(dir, sketchName);
 const src = fs.readFileSync(sketchPath, 'utf8');
 
 function extractParams(source) {

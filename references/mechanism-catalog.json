@@ -955,7 +955,7 @@
       "id": "rung9_kirchhoff_ecology_driver",
       "role": "driver",
       "rung": "Rung 9",
-      "status": "proposed_r9",
+      "status": "verified_r9",
       "gzipBytesEst": 550,
       "drawMsEst": 0.25,
       "inputs": [
@@ -994,7 +994,7 @@
       "id": "webgl_dualtone_obsidian_refmap_display",
       "role": "display",
       "rung": "Rung 9",
-      "status": "proposed_r9",
+      "status": "verified_r9",
       "gzipBytesEst": 240,
       "drawMsEst": 0.03,
       "inputs": [
@@ -1027,7 +1027,7 @@
       "id": "webgl_soft_feathered_manta_sdf",
       "role": "body",
       "rung": "Rung 9",
-      "status": "proposed_r9",
+      "status": "verified_r9",
       "gzipBytesEst": 330,
       "drawMsEst": 0.06,
       "inputs": [
@@ -1056,7 +1056,7 @@
       "id": "morpho_anisotropic_rd_driver",
       "role": "driver",
       "rung": "World 1",
-      "status": "proposed_w1",
+      "status": "verified_w1",
       "gzipBytesEst": 360,
       "drawMsEst": 0.05,
       "inputs": [
@@ -1085,7 +1085,7 @@
       "id": "morpho_rd_medium",
       "role": "medium",
       "rung": "World 1",
-      "status": "proposed_w1",
+      "status": "verified_w1",
       "gzipBytesEst": 220,
       "drawMsEst": 0.05,
       "inputs": [
@@ -1113,7 +1113,7 @@
       "id": "webgl_morpho_rd_advection",
       "role": "advection",
       "rung": "World 1",
-      "status": "proposed_w1",
+      "status": "verified_w1",
       "gzipBytesEst": 380,
       "drawMsEst": 0.2,
       "inputs": [
@@ -1144,7 +1144,7 @@
       "id": "webgl_morpho_coral_display",
       "role": "display",
       "rung": "World 1",
-      "status": "proposed_w1",
+      "status": "verified_w1",
       "gzipBytesEst": 310,
       "drawMsEst": 0.04,
       "inputs": [
@@ -1174,7 +1174,7 @@
       "id": "webgl_morpho_growth_relief_body",
       "role": "body",
       "rung": "World 1",
-      "status": "proposed_w1",
+      "status": "verified_w1",
       "gzipBytesEst": 210,
       "drawMsEst": 0.03,
       "inputs": [
@@ -1203,7 +1203,7 @@
       "id": "chiral_dipolar_swarm_driver",
       "role": "driver",
       "rung": "World 2",
-      "status": "proposed_w2",
+      "status": "verified_w2",
       "gzipBytesEst": 480,
       "drawMsEst": 0.3,
       "inputs": [
@@ -1232,7 +1232,7 @@
       "id": "chiral_dipolar_medium",
       "role": "medium",
       "rung": "World 2",
-      "status": "proposed_w2",
+      "status": "verified_w2",
       "gzipBytesEst": 220,
       "drawMsEst": 0.1,
       "inputs": [
@@ -1258,7 +1258,7 @@
       "id": "webgl_chiral_trail_advection",
       "role": "advection",
       "rung": "World 2",
-      "status": "proposed_w2",
+      "status": "verified_w2",
       "gzipBytesEst": 320,
       "drawMsEst": 0.08,
       "inputs": [
@@ -1289,7 +1289,7 @@
       "id": "webgl_chiral_optical_display",
       "role": "display",
       "rung": "World 2",
-      "status": "proposed_w2",
+      "status": "verified_w2",
       "gzipBytesEst": 260,
       "drawMsEst": 0.04,
       "inputs": [
@@ -1319,7 +1319,7 @@
       "id": "webgl_chiral_rotor_body",
       "role": "body",
       "rung": "World 2",
-      "status": "proposed_w2",
+      "status": "verified_w2",
       "gzipBytesEst": 240,
       "drawMsEst": 0.05,
       "inputs": [
@@ -1347,7 +1347,7 @@
       "id": "wave_rider_ecology_driver",
       "role": "driver",
       "rung": "World 3",
-      "status": "proposed_w3",
+      "status": "verified_w3",
       "gzipBytesEst": 460,
       "drawMsEst": 0.15,
       "inputs": [
@@ -1376,7 +1376,7 @@
       "id": "damped_wave_pde_medium",
       "role": "medium",
       "rung": "World 3",
-      "status": "proposed_w3",
+      "status": "verified_w3",
       "gzipBytesEst": 210,
       "drawMsEst": 0.08,
       "inputs": [
@@ -1405,7 +1405,7 @@
       "id": "webgl_wave_pde_advection",
       "role": "advection",
       "rung": "World 3",
-      "status": "proposed_w3",
+      "status": "verified_w3",
       "gzipBytesEst": 340,
       "drawMsEst": 0.1,
       "inputs": [
@@ -1436,7 +1436,7 @@
       "id": "webgl_caustic_refraction_display",
       "role": "display",
       "rung": "World 3",
-      "status": "proposed_w3",
+      "status": "verified_w3",
       "gzipBytesEst": 270,
       "drawMsEst": 0.04,
       "inputs": [
@@ -1466,7 +1466,7 @@
       "id": "webgl_wave_rider_body",
       "role": "body",
       "rung": "World 3",
-      "status": "proposed_w3",
+      "status": "verified_w3",
       "gzipBytesEst": 250,
       "drawMsEst": 0.05,
       "inputs": [
@@ -1554,8 +1554,17 @@
       ]
     },
     "rung9_candidate": {
-      "title": "Rung 9 Candidate (Dual-Tone 3-Scale Ecology WebGL micro-law)",
+      "title": "Rung 9 Glaucus (Dual-Tone 3-Scale Ecology WebGL micro-law)",
       "targetTier": "micro-law",
+      "experiment": "experiments/rung9-ecology-webgl-v1",
+      "empiricalMeasured": {
+        "winner": "v2.js",
+        "gzipBytes": 1799,
+        "combinedJsGlslTokens": 2833,
+        "drawMsMedian": 0.4,
+        "verdict": "MICRO_LAW_CHAMPION_BOUNDARY_REACHED_VS_LAB_STUDY",
+        "mp4Sha256": "3b8f527ee1a1cf225a327f51020054d1e93311df8212968d175052800580a6fe"
+      },
       "morphisms": [
         "rung9_kirchhoff_ecology_driver",
         "kirchhoff_basin_medium",
@@ -1566,8 +1575,17 @@
       ]
     },
     "world1_morphogenesis_candidate": {
-      "title": "World 1 Candidate (Anisotropic Reaction-Diffusion Morphogenesis)",
+      "title": "World 1 Lichena (Anisotropic Reaction-Diffusion Morphogenesis)",
       "targetTier": "micro-law",
+      "experiment": "experiments/morpho-coral-webgl-v1",
+      "empiricalMeasured": {
+        "winner": "v2.js",
+        "gzipBytes": 1133,
+        "combinedJsGlslTokens": 1426,
+        "drawMsMedian": 0.1,
+        "verdict": "PASS_CROSS_DOMAIN_MICRO_LAW",
+        "mp4Sha256": "0a213c6316254d8c5fb9ee835819dc0ca88dd47ec74d2091d152bb3a35c1b603"
+      },
       "morphisms": [
         "morpho_anisotropic_rd_driver",
         "morpho_rd_medium",
@@ -1578,8 +1596,17 @@
       ]
     },
     "world2_active_matter_candidate": {
-      "title": "World 2 Candidate (Chiral Dipolar Active-Matter Swarm)",
+      "title": "World 2 Chiralis (Chiral Dipolar Active-Matter Swarm)",
       "targetTier": "micro-law",
+      "experiment": "experiments/chiral-dipolar-webgl-v1",
+      "empiricalMeasured": {
+        "winner": "v3.js",
+        "gzipBytes": 1762,
+        "combinedJsGlslTokens": 2246,
+        "drawMsMedian": 0.1,
+        "verdict": "PASS_CROSS_DOMAIN_MICRO_LAW_AFTER_RETRY_1",
+        "mp4Sha256": "ec87b2de41e0ccedc3947516c1913623897a8c4c108537ed7be7a4445183c4ec"
+      },
       "morphisms": [
         "chiral_dipolar_swarm_driver",
         "chiral_dipolar_medium",
@@ -1590,8 +1617,17 @@
       ]
     },
     "world3_wave_caustics_candidate": {
-      "title": "World 3 Candidate (Wave-Particle Optical Caustics Ecology)",
+      "title": "World 3 Caustica (Wave-Particle Optical Caustics Ecology)",
       "targetTier": "micro-law",
+      "experiment": "experiments/wave-caustics-webgl-v1",
+      "empiricalMeasured": {
+        "winner": "v3.js",
+        "gzipBytes": 1795,
+        "combinedJsGlslTokens": 2570,
+        "drawMsMedian": 0.1,
+        "verdict": "PASS_CROSS_DOMAIN_MICRO_LAW_AFTER_RETRY_1",
+        "mp4Sha256": "78dffe9c20cb2a2ee1f8d2178e4b85e53db92fae896e6a2946e1d9e82c57a0c1"
+      },
       "morphisms": [
         "wave_rider_ecology_driver",
         "damped_wave_pde_medium",
