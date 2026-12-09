@@ -1,0 +1,78 @@
+{
+  "experiment": "volumetric-vortex-3d-v1",
+  "title": "Vortica",
+  "ladder": "C",
+  "world": "C1",
+  "domain": "3d-biot-savart-volumetric-raymarching",
+  "winner": "v5.js",
+  "artifact": "vortica.mp4",
+  "mp4Sha256": "1f56f935d6906f000e0f29ce817e1a61b5aabd1b5e994eed8312e79b928a5307",
+  "verdict": "PASS_3D_VOLUMETRIC_MICRO_LAW_AFTER_RETRY_2",
+  "tier": "micro-law",
+  "complexity": {
+    "rawCodePoints": 5922,
+    "nonEmptyLines": 121,
+    "jsTokenCount": 1208,
+    "combinedJsGlslTokens": 2374,
+    "canonicalBytes": 4463,
+    "gzipBytes": 1791,
+    "statementEst": 110,
+    "isPureMinification": false,
+    "baselineFile": "experiments/volumetric-vortex-3d-v1/v1.js"
+  },
+  "render": {
+    "engine": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "resolution": "400x400",
+    "fps": 60,
+    "framesWritten": 720,
+    "drawMsMedian": 0.2,
+    "drawMsP95": 0.3,
+    "errors": []
+  },
+  "vitality": {
+    "pass": true,
+    "vetoes": [],
+    "warnings": [],
+    "overallL1": 0.02552,
+    "earlyL1": 0.02794,
+    "midL1": 0.02127,
+    "lateL1": 0.02694,
+    "lateToPeakRatio": 0.964,
+    "motionSpikiness": 1.44,
+    "secondHalfNoveltyL1": 0.03254,
+    "firstToLastDeltaL1": 0.04742,
+    "scaleRetention4xTo1x": 1.851,
+    "varianceRetention4xTo1x": 0.975,
+    "controlPass": false,
+    "controlVetoes": [
+      "DEAD_STATIC: negligible frame-to-frame motion across horizon"
+    ]
+  },
+  "grade1Invariants": {
+    "script": "check-vortex3d-law.mjs",
+    "pass": true,
+    "maxLoopClosureErr": 1.0053497077208614e-15,
+    "maxDiv3D": 7.367662036017464e-12,
+    "maxImpulseDriftPct": 0.971,
+    "centroidTravel": 3.5432,
+    "interRingDeflection": 1.9981,
+    "maxCoordSpread": 1.3052,
+    "controlZeroTravelAndDiv": true,
+    "hasNaN": false
+  },
+  "iterations": [
+    { "version": "v1.js", "gzipBytes": 2377, "notes": "Initial lab-study 3D Biot-Savart prototype (N=24)." },
+    { "version": "v2.js", "gzipBytes": 2050, "notes": "Upgraded to N=28 centered vertex tangents (1.18% impulse drift), volumetric dye veil; vertex smin created beaded tube artifacts." },
+    { "version": "v3.js", "gzipBytes": 1751, "status": "KILLED", "notes": "Smooth capsule min eliminated vertex beads and swept control 4/4 clear, but lost 0-4 clear/clear vs Suminagashi due to sparse dark void and late polyline faceting." },
+    { "version": "v4.js", "gzipBytes": 1774, "status": "KILLED", "notes": "Retry #1: 3D Biot-Savart-advected volumetric ink-in-water clouds eliminated faceting and won composition on Claude sumi_b, but lost 0-4 clear/clear overall due to soft plume blur." },
+    { "version": "v5.js", "gzipBytes": 1791, "status": "PROMOTED", "notes": "Retry #2: C-infinity log-sum-exp smooth segment isosurface + translucent glazed glass/porcelain shading + sunlit studio floor with live 3D colored caustic shadows. Cleared 8/8 Grade-1 3D invariants (0.971% impulse drift), 0/0 vitality (control DEAD_STATIC), 4/4 clear vs control, and broke unanimous clear/clear loss vs Suminagashi (Claude sumi_b slight, winning composition; Gemini sumi_b dynamics tie)." }
+  ],
+  "blindEvaluation": {
+    "v3_killed": { "vs_control": "v3 4/4 clear (0 flips)", "vs_suminagashi": "suminagashi 4/4 clear (KILLED)" },
+    "v4_killed": { "vs_control": "v4 4/4 clear (0 flips)", "vs_suminagashi": "suminagashi 4/4 clear overall (v4 won composition sumi_b Claude -> KILLED)" },
+    "v5_promoted": {
+      "vs_control": { "geminiMp4": "v5 2/2 clear", "claudeStrip": "v5 2/2 clear", "flips": 0, "outcome": "WIN_4_0_CLEAR" },
+      "vs_suminagashi": { "geminiMp4": "suminagashi 2/2 clear (v5 tied dynamics sumi_b)", "claudeStrip": "suminagashi 1 clear / 1 slight (v5 won composition sumi_b)", "flips": 0, "outcome": "PASS_NON_UNANIMOUS_CLEAR_LOSS" }
+    }
+  }
+}
