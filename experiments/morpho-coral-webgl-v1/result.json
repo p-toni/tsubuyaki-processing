@@ -1,0 +1,83 @@
+{
+  "experiment": "morpho-coral-webgl-v1",
+  "title": "Lichena",
+  "ladder": "B",
+  "world": 1,
+  "domain": "morphogenetic-reaction-diffusion",
+  "winner": "v2.js",
+  "artifact": "lichena.mp4",
+  "mp4Sha256": "0a213c6316254d8c5fb9ee835819dc0ca88dd47ec74d2091d152bb3a35c1b603",
+  "verdict": "PASS_CROSS_DOMAIN_MICRO_LAW",
+  "tier": "micro-law",
+  "complexity": {
+    "rawCodePoints": 2926,
+    "nonEmptyLines": 37,
+    "jsTokenCount": 271,
+    "combinedJsGlslTokens": 1426,
+    "canonicalBytes": 2453,
+    "gzipBytes": 1133,
+    "statementEst": 34,
+    "isPureMinification": false,
+    "baselineFile": "experiments/morpho-coral-webgl-v1/v1.js"
+  },
+  "render": {
+    "engine": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "resolution": "400x400",
+    "fps": 60,
+    "framesWritten": 720,
+    "drawMsMedian": 0.1,
+    "drawMsP95": 0.2,
+    "errors": []
+  },
+  "vitality": {
+    "pass": true,
+    "vetoes": [],
+    "warnings": [],
+    "overallL1": 0.03897,
+    "earlyL1": 0.02991,
+    "midL1": 0.04516,
+    "lateL1": 0.04119,
+    "lateToPeakRatio": 0.912,
+    "secondHalfNoveltyL1": 0.07863,
+    "firstToLastDeltaL1": 0.14467,
+    "scaleRetention4xTo1x": 1.527,
+    "varianceRetention4xTo1x": 0.913,
+    "controlPass": false,
+    "controlVetoes": [
+      "DEAD_STATIC: negligible frame-to-frame motion across horizon"
+    ]
+  },
+  "grade1Invariants": {
+    "script": "check-morpho-law.mjs",
+    "pass": true,
+    "maxLambda": 0.22848,
+    "initCov": 0.0114,
+    "finalCov": 0.5172,
+    "growthRatio": 45.37,
+    "meanGradV": 0.0348,
+    "minU": 0.07955,
+    "maxU": 1,
+    "minV": 0,
+    "maxV": 0.8569,
+    "controlMaxDelta": 0
+  },
+  "blindEvaluation": {
+    "v2_vs_v1": {
+      "geminiMp4": "1-1 clear split",
+      "claudeStrip": "v1 2/2 slight",
+      "selected": "v2.js (distilled micro-law 1,133 B vs 1,460 B, zero hard edge bar)"
+    },
+    "vs_control": {
+      "geminiMp4": "v2 2/2 clear",
+      "claudeStrip": "v2 2/2 clear",
+      "flips": 0,
+      "outcome": "WIN_4_0_CLEAR"
+    },
+    "vs_suminagashi": {
+      "geminiMp4": "suminagashi 2/2 clear (Lichena won materiality 2/2)",
+      "claudeStrip": "1-1 slight tie (Lichena won sumi_b)",
+      "flips": 0,
+      "outcome": "PASS_NON_UNANIMOUS_LOSS"
+    }
+  }
+}
