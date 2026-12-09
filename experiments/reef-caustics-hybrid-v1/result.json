@@ -1,0 +1,70 @@
+{
+  "experiment": "reef-caustics-hybrid-v1",
+  "title": "Atoll",
+  "ladder": "C",
+  "world": "C2",
+  "domain": "formalgen-hybrid-morphogenesis-wave-caustics",
+  "winner": "v2.js",
+  "artifact": "atoll.mp4",
+  "mp4Sha256": "be78d3de92ca5aae8365895fb8974d2623badd77f0bff9499f046d5d7c300f87",
+  "verdict": "PASS_FORMALGEN_HYBRID_MICRO_LAW",
+  "tier": "micro-law",
+  "complexity": {
+    "rawCodePoints": 5917,
+    "nonEmptyLines": 93,
+    "jsTokenCount": 456,
+    "combinedJsGlslTokens": 2144,
+    "canonicalBytes": 5134,
+    "gzipBytes": 1742,
+    "statementEst": 56,
+    "isPureMinification": false,
+    "baselineFile": "experiments/reef-caustics-hybrid-v1/v1.js"
+  },
+  "render": {
+    "engine": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "resolution": "400x400",
+    "fps": 60,
+    "framesWritten": 720,
+    "drawMsMedian": 0.1,
+    "drawMsP95": 0.2,
+    "errors": []
+  },
+  "vitality": {
+    "pass": true,
+    "vetoes": [],
+    "warnings": [],
+    "overallL1": 0.06411,
+    "earlyL1": 0.06302,
+    "midL1": 0.07923,
+    "lateL1": 0.05319,
+    "lateToPeakRatio": 0.671,
+    "motionSpikiness": 1.33,
+    "secondHalfNoveltyL1": 0.07374,
+    "firstToLastDeltaL1": 0.11623,
+    "scaleRetention4xTo1x": 1.549,
+    "varianceRetention4xTo1x": 0.894,
+    "controlPass": false,
+    "controlVetoes": [
+      "DEAD_STATIC: negligible frame-to-frame motion across horizon"
+    ]
+  },
+  "grade1Invariants": {
+    "script": "check-hybrid-law.mjs",
+    "pass": true,
+    "maxLambda": 0.192,
+    "C2": 0.36,
+    "initCov": 0.0169,
+    "finalCov": 0.6506,
+    "growthRatio": 38.56,
+    "meanWaveEnergy": 678.5122,
+    "freeDecayRatio": 0.0786,
+    "coralCouplingDelta": 0.04372,
+    "waveCouplingDelta": 0.17733,
+    "controlZeroGrowthAndWave": true,
+    "hasNaN": false
+  },
+  "blindEvaluation": {
+    "vs_control": { "geminiMp4": "v2 2/2 clear", "claudeStrip": "v2 2/2 clear", "flips": 0, "outcome": "WIN_4_0_CLEAR" },
+    "vs_suminagashi": { "geminiMp4": "suminagashi 2/2 clear (v2 tied life sumi_b)", "claudeStrip": "suminagashi 1 clear / 1 slight (v2 won materiality 2/2)", "flips": 0, "outcome": "PASS_NON_UNANIMOUS_CLEAR_LOSS" }
+  }
+}
