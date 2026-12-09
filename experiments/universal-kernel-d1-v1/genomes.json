@@ -1,0 +1,24 @@
+{
+  "schema": "unimorph-d1-genomes-v1",
+  "description": "Four 8-float (32-byte) symmetry/coupling genomes [Du, Dv, Dx, mu, om, al, be, ga] driving the single immutable kernel.js with zero code edits.",
+  "genomeFloatCount": 8,
+  "genomeBytesFloat32": 32,
+  "universes": {
+    "quanta": {
+      "label": "Quantum BEC / Gross-Pitaevskii Superfluid",
+      "G": [0.0, 0.0, 2.4, 0.0, 0.0, 0.0, 3.2, 0.0]
+    },
+    "spira": {
+      "label": "Complex Ginzburg-Landau Spiral-Defect Turbulence",
+      "G": [1.35, 1.35, -0.78, 0.92, -1.15, 0.88, 1.48, 0.92]
+    },
+    "morpho": {
+      "label": "Turing Reaction-Diffusion Coral Morphogenesis",
+      "G": [0.34, 2.55, 0.0, 0.96, 1.12, 1.0, 0.0, -1.12]
+    },
+    "unda": {
+      "label": "Dispersive Capillary-Optical Wave Tank & Snell Caustics",
+      "G": [0.0, 0.004, 6.2, 0.0, -0.32, 0.0, 0.0, -0.0085]
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "experiment": "universal-kernel-d1-v1",
+  "title": "Unimorph — One 1,266 B Immutable Kernel → Four Physical Universes",
+  "rung": "Ladder D · Milestone D1",
+  "date": "2026-12-09",
+  "status": "ARCHIVED_LOCAL_PENDING_HUMAN_BALLOT",
+  "kernel": {
+    "file": "kernel.js",
+    "sha256": "a55deee63894e67e648a691f3cffaa7a2a6bfaa1aafd40f1674343ea35914471",
+    "baselineFile": "v1.js",
+    "tier": "micro-law",
+    "gzipBytes": 1266,
+    "baselineGzipBytes": 1896,
+    "gzipReductionPct": 33.23,
+    "rawCodePoints": 2652,
+    "tokenCountJs": 296,
+    "tokenCountCombinedJsGlsl": 1464,
+    "isPureMinification": false,
+    "genomeBytesPerUniverse": 32,
+    "genomeFloatCount": 8,
+    "branchFreeSymmetrySwitches": true
+  },
+  "render": {
+    "renderer": "scripts/render-p5-webgl.mjs",
+    "frames": 720,
+    "fps": 60,
+    "size": "400x400",
+    "drawMsMedian": 0.1,
+    "errors": 0,
+    "mp4Sha256": {
+      "quanta": "d577f14ee00ec20c68e62de076b27fdfb8cb94a931389e5bae2d9ede31824a89",
+      "spira": "83f3350fcbf03dad6b664ea4e7c30a40d6bfcbf1a638946c412d1da7015f8c21",
+      "morpho": "093617a164f7eafad8eb79915d3ec132378ddd15512165d8eae71f15b238895d",
+      "unda": "70f7a5e8a95586c040148a5b605c0586f421c6ddf55d57957902aca542c5dffb"
+    }
+  },
+  "grade1": {
+    "verifier": "check-unimorph-law.mjs",
+    "pass": true,
+    "checksPassed": 7,
+    "checksTotal": 7,
+    "quantaNormDriftPct": 0.048,
+    "quantaCrossProduct": 176.9,
+    "spiraCrossProduct": 233.54,
+    "spiraLateFlux": 0.00843,
+    "morphoTuringUnstable": true,
+    "morphoTrJ0": -0.16,
+    "morphoDetJ0": 0.1792,
+    "morphoMinDetJk": -1.053,
+    "morphoGrowthRatio": 3.138,
+    "undaDecayRatio": 0.8517,
+    "undaLateFlux": 0.00228,
+    "controlMaxDelta": 0
+  },
+  "vitalityStrict": {
+    "quanta": { "pass": true, "vetoes": 0, "warnings": 0, "overallL1": 0.05246, "varianceRetention4xTo1x": 0.901 },
+    "spira": { "pass": true, "vetoes": 0, "warnings": 0, "overallL1": 0.08275, "varianceRetention4xTo1x": 0.961 },
+    "morpho": { "pass": true, "vetoes": 0, "warnings": 0, "overallL1": 0.01374, "varianceRetention4xTo1x": 0.893 },
+    "unda": { "pass": true, "vetoes": 0, "warnings": 0, "overallL1": 0.0181, "varianceRetention4xTo1x": 1.003 },
+    "controlCoupling0": { "pass": false, "vetoes": ["DEAD_STATIC"], "warnings": ["LATE_FREEZE"] }
+  },
+  "blindSwapPairControls": {
+    "quantaVsCtrl": { "geminiMp4": "2/2 clear", "claudeStrip": "2/2 clear", "total": "4/4 clear", "flips": 0 },
+    "spiraVsCtrl": { "geminiMp4": "2/2 clear", "claudeStrip": "2/2 clear", "total": "4/4 clear", "flips": 0 },
+    "morphoVsCtrl": { "geminiMp4": "2/2 clear", "claudeStrip": "2/2 clear", "total": "4/4 clear", "flips": 0 },
+    "undaVsCtrl": { "geminiMp4": "2/2 clear", "claudeStrip": "2/2 clear", "total": "4/4 clear", "flips": 0 }
+  },
+  "humanBallot": {
+    "status": "PENDING_CONSOLIDATED_LADDER_D_BALLOT",
+    "matchups": [
+      "quanta vs Suminagashi",
+      "spira vs Suminagashi",
+      "morpho vs Suminagashi",
+      "unda vs Suminagashi"
+    ]
+  }
+}
