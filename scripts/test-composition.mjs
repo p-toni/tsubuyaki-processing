@@ -134,3 +134,36 @@ test('Phase 2 non-Kirchhoff world presets pass strict micro-law checks and block
   assert.equal(illegalSplice.pass, false);
   assert.ok(illegalSplice.domainErrors.some((e) => e.includes('DOMAIN_BASIN_MISMATCH')));
 });
+
+test('Ladder C (Vortica 3D, Atoll Hybrid) and Pareto Frontier (Nacre <=600B, Kuroshio tweet) presets pass strict checks', () => {
+  for (const key of ['vortica_3d_candidate', 'atoll_hybrid_candidate']) {
+    const res = verifyComposition(catalog, catalog.presets[key]);
+    assert.equal(res.pass, true, `${key} should pass`);
+    assert.equal(res.championReady, true, `${key} should be championReady`);
+    assert.equal(res.actualTier, 'micro-law', `${key} should be micro-law`);
+    assert.ok(res.totalGzipBytes <= 1800, `${key} gzip <= 1800`);
+    assert.ok(res.qualities.includes('dualToneMineralPalette'), `${key} dualToneMineralPalette`);
+  }
+  const nacre = verifyComposition(catalog, catalog.presets.nacre_sub600_candidate);
+  assert.equal(nacre.pass, true);
+  assert.ok(nacre.totalGzipBytes <= 600);
+  const kuroshio = verifyComposition(catalog, catalog.presets.kuroshio_tweet_candidate);
+  assert.equal(kuroshio.pass, true);
+  assert.equal(kuroshio.actualTier, 'tweet');
+  assert.ok(kuroshio.totalGzipBytes <= 280);
+
+  const illegal3dTo2d = verifyComposition(catalog, {
+    title: 'Illegal 3D Biot-Savart into 2D Kirchhoff disk',
+    targetTier: 'micro-law',
+    morphisms: [
+      'vortica_3d_biot_savart_driver',
+      'kirchhoff_basin_medium',
+      'webgl_refmap_compact_advection',
+      'webgl_damped_obsidian_ftle_display',
+      'webgl_flexing_winged_or_medusa_sdf',
+      'shell_webgl_p5_scaffolding',
+    ],
+  });
+  assert.equal(illegal3dTo2d.pass, false);
+  assert.ok(illegal3dTo2d.domainErrors.some((e) => e.includes('DOMAIN_BASIN_MISMATCH')));
+});

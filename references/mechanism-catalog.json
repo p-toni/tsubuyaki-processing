@@ -121,6 +121,47 @@
         "basin": "wave_disk(R=182)",
         "resolution": 400
       }
+    },
+    "VortexRing3DState": {
+      "description": "Closed 3D leapfrogging Biot-Savart vortex filaments with centered vertex tangents",
+      "constraints": {
+        "basin": "biot_savart_3d"
+      }
+    },
+    "BiotSavart3DVelocityField": {
+      "description": "Divergence-free 3D Biot-Savart velocity field conserving linear impulse (< 1% drift)",
+      "constraints": {
+        "basin": "biot_savart_3d",
+        "incompressible": true
+      }
+    },
+    "HybridReefWaveState": {
+      "description": "Bidirectionally coupled anisotropic Gray-Scott coral morphogenesis + 2D capillary wave state",
+      "constraints": {
+        "basin": "morpho_wave_hybrid_disk(R=182)",
+        "resolution": 400
+      }
+    },
+    "HybridMorphoWaveFlux": {
+      "description": "Two-way reef-to-wave bathymetry scattering and wave-to-reef nutrient feed advection flux",
+      "constraints": {
+        "basin": "morpho_wave_hybrid_disk(R=182)",
+        "resolution": 400
+      }
+    },
+    "BZExcitableField": {
+      "description": "Two-species Barkley Belousov-Zhabotinsky excitable spiral-wave FBO field",
+      "constraints": {
+        "basin": "bz_disk(R=182)",
+        "resolution": 400
+      }
+    },
+    "VortexDish2DState": {
+      "description": "160 signed 2D regularized Biot-Savart point vortices in a soft harmonic dish",
+      "constraints": {
+        "basin": "vortex_dish_2d",
+        "resolution": 400
+      }
     }
   },
   "morphisms": [
@@ -1490,6 +1531,376 @@
         "realtimeGpu"
       ],
       "failureModes": []
+    },
+    {
+      "id": "vortica_3d_biot_savart_driver",
+      "role": "driver",
+      "rung": "Ladder C1",
+      "status": "verified_c1",
+      "gzipBytesEst": 580,
+      "drawMsEst": 0.08,
+      "inputs": [
+        "BiotSavart3DVelocityField"
+      ],
+      "outputs": [
+        "VortexRing3DState"
+      ],
+      "domainConstraints": {
+        "basin": "biot_savart_3d"
+      },
+      "requiredInvariants": [
+        "maxLoopClosureErr < 1e-12",
+        "maxDiv3D < 1e-11",
+        "maxImpulseDriftPct < 2.0",
+        "controlZeroTravelAndDiv"
+      ],
+      "ablationSwitches": [
+        "COUPLING",
+        "INTER_RING"
+      ],
+      "qualities": [
+        "articulatedKinematics"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "biot_savart_3d_medium",
+      "role": "medium",
+      "rung": "Ladder C1",
+      "status": "verified_c1",
+      "gzipBytesEst": 240,
+      "drawMsEst": 0.04,
+      "inputs": [
+        "VortexRing3DState"
+      ],
+      "outputs": [
+        "BiotSavart3DVelocityField"
+      ],
+      "domainConstraints": {
+        "basin": "biot_savart_3d",
+        "incompressible": true
+      },
+      "requiredInvariants": [
+        "maxDiv3D < 1e-11",
+        "maxImpulseDriftPct < 2.0"
+      ],
+      "ablationSwitches": [
+        "COUPLING"
+      ],
+      "qualities": [
+        "incompressible"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "webgl_3d_lse_glass_raymarch",
+      "role": "advection",
+      "rung": "Ladder C1",
+      "status": "verified_c1",
+      "gzipBytesEst": 380,
+      "drawMsEst": 0.05,
+      "inputs": [
+        "BiotSavart3DVelocityField",
+        "RenderBufferConfig"
+      ],
+      "outputs": [
+        "ScalarContinuum400"
+      ],
+      "domainConstraints": {
+        "basin": "biot_savart_3d",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "smoothSegmentIsosurface"
+      ],
+      "ablationSwitches": [
+        "COUPLING"
+      ],
+      "qualities": [
+        "continuous400pxAdvection",
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "webgl_3d_caustic_floor_display",
+      "role": "display",
+      "rung": "Ladder C1",
+      "status": "verified_c1",
+      "gzipBytesEst": 240,
+      "drawMsEst": 0.02,
+      "inputs": [
+        "ScalarContinuum400",
+        "BodyOverlay"
+      ],
+      "outputs": [
+        "FrameStream400"
+      ],
+      "domainConstraints": {
+        "basin": "biot_savart_3d",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "strictVitalityPass"
+      ],
+      "ablationSwitches": [],
+      "qualities": [
+        "negativeSpacePreserved",
+        "dualToneMineralPalette",
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "webgl_3d_sculpted_glass_body",
+      "role": "body",
+      "rung": "Ladder C1",
+      "status": "verified_c1",
+      "gzipBytesEst": 160,
+      "drawMsEst": 0.01,
+      "inputs": [
+        "VortexRing3DState"
+      ],
+      "outputs": [
+        "BodyOverlay"
+      ],
+      "domainConstraints": {
+        "basin": "biot_savart_3d",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "articulatedSilhouette"
+      ],
+      "ablationSwitches": [],
+      "qualities": [
+        "articulatedSilhouette",
+        "softFeatheredSilhouette",
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "atoll_hybrid_reef_wave_driver",
+      "role": "driver",
+      "rung": "Ladder C2",
+      "status": "verified_c2",
+      "gzipBytesEst": 420,
+      "drawMsEst": 0.03,
+      "inputs": [
+        "HybridMorphoWaveFlux"
+      ],
+      "outputs": [
+        "HybridReefWaveState"
+      ],
+      "domainConstraints": {
+        "basin": "morpho_wave_hybrid_disk(R=182)"
+      },
+      "requiredInvariants": [
+        "maxLambda <= 0.25",
+        "C2 <= 0.45",
+        "coralCouplingDelta >= 0.015",
+        "waveCouplingDelta >= 0.025",
+        "controlZeroGrowthAndWave"
+      ],
+      "ablationSwitches": [
+        "COUPLING",
+        "WAVE_TO_CORAL",
+        "CORAL_TO_WAVE"
+      ],
+      "qualities": [
+        "multiScaleEcology"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "hybrid_reef_wave_medium",
+      "role": "medium",
+      "rung": "Ladder C2",
+      "status": "verified_c2",
+      "gzipBytesEst": 290,
+      "drawMsEst": 0.02,
+      "inputs": [
+        "HybridReefWaveState"
+      ],
+      "outputs": [
+        "HybridMorphoWaveFlux"
+      ],
+      "domainConstraints": {
+        "basin": "morpho_wave_hybrid_disk(R=182)",
+        "resolution": 400
+      },
+      "requiredInvariants": [
+        "maxLambda <= 0.25",
+        "C2 <= 0.45"
+      ],
+      "ablationSwitches": [
+        "COUPLING"
+      ],
+      "qualities": [
+        "continuous400pxAdvection"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "webgl_hybrid_fbo_advection",
+      "role": "advection",
+      "rung": "Ladder C2",
+      "status": "verified_c2",
+      "gzipBytesEst": 380,
+      "drawMsEst": 0.02,
+      "inputs": [
+        "HybridMorphoWaveFlux",
+        "RenderBufferConfig"
+      ],
+      "outputs": [
+        "ScalarContinuum400"
+      ],
+      "domainConstraints": {
+        "basin": "morpho_wave_hybrid_disk(R=182)",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "controlZeroGrowthAndWave"
+      ],
+      "ablationSwitches": [
+        "COUPLING"
+      ],
+      "qualities": [
+        "continuous400pxAdvection",
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "webgl_atoll_caustic_coral_display",
+      "role": "display",
+      "rung": "Ladder C2",
+      "status": "verified_c2",
+      "gzipBytesEst": 260,
+      "drawMsEst": 0.02,
+      "inputs": [
+        "ScalarContinuum400",
+        "BodyOverlay"
+      ],
+      "outputs": [
+        "FrameStream400"
+      ],
+      "domainConstraints": {
+        "basin": "morpho_wave_hybrid_disk(R=182)",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "strictVitalityPass"
+      ],
+      "ablationSwitches": [],
+      "qualities": [
+        "negativeSpacePreserved",
+        "dualToneMineralPalette",
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "webgl_atoll_coral_relief_body",
+      "role": "body",
+      "rung": "Ladder C2",
+      "status": "verified_c2",
+      "gzipBytesEst": 200,
+      "drawMsEst": 0.01,
+      "inputs": [
+        "HybridReefWaveState"
+      ],
+      "outputs": [
+        "BodyOverlay"
+      ],
+      "domainConstraints": {
+        "basin": "morpho_wave_hybrid_disk(R=182)",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "articulatedSilhouette"
+      ],
+      "ablationSwitches": [],
+      "qualities": [
+        "articulatedSilhouette",
+        "softFeatheredSilhouette",
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "nacre_sub600_barkley_bz_kernel",
+      "role": "pareto_kernel",
+      "rung": "Pareto P1",
+      "status": "verified_p1",
+      "gzipBytesEst": 409,
+      "drawMsEst": 0.0,
+      "inputs": [
+        "RenderBufferConfig"
+      ],
+      "outputs": [
+        "BZExcitableField",
+        "FrameStream400"
+      ],
+      "domainConstraints": {
+        "basin": "bz_disk(R=182)",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "cflLambda <= 0.25",
+        "spiralCrossProduct >= 1.5",
+        "controlZeroPropagation"
+      ],
+      "ablationSwitches": [
+        "COUPLING"
+      ],
+      "qualities": [
+        "continuous400pxAdvection",
+        "negativeSpacePreserved",
+        "dualToneMineralPalette",
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "kuroshio_tweet_biot_savart_kernel",
+      "role": "pareto_kernel",
+      "rung": "Pareto P2",
+      "status": "verified_p2",
+      "gzipBytesEst": 164,
+      "drawMsEst": 1.7,
+      "inputs": [],
+      "outputs": [
+        "VortexDish2DState",
+        "FrameStream400"
+      ],
+      "domainConstraints": {
+        "basin": "vortex_dish_2d",
+        "resolution": 400,
+        "backend": "canvas2d"
+      },
+      "requiredInvariants": [
+        "xWeightedLength <= 280",
+        "swirlCoherenceGain >= 0.35",
+        "meanTrajectoryDeflection >= 30",
+        "controlZeroSwirl"
+      ],
+      "ablationSwitches": [
+        "COUPLING"
+      ],
+      "qualities": [
+        "negativeSpacePreserved",
+        "dualToneMineralPalette",
+        "articulatedSilhouette"
+      ],
+      "failureModes": []
     }
   ],
   "presets": {
@@ -1639,6 +2050,83 @@
         "webgl_caustic_refraction_display",
         "webgl_wave_rider_body",
         "shell_webgl_p5_scaffolding"
+      ]
+    },
+    "vortica_3d_candidate": {
+      "title": "Ladder C1 Vortica (3D Leapfrogging Biot-Savart Vortex Rings + Glass Caustic Raymarching)",
+      "targetTier": "micro-law",
+      "experiment": "experiments/volumetric-vortex-3d-v1",
+      "empiricalMeasured": {
+        "winner": "v5.js",
+        "gzipBytes": 1791,
+        "combinedJsGlslTokens": 2374,
+        "drawMsMedian": 0.2,
+        "verdict": "PASS_3D_VOLUMETRIC_MICRO_LAW_AFTER_RETRY_2",
+        "mp4Sha256": "1f56f935d6906f000e0f29ce817e1a61b5aabd1b5e994eed8312e79b928a5307"
+      },
+      "morphisms": [
+        "vortica_3d_biot_savart_driver",
+        "biot_savart_3d_medium",
+        "webgl_3d_lse_glass_raymarch",
+        "webgl_3d_caustic_floor_display",
+        "webgl_3d_sculpted_glass_body",
+        "shell_webgl_p5_scaffolding"
+      ]
+    },
+    "atoll_hybrid_candidate": {
+      "title": "Ladder C2 Atoll (FormalGen Hybrid Anisotropic Gray-Scott Coral + 2D Capillary Wave Caustics)",
+      "targetTier": "micro-law",
+      "experiment": "experiments/reef-caustics-hybrid-v1",
+      "empiricalMeasured": {
+        "winner": "v2.js",
+        "gzipBytes": 1742,
+        "combinedJsGlslTokens": 2144,
+        "drawMsMedian": 0.1,
+        "verdict": "PASS_FORMALGEN_HYBRID_MICRO_LAW",
+        "mp4Sha256": "be78d3de92ca5aae8365895fb8974d2623badd77f0bff9499f046d5d7c300f87"
+      },
+      "morphisms": [
+        "atoll_hybrid_reef_wave_driver",
+        "hybrid_reef_wave_medium",
+        "webgl_hybrid_fbo_advection",
+        "webgl_atoll_caustic_coral_display",
+        "webgl_atoll_coral_relief_body",
+        "shell_webgl_p5_scaffolding"
+      ]
+    },
+    "nacre_sub600_candidate": {
+      "title": "Pareto P1 Nacre (599 B Pure-GPU WebGL2 Barkley BZ Porcelain Relief)",
+      "targetTier": "micro-law",
+      "experiment": "experiments/sub600-webgl-pareto-v1",
+      "empiricalMeasured": {
+        "winner": "v5.js",
+        "gzipBytes": 599,
+        "combinedJsGlslTokens": 646,
+        "drawMsMedian": 0.0,
+        "verdict": "PARETO_BOUNDARY_REACHED",
+        "mp4Sha256": "a2c21f7ac6d4db0c74e302127ed494dbad224046dac98d3db893e04f95f25c09"
+      },
+      "morphisms": [
+        "nacre_sub600_barkley_bz_kernel",
+        "shell_webgl_p5_scaffolding"
+      ]
+    },
+    "kuroshio_tweet_candidate": {
+      "title": "Pareto P2 Kuroshio (280-Char Coupled 2D Biot-Savart Vortex Fluid Tweet)",
+      "targetTier": "tweet",
+      "experiment": "experiments/tweet-webgl-law-v1",
+      "empiricalMeasured": {
+        "winner": "post.txt",
+        "rawCodePoints": 276,
+        "xWeightedLength": 280,
+        "gzipBytes": 164,
+        "tokenCount": 194,
+        "drawMsMedian": 1.7,
+        "verdict": "PROMOTED_TRUE_TWEET_CHAMPION_CANDIDATE",
+        "mp4Sha256": "373a6e6c7d92bc46ac37e0d5370e0a41eb03336061509a24f9e45f2920ca8cdd"
+      },
+      "morphisms": [
+        "kuroshio_tweet_biot_savart_kernel"
       ]
     }
   },
