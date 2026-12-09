@@ -3,7 +3,16 @@
   "title": "Kuroshio — 280-Char Coupled 2D Biot-Savart Multi-Vortex Fluid (#つぶやきProcessing)",
   "ladder": "Pareto Frontier P2",
   "winnerCandidate": "post.txt",
-  "verdict": "PROMOTED_TRUE_TWEET_CHAMPION_CANDIDATE",
+  "verdict": "HUMAN_BLIND_TWEET_CHAMPION_DETHRONES_SHOAL",
+  "humanBlindFaceOff": {
+    "ballotFile": "../volumetric-vortex-3d-v1/ladder-c-pareto-ballot.json",
+    "manifestSha256": "f95013fd1808e0159eecfa5402cc694662ceec0392ff8047f115a06e68ca0021",
+    "pairId": "L04",
+    "opponent": "Shoal (280 X-weighted chars)",
+    "winner": "kuroshio",
+    "margin": "clear",
+    "note": "Matched native-video Gemini's 2/2 clear all-axes sweep, crowning Kuroshio the new 280-char #つぶやきProcessing tweet-tier champion."
+  },
   "artifact": {
     "mp4": "kuroshio.mp4",
     "mp4Sha256": "373a6e6c7d92bc46ac37e0d5370e0a41eb03336061509a24f9e45f2920ca8cdd",

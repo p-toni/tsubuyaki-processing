@@ -12,6 +12,7 @@
 - **Grade-1 Bidirectional Hybrid Verifier (`check-hybrid-law.mjs`):** 9/9 pass — monotone diffusion (`maxLambda = 0.192 <= 0.25`), wave CFL stability (`C2 = 0.36 <= 0.45`), `38.56×` coral expansion (`1.69% → 65.06%`), true wave dissipation (`freeDecayRatio = 0.0786 < 0.5`), verified **two-way cross-domain coupling** (`REEF_WAVE = 1` vs `0`: `coralCouplingDelta = 0.04372 >= 0.015`, `waveCouplingDelta = 0.17733 >= 0.025`), and exact `0` coral growth & `0` wave energy under `COUPLING = 0`.
 - **Vitality (`check-vitality.mjs --strict`):** `pass: true`, `0` vetoes, `0` warnings (`secondHalfNoveltyL1 = 0.07374`, `varianceRetention4xTo1x = 0.894`); `COUPLING = 0` control fails with `DEAD_STATIC`.
 - **Blind Dual-Family Swap-Pair (`selection.md`):** Swept `COUPLING = 0` control **4/4 clear** (`0` flips) and passed vs `Suminagashi` cleanly (Claude `sumi_a` `slight` + unanimous **`2/2` `materiality` wins**; Gemini `sumi_b` `life` tie).
+- **Blind Human Face-Off ([`ladder-c-pareto-ballot.json`](../volumetric-vortex-3d-v1/ladder-c-pareto-ballot.json): `OK`):** In `L01` (`Atoll` vs World 3 `Caustica`), human judgment preferred **`Caustica` (`clear`)** — confirming that focused high-memory single-domain caustics with open water beat denser two-PDE hybrids unless optical breathing room is preserved.
 
 ## Files
 

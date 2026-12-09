@@ -3,7 +3,16 @@
   "title": "Nacre — Sub-600B Pure-GPU WebGL2 Excitable Spiral-Wave PDE (Barkley BZ)",
   "ladder": "Pareto Frontier P1",
   "winnerCandidate": "v5.js",
-  "verdict": "PARETO_BOUNDARY_REACHED",
+  "verdict": "HUMAN_BLIND_PARETO_CHAMPION_BEATS_SUMINAGASHI",
+  "humanBlindFaceOff": {
+    "ballotFile": "../volumetric-vortex-3d-v1/ladder-c-pareto-ballot.json",
+    "manifestSha256": "f95013fd1808e0159eecfa5402cc694662ceec0392ff8047f115a06e68ca0021",
+    "pairId": "L03",
+    "opponent": "Suminagashi (1,065 B)",
+    "winner": "nacre",
+    "margin": "clear",
+    "note": "Human blind pick favored 599 B Nacre clearly over 1,065 B Suminagashi, reversing the 0-4 AI overall prediction while confirming Claude's 2/2 materiality win."
+  },
   "artifact": {
     "mp4": "nacre.mp4",
     "mp4Sha256": "a2c21f7ac6d4db0c74e302127ed494dbad224046dac98d3db893e04f95f25c09",

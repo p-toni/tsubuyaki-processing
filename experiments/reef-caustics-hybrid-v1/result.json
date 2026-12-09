@@ -66,5 +66,14 @@
   "blindEvaluation": {
     "vs_control": { "geminiMp4": "v2 2/2 clear", "claudeStrip": "v2 2/2 clear", "flips": 0, "outcome": "WIN_4_0_CLEAR" },
     "vs_suminagashi": { "geminiMp4": "suminagashi 2/2 clear (v2 tied life sumi_b)", "claudeStrip": "suminagashi 1 clear / 1 slight (v2 won materiality 2/2)", "flips": 0, "outcome": "PASS_NON_UNANIMOUS_CLEAR_LOSS" }
+  },
+  "humanBlindFaceOff": {
+    "ballotFile": "../volumetric-vortex-3d-v1/ladder-c-pareto-ballot.json",
+    "manifestSha256": "f95013fd1808e0159eecfa5402cc694662ceec0392ff8047f115a06e68ca0021",
+    "pairId": "L01",
+    "opponent": "Caustica (World 3, 1,795 B)",
+    "winner": "caustica",
+    "margin": "clear",
+    "verdict": "CAUSTICA_RETAINS_CROWN_OVER_HYBRID"
   }
 }

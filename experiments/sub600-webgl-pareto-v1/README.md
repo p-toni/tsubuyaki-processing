@@ -1,7 +1,7 @@
 # `Nacre` — Sub-`600 B` WebGL2 Excitable Spiral-Wave PDE (`experiments/sub600-webgl-pareto-v1/`)
 
 **Frontier:** Pareto Frontier P1 (`<= 600 B` canonical gzip WebGL2 `micro-law`)  
-**Verdict:** `PARETO_BOUNDARY_REACHED` (All physical, complexity, vitality, and `COUPLING = 0` ablation gates PASS; `2/2` unanimous Claude `materiality` wins + Gemini `materiality` tie vs `1,065 B` `Suminagashi`, with honest AI-judge temporal boundary noted after 3 iterations without relaxing `600 B`).
+**Verdict:** **`HUMAN_BLIND_PARETO_CHAMPION`** (All physical, complexity, vitality, and `COUPLING = 0` ablation gates PASS; `2/2` Claude `materiality` wins vs `1,065 B` `Suminagashi` despite `0–4` overall AI prediction; **defeated `Suminagashi` clearly (`L03`, `clear`) on the SHA-256-sealed blind human ballot** in **`599 B`** — `56%` of `Suminagashi`'s size).
 
 ![Nacre v5 vs Suminagashi comparison](comparison.jpg)
 *Top row: `Nacre v5` (`599 B` gzip, `0.0 ms` draw, frames 1, 180, 360, 540, 720). Bottom row: `Suminagashi` (`1,065 B` gzip).*
@@ -15,6 +15,7 @@
 - **Blind Swap-Pair:**
   - vs `COUPLING = 0` control: **`4/4` clear (`0` flips)** across Gemini MP4 & Claude strips
   - vs `Suminagashi` (`1,065 B`): **`2/2` unanimous Claude `materiality` wins + Gemini `materiality` tie**; `0/4` overall clear (`Suminagashi` wins 12s temporal evolution)
+- **Blind Human Face-Off ([`ladder-c-pareto-ballot.json`](../volumetric-vortex-3d-v1/ladder-c-pareto-ballot.json): `OK`):** **`Nacre` (`599 B`, `0.0 ms`) defeated `Suminagashi` (`1,065 B`) clearly (`L03`, `clear`)**, overriding the `0–4` AI overall prediction and establishing a verified sub-`600 B` WebGL2 Pareto champion.
 
 ## Files
 - Frozen specification: [brief.md](brief.md)

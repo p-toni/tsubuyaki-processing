@@ -1,0 +1,27 @@
+{
+  "schema": "ladder-c-pareto-ballot-v1",
+  "submittedAt": "2026-12-09T18:45:37.947Z",
+  "manifestSha256": "f95013fd1808e0159eecfa5402cc694662ceec0392ff8047f115a06e68ca0021",
+  "picks": {
+    "L01": {
+      "choice": "A",
+      "margin": "clear",
+      "note": ""
+    },
+    "L02": {
+      "choice": "B",
+      "margin": "clear",
+      "note": ""
+    },
+    "L03": {
+      "choice": "B",
+      "margin": "clear",
+      "note": ""
+    },
+    "L04": {
+      "choice": "A",
+      "margin": "clear",
+      "note": ""
+    }
+  }
+}

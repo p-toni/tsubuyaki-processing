@@ -2061,7 +2061,8 @@
         "gzipBytes": 1791,
         "combinedJsGlslTokens": 2374,
         "drawMsMedian": 0.2,
-        "verdict": "PASS_3D_VOLUMETRIC_MICRO_LAW_AFTER_RETRY_2",
+        "verdict": "HUMAN_BLIND_OVERALL_CHAMPION_DETHRONES_GLAUCUS",
+        "humanBlindBallot": "1/1 clear vs Glaucus (L02)",
         "mp4Sha256": "1f56f935d6906f000e0f29ce817e1a61b5aabd1b5e994eed8312e79b928a5307"
       },
       "morphisms": [
@@ -2083,6 +2084,7 @@
         "combinedJsGlslTokens": 2144,
         "drawMsMedian": 0.1,
         "verdict": "PASS_FORMALGEN_HYBRID_MICRO_LAW",
+        "humanBlindBallot": "0/1 clear vs Caustica (L01 — Caustica retained crown)",
         "mp4Sha256": "be78d3de92ca5aae8365895fb8974d2623badd77f0bff9499f046d5d7c300f87"
       },
       "morphisms": [
@@ -2103,7 +2105,8 @@
         "gzipBytes": 599,
         "combinedJsGlslTokens": 646,
         "drawMsMedian": 0.0,
-        "verdict": "PARETO_BOUNDARY_REACHED",
+        "verdict": "HUMAN_BLIND_PARETO_CHAMPION_BEATS_SUMINAGASHI",
+        "humanBlindBallot": "1/1 clear vs Suminagashi (L03 — reversed 0-4 AI prediction)",
         "mp4Sha256": "a2c21f7ac6d4db0c74e302127ed494dbad224046dac98d3db893e04f95f25c09"
       },
       "morphisms": [
@@ -2122,7 +2125,8 @@
         "gzipBytes": 164,
         "tokenCount": 194,
         "drawMsMedian": 1.7,
-        "verdict": "PROMOTED_TRUE_TWEET_CHAMPION_CANDIDATE",
+        "verdict": "HUMAN_BLIND_TWEET_CHAMPION_DETHRONES_SHOAL",
+        "humanBlindBallot": "1/1 clear vs Shoal (L04 — matched Gemini 2/2 clear)",
         "mp4Sha256": "373a6e6c7d92bc46ac37e0d5370e0a41eb03336061509a24f9e45f2920ca8cdd"
       },
       "morphisms": [
@@ -2132,6 +2136,6 @@
   },
   "calibrationPolicy": {
     "engineeringGates": "Hard pass/fail checks cover domain/basin/backend compatibility, micro-law gzip (<= 1800 B) and 60fps runtime (<= 16.6 ms), and numeric Grade-1 conservation/ablation invariants.",
-    "humanAestheticCalibration": "Blind human ballots (F01-F03, M01-M03, N01-N06) override AI-only stylistic preferences. M02 (Aequorea > Mobula despite a 4/4 AI sweep) exposed monochrome blue dark-glow bias in AI judges; calibrating Rung 9 and Ladder B Worlds 1-3 to dual-tone mineral materiality, soft feathered silhouettes, 3D specular optical craft, and multi-scale ecological depth produced a 6/6 clear blind human sweep (Glaucus > Noctiluca v2 / Aurelia / Aequorea; Lichena / Chiralis / Caustica > Suminagashi)."
+    "humanAestheticCalibration": "Blind human ballots (F01-F03, M01-M03, N01-N06, L01-L04) override AI-only stylistic preferences. M02 (Aequorea > Mobula despite a 4/4 AI sweep) exposed monochrome blue dark-glow bias; calibrating Rung 9 and Ladder B Worlds 1-3 drove a 6/6 clear human sweep (Glaucus > Noctiluca v2 / Aurelia / Aequorea; Lichena / Chiralis / Caustica > Suminagashi). Extending to Ladder C and the Pareto Frontier (L01-L04) produced 3/4 clear frontier wins crowning three new champions blindly: Vortica (1,791 B 3D) > Glaucus (L02), Nacre (599 B BZ) > Suminagashi (L03, reversing 0-4 AI predictions), and Kuroshio (280-char Biot-Savart) > Shoal (L04), while Caustica held its crown over the denser Atoll hybrid (L01)."
   }
 }

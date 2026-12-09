@@ -1,0 +1,44 @@
+{
+  "schema": "ladder-c-pareto-sealed-manifest-v1",
+  "createdAt": "2026-12-09T18:23:01.247Z",
+  "sourceSha256": {
+    "vortica": "1f56f935d6906f000e0f29ce817e1a61b5aabd1b5e994eed8312e79b928a5307",
+    "glaucus": "3b8f527ee1a1cf225a327f51020054d1e93311df8212968d175052800580a6fe",
+    "atoll": "be78d3de92ca5aae8365895fb8974d2623badd77f0bff9499f046d5d7c300f87",
+    "caustica": "78dffe9c20cb2a2ee1f8d2178e4b85e53db92fae896e6a2946e1d9e82c57a0c1",
+    "nacre": "a2c21f7ac6d4db0c74e302127ed494dbad224046dac98d3db893e04f95f25c09",
+    "suminagashi": "6208f9a4315246163896e838c10eb49d43990cd70d704e750a01c948aaf04eab",
+    "kuroshio": "373a6e6c7d92bc46ac37e0d5370e0a41eb03336061509a24f9e45f2920ca8cdd",
+    "shoal": "f665ea6b00f428aa5af5c30f21d95b709673c5261a7b9c24dd2b8b57b46993aa"
+  },
+  "pairs": [
+    {
+      "id": "L01",
+      "block": "ladder_c",
+      "matchupKey": "atoll_vs_caustica",
+      "A": "caustica",
+      "B": "atoll"
+    },
+    {
+      "id": "L02",
+      "block": "ladder_c",
+      "matchupKey": "vortica_vs_glaucus",
+      "A": "glaucus",
+      "B": "vortica"
+    },
+    {
+      "id": "L03",
+      "block": "pareto",
+      "matchupKey": "nacre_vs_suminagashi",
+      "A": "suminagashi",
+      "B": "nacre"
+    },
+    {
+      "id": "L04",
+      "block": "pareto",
+      "matchupKey": "kuroshio_vs_shoal",
+      "A": "kuroshio",
+      "B": "shoal"
+    }
+  ]
+}

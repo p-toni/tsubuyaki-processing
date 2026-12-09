@@ -67,7 +67,7 @@ After separating engineering/budget constraints from human-verified aesthetics (
 
 ## Ladder C (3D Volumetric & Multi-Physics Hybrids) and Pareto Frontier (Sub-`600 B` & `280`-Char Tweet)
 
-Extending the typed registry with 3D volumetric (`biot_savart_3d`), bidirectional multi-physics (`morpho_wave_hybrid_disk`), and ultra-compact Pareto (`bz_disk`, `vortex_dish_2d`) domains verified four new physical worlds pending blind human unsealing (`L01–L04`):
+Extending the typed registry with 3D volumetric (`biot_savart_3d`), bidirectional multi-physics (`morpho_wave_hybrid_disk`), and ultra-compact Pareto (`bz_disk`, `vortex_dish_2d`) domains verified four new physical worlds and unsealed them on a SHA-256-sealed blind human face-off ([`ladder-c-pareto-ballot.json`](../experiments/volumetric-vortex-3d-v1/ladder-c-pareto-ballot.json): `OK`, **`3/4` frontier wins**, crowning **`Vortica`**, **`Nacre`**, and **`Kuroshio`**):
 
 | Preset / World | Domain & Tier | Predicted Gzip | Actual Size | Draw Median | Grade-1 Gate | Blind Dual-Family Result |
 | --- | --- | ---: | ---: | ---: | --- | --- |
@@ -75,3 +75,9 @@ Extending the typed registry with 3D volumetric (`biot_savart_3d`), bidirectiona
 | [`atoll_hybrid_candidate` / **Atoll**](../experiments/reef-caustics-hybrid-v1/README.md) | Two-way Gray-Scott coral morphogenesis × 2D capillary-wave caustics (`micro-law`) | `1,740 B` | **`1,742 B`** (`+0.11%`) | `0.1 ms` | 9/9 (`38.56×` growth, two-way deltas `0.044` & `0.177`) | Swept control `4/4` clear & broke unanimous loss vs `Suminagashi` (Claude `sumi_a` `slight` + **`2/2` `materiality` wins**; Gemini `life` tie) |
 | [`nacre_sub600_candidate` / **Nacre**](../experiments/sub600-webgl-pareto-v1/README.md) | Pure-GPU Barkley BZ porcelain spiral waves (`<= 600 B` Pareto `micro-law`) | `599 B` | **`599 B`** (`56%` of `Suminagashi`) | `0.0 ms` | 5/5 (`cfl 0.13`, `spiralCross 41.77`, `0` ablated) | Swept control `4/4` clear & won **`2/2` Claude `materiality`** + Gemini `materiality` tie vs `Suminagashi`; honest **`PARETO_BOUNDARY_REACHED`** on 12s temporal evolution after 3 retries without relaxing `600 B` |
 | [`kuroshio_tweet_candidate` / **Kuroshio**](../experiments/tweet-webgl-law-v1/README.md) | Coupled 2D Biot-Savart 160-vortex sumi-e fluid (`tweet`, `<= 280` X-weighted) | `164 B` | **`280` weighted** (`276` raw, `164 B` gzip) | `1.7 ms` | 5/5 (`99.4%` inside, `swirlGain 0.624`, `119.5 px` defl.) | Swept control **`4/4` clear** & swept prior `280`-char champion **`Shoal` `2/2` clear (`8/8` axes)** on native-video Gemini MP4 (`0` flips) |
+
+**Unsealed Blind Human Face-Off (`L01–L04`, `manifestSha256: f95013fd...`, `OK`):**
+- **`L02` (`Vortica` vs `Glaucus`):** **`Vortica` (`clear`)** — 3D Biot-Savart glass & caustic raymarching (`1,791 B`, `0.2 ms`) dethroned Rung 9 champion `Glaucus` (`1,799 B`) to become the new overall `micro-law` champion.
+- **`L03` (`Nacre` vs `Suminagashi`):** **`Nacre` (`clear`)** — `599 B` pure-GPU Barkley BZ porcelain relief defeated `1,065 B` `Suminagashi` (`56%` of its budget), overturning `0–4` AI overall verdicts while validating Claude's `2/2` `materiality` preference.
+- **`L04` (`Kuroshio` vs `Shoal`):** **`Kuroshio` (`clear`)** — `280`-weighted-char (`164 B` gzip) coupled 2D Biot-Savart fluid dethroned `280`-char `Shoal`, matching native-video Gemini (`2/2 clear`).
+- **`L01` (`Atoll` vs `Caustica`):** **`Caustica` (`clear`)** — focused single-domain pilot-wave optical caustics (`1,795 B`) held its crown over the denser `Atoll` two-PDE hybrid (`1,742 B`), isolating optical breathing room as a hard composition constraint when merging domains.

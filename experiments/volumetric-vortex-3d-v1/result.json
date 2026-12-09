@@ -74,5 +74,15 @@
       "vs_control": { "geminiMp4": "v5 2/2 clear", "claudeStrip": "v5 2/2 clear", "flips": 0, "outcome": "WIN_4_0_CLEAR" },
       "vs_suminagashi": { "geminiMp4": "suminagashi 2/2 clear (v5 tied dynamics sumi_b)", "claudeStrip": "suminagashi 1 clear / 1 slight (v5 won composition sumi_b)", "flips": 0, "outcome": "PASS_NON_UNANIMOUS_CLEAR_LOSS" }
     }
+  },
+  "humanBlindFaceOff": {
+    "ballotFile": "ladder-c-pareto-ballot.json",
+    "manifestFile": "ladder-c-pareto-manifest.json",
+    "manifestSha256": "f95013fd1808e0159eecfa5402cc694662ceec0392ff8047f115a06e68ca0021",
+    "pairId": "L02",
+    "opponent": "Glaucus (Rung 9 Champion, 1,799 B)",
+    "winner": "vortica",
+    "margin": "clear",
+    "verdict": "HUMAN_BLIND_OVERALL_CHAMPION_DETHRONES_GLAUCUS"
   }
 }

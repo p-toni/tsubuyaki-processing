@@ -1,7 +1,7 @@
 # `Kuroshio` — True `280`-Char Coupled 2D Biot-Savart Fluid (`experiments/tweet-webgl-law-v1/`)
 
 **Frontier:** Pareto Frontier P2 (True `<= 280` X-Weighted-Character `#つぶやきProcessing`, `tier === "tweet"`)  
-**Verdict:** **`PROMOTED`** — Passes exact `280`-weighted-char length, `5/5` Grade-1 Biot-Savart coupling & confinement invariants, `0/0` strict vitality, `4/4` clear blind control sweep, and **`2/2` clear all-4-axes sweep over `280`-char `Shoal` on native-video Gemini MP4** (`0` order flips).
+**Verdict:** **`HUMAN_BLIND_TWEET_CHAMPION`** — Passes exact `280`-weighted-char length, `5/5` Grade-1 Biot-Savart coupling & confinement invariants, `0/0` strict vitality, `4/4` clear blind control sweep, **`2/2` clear all-4-axes sweep over `280`-char `Shoal` on native-video Gemini MP4**, and **defeated `Shoal` clearly (`L04`, `clear`) on the SHA-256-sealed blind human ballot**.
 
 ![Kuroshio vs Shoal comparison](comparison.jpg)
 *Top row: `Kuroshio` (`280` X-weighted chars / `164 B` gzip, coupled 2D Biot-Savart vortex fluid, frames 1, 180, 360, 540, 720). Bottom row: `Shoal` (`280` X-weighted chars, Vicsek proximity swarm).*
@@ -20,6 +20,7 @@ w=400;for(p=[],i=160;i--;)p[i]=[i*9%w,i*i%w,i%2?9:-9];draw=_=>{background(245,23
 - **Blind Swap-Pair (`0` flips across 8 trials):**
   - vs `COUPLING = 0` Control: **`4/4` CLEAR (`16/16` subscores)** across Gemini MP4 & Claude strips
   - vs `280`-char `Shoal`: **`2/2` CLEAR (`8/8` subscores) on native-video Gemini MP4**; `0/2` (`slight`/`slight`) on Claude 1-fps strips (with `Kuroshio` taking `dynamics`, `materiality`, and `composition` subscores)
+- **Blind Human Face-Off ([`ladder-c-pareto-ballot.json`](../volumetric-vortex-3d-v1/ladder-c-pareto-ballot.json): `OK`):** **`Kuroshio` (`280` weighted / `164 B` gzip) defeated `Shoal` (`280` weighted) clearly (`L04`, `clear`)**, matching native-video Gemini and claiming the undisputed `280`-character `#つぶやきProcessing` crown.
 
 ## Files
 - Frozen specification: [brief.md](brief.md)
