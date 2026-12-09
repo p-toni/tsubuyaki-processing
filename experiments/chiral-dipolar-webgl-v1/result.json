@@ -1,0 +1,91 @@
+{
+  "experiment": "chiral-dipolar-webgl-v1",
+  "title": "Chiralis",
+  "ladder": "B",
+  "world": 2,
+  "domain": "chiral-active-matter",
+  "winner": "v3.js",
+  "artifact": "chiralis.mp4",
+  "mp4Sha256": "ec87b2de41e0ccedc3947516c1913623897a8c4c108537ed7be7a4445183c4ec",
+  "verdict": "PASS_CROSS_DOMAIN_MICRO_LAW_AFTER_RETRY_1",
+  "tier": "micro-law",
+  "complexity": {
+    "rawCodePoints": 5891,
+    "nonEmptyLines": 135,
+    "jsTokenCount": 1150,
+    "combinedJsGlslTokens": 2246,
+    "canonicalBytes": 4261,
+    "gzipBytes": 1762,
+    "statementEst": 103,
+    "isPureMinification": false,
+    "baselineFile": "experiments/chiral-dipolar-webgl-v1/v1.js"
+  },
+  "render": {
+    "engine": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "resolution": "400x400",
+    "fps": 60,
+    "framesWritten": 720,
+    "drawMsMedian": 0.1,
+    "drawMsP95": 0.2,
+    "errors": []
+  },
+  "vitality": {
+    "pass": true,
+    "vetoes": [],
+    "warnings": [],
+    "overallL1": 0.07156,
+    "earlyL1": 0.06821,
+    "midL1": 0.06956,
+    "lateL1": 0.07572,
+    "lateToPeakRatio": 1,
+    "secondHalfNoveltyL1": 0.05901,
+    "firstToLastDeltaL1": 0.08645,
+    "scaleRetention4xTo1x": 1.421,
+    "varianceRetention4xTo1x": 0.881,
+    "controlWarnings": [
+      "TIGHT_LOOP_OR_PLATEAU: second-half frames closely repeat first-half states"
+    ]
+  },
+  "grade1Invariants": {
+    "script": "check-chiral-law.mjs",
+    "pass": true,
+    "maxForceSum": 6.728537760070878e-15,
+    "maxRadius": 180,
+    "minPairDist": 8.99,
+    "meanLocalAlign": 0.6961,
+    "meanChiralOrder": 0.7346,
+    "controlMeanLocalAlign": 0.1881,
+    "chainOrderGain": 0.508,
+    "meanPairwiseDivergence": 139.26,
+    "controlZerosExact": true
+  },
+  "iterations": [
+    {
+      "version": "v1.js",
+      "gzipBytes": 1493,
+      "notes": "Initial lab study; global isotropic attraction collapsed swarm into a tight central yin-yang crystal by 00:05."
+    },
+    {
+      "version": "v2.js",
+      "gzipBytes": 1463,
+      "status": "KILLED",
+      "notes": "True anisotropic dipole attraction prevented central collapse and swept control 4/4 clear, but locked into two rigid hexagonal arrays with synthetic neon trails and suffered unanimous 0-4 clear/clear loss vs Suminagashi. Killed honestly per preregistered gate."
+    },
+    {
+      "version": "v3.js",
+      "gzipBytes": 1762,
+      "status": "PROMOTED",
+      "notes": "Retry #1: tightened interaction cutoff to 60 px + amplified odd-viscosity shear + replaced neon trails with 3D specular advected molten-bronze & sapphire ferrofluid heightfield relief. Cleared 7/7 Grade-1 invariants, 0 vitality warnings (control triggers TIGHT_LOOP_OR_PLATEAU), 4/4 clear vs control, and broke unanimous clear/clear loss vs Suminagashi."
+    }
+  ],
+  "blindEvaluation": {
+    "v2_killed": {
+      "vs_control": "v2 4/4 clear (0 flips)",
+      "vs_suminagashi": "suminagashi 4/4 clear (unanimous clear/clear loss -> KILLED)"
+    },
+    "v3_promoted": {
+      "vs_control": { "geminiMp4": "v3 2/2 clear", "claudeStrip": "v3 2/2 clear", "flips": 0, "outcome": "WIN_4_0_CLEAR" },
+      "vs_suminagashi": { "geminiMp4": "suminagashi 2/2 clear", "claudeStrip": "suminagashi 1 clear / 1 slight", "flips": 0, "outcome": "PASS_NON_UNANIMOUS_CLEAR_LOSS" }
+    }
+  }
+}
