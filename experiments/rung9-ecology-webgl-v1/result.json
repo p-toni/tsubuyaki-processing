@@ -1,0 +1,107 @@
+{
+  "experiment": "rung9-ecology-webgl-v1",
+  "title": "Glaucus",
+  "rung": 9,
+  "ladder": "A",
+  "winner": "v2.js",
+  "artifact": "glaucus.mp4",
+  "mp4Sha256": "3b8f527ee1a1cf225a327f51020054d1e93311df8212968d175052800580a6fe",
+  "verdict": "MICRO_LAW_CHAMPION_BOUNDARY_REACHED_VS_LAB_STUDY",
+  "tier": "micro-law",
+  "complexity": {
+    "rawCodePoints": 5873,
+    "nonEmptyLines": 92,
+    "jsTokenCount": 1769,
+    "combinedJsGlslTokens": 2833,
+    "canonicalBytes": 3882,
+    "gzipBytes": 1799,
+    "statementEst": 155,
+    "isPureMinification": false,
+    "baselineFile": "experiments/webgl-micro-law-v1/v1.js"
+  },
+  "render": {
+    "engine": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "resolution": "400x400",
+    "fps": 60,
+    "framesWritten": 720,
+    "drawMsMedian": 0.4,
+    "drawMsP95": 0.5,
+    "errors": []
+  },
+  "vitality": {
+    "pass": true,
+    "vetoes": [],
+    "warnings": [],
+    "overallL1": 0.0677,
+    "earlyL1": 0.04915,
+    "midL1": 0.0695,
+    "lateL1": 0.08073,
+    "lateToPeakRatio": 1,
+    "secondHalfNoveltyL1": 0.07181,
+    "firstToLastDeltaL1": 0.09142,
+    "scaleRetention4xTo1x": 1.506,
+    "varianceRetention4xTo1x": 0.876,
+    "controlWarnings": [
+      "TIGHT_LOOP_OR_PLATEAU: second-half frames closely repeat first-half states"
+    ]
+  },
+  "grade1Invariants": {
+    "script": "check-rung9-law.mjs",
+    "pass": true,
+    "maxDiv": 1.8735013540549517e-12,
+    "maxSlip": 3.9968028886505635e-15,
+    "maxVortexR": 174,
+    "maxSwimR": 132,
+    "minPairDist": 116.89,
+    "combinedPath": 1713.83,
+    "vorticesTotalSpawned": 73,
+    "meanPeakWakeDiv": 221.81,
+    "minPreyRayDist": 30.06,
+    "noSensoryMinPreyRayDist": 0.46,
+    "vacuoleRatio": 65.81,
+    "controlZerosExact": true
+  },
+  "iterations": [
+    {
+      "version": "v1.js",
+      "gzipBytes": 2053,
+      "tier": "lab-study",
+      "drawMsMedian": 0.3,
+      "notes": "Initial 3-scale prototype; lanternfish lacked pairwise separation and clumped on outer rim; cyan hotspots washed out amber."
+    },
+    {
+      "version": "v2.js",
+      "gzipBytes": 1799,
+      "tier": "micro-law",
+      "drawMsMedian": 0.4,
+      "notes": "Promoted winner W*. Added Boids separation/cohesion + createFilterShader + exact gl_FragCoord zero-flip UV + RK2 midpoint advection + isotropic gradient S. Swept v1 2/2 clear on Gemini and swept v3 4/4 across both families."
+    },
+    {
+      "version": "v3.js",
+      "gzipBytes": 1798,
+      "tier": "micro-law",
+      "drawMsMedian": 0.3,
+      "notes": "Observation-led attempt with sin^4 obsidian valleys and wider Vicsek roaming pods; rejected cleanly in blind Stage 1 (v2 swept v3 4/4, 0 flips) because roaming pods fragmented along the perimeter and thinner striations read busier than v2's glossy eddies."
+    }
+  ],
+  "blindEvaluation": {
+    "stage1": {
+      "v2_vs_v1": {
+        "geminiMp4": "v2 2/2 clear (0 flips)",
+        "claudeStrip": "1-1 slight order split",
+        "selected": "v2.js"
+      },
+      "v2_vs_v3": {
+        "geminiMp4": "v2 2/2 clear (0 flips)",
+        "claudeStrip": "v2 2/2 slight (0 flips)",
+        "selected": "v2.js"
+      }
+    },
+    "stage2_v2": {
+      "vs_control": { "gemini": "v2 2/2 clear", "claude": "v2 2/2 clear", "flips": 0, "outcome": "WIN_4_0_CLEAR" },
+      "vs_aequorea": { "gemini": "v2 2/2 clear", "claude": "aequorea 2/2 slight", "flips": 0, "outcome": "SPLIT_GEMINI_CLEAR_WIN" },
+      "vs_aurelia": { "gemini": "v2 2/2 clear", "claude": "aurelia 2/2 slight", "flips": 0, "outcome": "SPLIT_GEMINI_CLEAR_WIN" },
+      "vs_noctiluca_v2": { "gemini": "noctiluca 2/2 clear", "claude": "1-1 slight tie", "flips": 0, "outcome": "BOUNDARY_REACHED_VS_LAB_STUDY" }
+    }
+  }
+}
