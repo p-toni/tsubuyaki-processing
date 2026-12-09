@@ -1,0 +1,132 @@
+{
+  "experiment": "sub600-webgl-pareto-v1",
+  "title": "Nacre — Sub-600B Pure-GPU WebGL2 Excitable Spiral-Wave PDE (Barkley BZ)",
+  "ladder": "Pareto Frontier P1",
+  "winnerCandidate": "v5.js",
+  "verdict": "PARETO_BOUNDARY_REACHED",
+  "artifact": {
+    "mp4": "nacre.mp4",
+    "mp4Sha256": "a2c21f7ac6d4db0c74e302127ed494dbad224046dac98d3db893e04f95f25c09",
+    "codeSha256": "bb33909258991f517da6ca59cb54494e5a003377994ffe4b31e98e23a3597953",
+    "frames": 720,
+    "fps": 60,
+    "resolution": "400x400",
+    "renderer": "scripts/render-p5-webgl.mjs (WebGL 2.0 Chromium)",
+    "drawMsMedian": 0.0,
+    "drawMsP95": 0.1,
+    "drawMsMax": 1.8,
+    "renderErrors": 0
+  },
+  "complexity": {
+    "baselineFile": "v1.js",
+    "baselineGzipBytes": 1170,
+    "candidateFile": "v5.js",
+    "rawCodePoints": 1201,
+    "canonicalBytes": 951,
+    "gzipBytes": 599,
+    "gzipLimit": 600,
+    "gzipReductionPct": 48.8,
+    "jsTokenCount": 226,
+    "combinedJsGlslTokens": 646,
+    "tokenLimit": 1500,
+    "statementReductionPct": 41.86,
+    "isPureMinification": false,
+    "tier": "micro-law"
+  },
+  "grade1Law": {
+    "verifier": "check-bz-law.mjs",
+    "pass": true,
+    "intact": {
+      "cflLambda": 0.13,
+      "minU": 0,
+      "maxU": 1,
+      "minV": 0.05528,
+      "maxV": 0.67843,
+      "meanFlux": 0.02509,
+      "lateFlux": 0.03072,
+      "coverage": 0.337,
+      "spiralCrossProduct": 41.771,
+      "maxDeltaFromInit": 1,
+      "hasNaN": false
+    },
+    "control": {
+      "cflLambda": 0.13,
+      "meanFlux": 0,
+      "lateFlux": 0,
+      "maxDeltaFromInit": 0,
+      "hasNaN": false
+    },
+    "checks": {
+      "cflStableOk": true,
+      "finiteBoundedOk": true,
+      "spiralPropagationOk": true,
+      "spiralTopologyOk": true,
+      "controlZeroPropagationOk": true
+    }
+  },
+  "vitality": {
+    "intact": {
+      "pass": true,
+      "vetoes": [],
+      "warnings": [],
+      "overallL1": 0.17499,
+      "earlyL1": 0.11537,
+      "midL1": 0.19072,
+      "lateL1": 0.20914,
+      "lateToPeakRatio": 1.0,
+      "motionSpikiness": 1.05,
+      "secondHalfNoveltyL1": 0.08362,
+      "firstToLastDeltaL1": 0.14357
+    },
+    "control": {
+      "pass": false,
+      "vetoes": [
+        "DEAD_STATIC: negligible frame-to-frame motion across horizon"
+      ],
+      "warnings": [
+        "LATE_FREEZE: motion in the final third drops below 8% of peak band and <0.0008 L1"
+      ]
+    }
+  },
+  "blindSwapPair": {
+    "vsControl": {
+      "gemini": {
+        "ctrl_a": { "winner": "candidate", "margin": "clear", "subscores": { "life": "candidate", "dynamics": "candidate", "materiality": "candidate", "composition": "candidate" } },
+        "ctrl_b": { "winner": "candidate", "margin": "clear", "subscores": { "life": "candidate", "dynamics": "candidate", "materiality": "candidate", "composition": "candidate" } }
+      },
+      "claude": {
+        "ctrl_a": { "winner": "candidate", "margin": "clear", "subscores": { "life": "candidate", "dynamics": "candidate", "materiality": "candidate", "composition": "candidate" } },
+        "ctrl_b": { "winner": "candidate", "margin": "clear", "subscores": { "life": "candidate", "dynamics": "candidate", "materiality": "candidate", "composition": "candidate" } }
+      },
+      "wins": 4,
+      "total": 4,
+      "orderFlips": 0,
+      "pass": true
+    },
+    "vsSuminagashi": {
+      "opponent": "experiments/continuum-flow-v1/suminagashi.mp4 (1,065 B)",
+      "gemini": {
+        "sumi_a": { "winner": "opponent", "margin": "clear", "subscores": { "life": "opponent", "dynamics": "opponent", "materiality": "tie", "composition": "opponent" } },
+        "sumi_b": { "winner": "opponent", "margin": "clear", "subscores": { "life": "opponent", "dynamics": "opponent", "materiality": "opponent", "composition": "opponent" } }
+      },
+      "claude": {
+        "sumi_a": { "winner": "opponent", "margin": "clear", "subscores": { "life": "opponent", "dynamics": "opponent", "materiality": "candidate", "composition": "opponent" } },
+        "sumi_b": { "winner": "opponent", "margin": "clear", "subscores": { "life": "opponent", "dynamics": "opponent", "materiality": "candidate", "composition": "opponent" } }
+      },
+      "wins": 0,
+      "total": 4,
+      "materialityWins": 2,
+      "materialityTies": 1,
+      "orderFlips": 0,
+      "pass": false,
+      "note": "Honest Pareto boundary at 599 B (56% of Suminagashi's 1,065 B): wins 2/2 Claude materiality and ties Gemini materiality, but a single 2-species excitable PDE cannot sustain Suminagashi's multi-scale rim-eddy evolution after second 6 without relaxing the strict <= 600 B bound. Preserved for blind human ballot."
+    }
+  },
+  "iterations": [
+    { "version": "v1.js", "gzipBytes": 1170, "status": "readable_baseline" },
+    { "version": "v2.js", "gzipBytes": 599, "status": "killed_visual_wireframe_and_neon_saturation" },
+    { "version": "v3.js", "gzipBytes": 600, "status": "killed_hard_frame1_wedge_and_dark_edge_clipping" },
+    { "version": "v4.js", "gzipBytes": 600, "status": "killed_single_periodic_spiral_after_s6" },
+    { "version": "v5.js", "gzipBytes": 599, "status": "archived_pareto_boundary_reached" }
+  ]
+}
