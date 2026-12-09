@@ -1,0 +1,103 @@
+{
+  "experiment": "wave-caustics-webgl-v1",
+  "title": "Caustica",
+  "ladder": "B",
+  "world": 3,
+  "domain": "wave-particle-pilot-wave-caustics",
+  "winner": "v3.js",
+  "artifact": "caustica.mp4",
+  "mp4Sha256": "78dffe9c20cb2a2ee1f8d2178e4b85e53db92fae896e6a2946e1d9e82c57a0c1",
+  "verdict": "PASS_CROSS_DOMAIN_MICRO_LAW_AFTER_RETRY_1",
+  "tier": "micro-law",
+  "complexity": {
+    "rawCodePoints": 6367,
+    "nonEmptyLines": 124,
+    "jsTokenCount": 1678,
+    "combinedJsGlslTokens": 2570,
+    "canonicalBytes": 4349,
+    "gzipBytes": 1795,
+    "statementEst": 151,
+    "isPureMinification": false,
+    "baselineFile": "experiments/wave-caustics-webgl-v1/v1.js"
+  },
+  "render": {
+    "engine": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "resolution": "400x400",
+    "fps": 60,
+    "framesWritten": 720,
+    "drawMsMedian": 0.1,
+    "drawMsP95": 0.2,
+    "errors": []
+  },
+  "vitality": {
+    "pass": true,
+    "vetoes": [],
+    "warnings": [],
+    "overallL1": 0.0747,
+    "earlyL1": 0.03168,
+    "midL1": 0.08615,
+    "lateL1": 0.09927,
+    "lateToPeakRatio": 1,
+    "motionSpikiness": 1.18,
+    "secondHalfNoveltyL1": 0.05949,
+    "firstToLastDeltaL1": 0.06461,
+    "scaleRetention4xTo1x": 1.755,
+    "varianceRetention4xTo1x": 0.937,
+    "controlWarnings": [
+      "TIGHT_LOOP_OR_PLATEAU: second-half frames closely repeat first-half states"
+    ]
+  },
+  "grade1Invariants": {
+    "script": "check-wave-law.mjs",
+    "pass": true,
+    "C2": 0.36,
+    "maxAbsH": 0.6267,
+    "meanWaveEnergy": 96.1325,
+    "meanWalkerPath": 534.09,
+    "maxCoord": 167.74,
+    "freeDecayRatio": 0.3801,
+    "noWaveForceMeanWalkerPath": 0,
+    "noWaveForceMeanWaveEnergy": 136.397,
+    "controlMeanWaveEnergy": 0,
+    "controlMeanWalkerPath": 0,
+    "hasNaN": false
+  },
+  "iterations": [
+    {
+      "version": "v1.js",
+      "gzipBytes": 2234,
+      "notes": "Initial lab study (14 walkers); strictly negative source caused DC offset drift and over-clipped highlights."
+    },
+    {
+      "version": "v2.js",
+      "gzipBytes": 1780,
+      "status": "KILLED",
+      "notes": "Zero-mean bounce source + restoring gravity fixed DC drift and swept control 4/4 clear (and won materiality 2/2 on Gemini vs Suminagashi), but 8 high-energy walkers saturated into bright clipped crescents early and suffered unanimous 0-4 clear/clear loss vs Suminagashi. Killed honestly per preregistered gate."
+    },
+    {
+      "version": "v3.js",
+      "gzipBytes": 1795,
+      "status": "PROMOTED",
+      "notes": "Retry #1: high-memory Faraday pilot-wave regime (6 walkers, C2=0.36, GAMMA=0.009, 0-3s resonance awakening ramp, unclipped turquoise-slate & champagne-gold Snell Jacobian optical caustics). Cleared 9/9 Grade-1 invariants, 0 vitality warnings (control flags TIGHT_LOOP_OR_PLATEAU), 4/4 clear vs control, and earned a 1-1 native-video Gemini tie vs Suminagashi (including a clear win in sumi_a and 2/2 unanimous life wins on Gemini)."
+    }
+  ],
+  "blindEvaluation": {
+    "v2_killed": {
+      "vs_control": "v2 4/4 clear (0 flips)",
+      "vs_suminagashi": "suminagashi 4/4 clear overall (v2 won materiality 2/2 on Gemini, but unanimous clear/clear loss -> KILLED)"
+    },
+    "v3_promoted": {
+      "vs_control": {
+        "geminiMp4": "v3 2/2 clear (4/4 axes both orders)",
+        "claudeStrip": "v3 2/2 clear (4/4 ctrl_a, 3/4 ctrl_b)",
+        "flips": 0,
+        "outcome": "WIN_4_0_CLEAR"
+      },
+      "vs_suminagashi": {
+        "geminiMp4": "1-1 tie (sumi_a: v3 clear [life/dynamics/materiality]; sumi_b: suminagashi clear [v3 won life 2/2])",
+        "claudeStrip": "suminagashi 2/2 clear",
+        "outcome": "PASS_GEMINI_1_1_TIE_NON_UNANIMOUS"
+      }
+    }
+  }
+}
