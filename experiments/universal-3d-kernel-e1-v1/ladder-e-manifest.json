@@ -1,0 +1,114 @@
+{
+  "schema": "ladder-e-blind-manifest-v1",
+  "createdAt": "2026-12-10T02:00:19.289Z",
+  "part1SpontaneousNaming": [
+    {
+      "id": "S01",
+      "video": "videos/s01.mp4",
+      "key": "bilateria_g64",
+      "label": "Bilateria G64 (64 B open-ended hopper)",
+      "sourceRel": "experiments/bilateral-genome-e2-v1/bilateria-g64.mp4",
+      "mp4Sha256": "a6332bf40dc5870309ffe9de6f5d0ce4e5b5f097395df694fc231f01a6279f17"
+    },
+    {
+      "id": "S02",
+      "video": "videos/s02.mp4",
+      "key": "bilateria_g160",
+      "label": "Bilateria G160 (160 B bilateral multi-material lagomorph)",
+      "sourceRel": "experiments/bilateral-genome-e2-v1/bilateria-g160.mp4",
+      "mp4Sha256": "29f796009c1b2bcdbc92fc00bac3045b876da4cbc8881551f5d882b712bc85be"
+    }
+  ],
+  "part2BlindPairs": [
+    {
+      "id": "E01",
+      "matchup": "Omnis3D helix vs Vortica",
+      "A": {
+        "key": "vortica",
+        "label": "Vortica (1,791 B 3D Champion)",
+        "sourceRel": "experiments/volumetric-vortex-3d-v1/vortica.mp4",
+        "mp4Sha256": "1f56f935d6906f000e0f29ce817e1a61b5aabd1b5e994eed8312e79b928a5307",
+        "video": "videos/e01_a.mp4"
+      },
+      "B": {
+        "key": "omnis3d_helix",
+        "label": "Omnis3D · helix (1,797 B + 32 B)",
+        "sourceRel": "experiments/universal-3d-kernel-e1-v1/helix.mp4",
+        "mp4Sha256": "83928e674faa6669330ac658bb5f49a766881d676e032e1b0044a6b8141d860c",
+        "video": "videos/e01_b.mp4"
+      }
+    },
+    {
+      "id": "E02",
+      "matchup": "Omnis3D gyroid vs Vortica",
+      "A": {
+        "key": "omnis3d_gyroid",
+        "label": "Omnis3D · gyroid (1,797 B + 32 B)",
+        "sourceRel": "experiments/universal-3d-kernel-e1-v1/gyroid.mp4",
+        "mp4Sha256": "5fe57b8ae8c023c37ff7ab1a767bd8872b6384c6be084b38f0f185d2eafdd58a",
+        "video": "videos/e02_a.mp4"
+      },
+      "B": {
+        "key": "vortica",
+        "label": "Vortica (1,791 B 3D Champion)",
+        "sourceRel": "experiments/volumetric-vortex-3d-v1/vortica.mp4",
+        "mp4Sha256": "1f56f935d6906f000e0f29ce817e1a61b5aabd1b5e994eed8312e79b928a5307",
+        "video": "videos/e02_b.mp4"
+      }
+    },
+    {
+      "id": "E03",
+      "matchup": "Omnis3D gyroid vs Suminagashi",
+      "A": {
+        "key": "suminagashi",
+        "label": "Suminagashi (1,065 B)",
+        "sourceRel": "experiments/continuum-flow-v1/suminagashi.mp4",
+        "mp4Sha256": "6208f9a4315246163896e838c10eb49d43990cd70d704e750a01c948aaf04eab",
+        "video": "videos/e03_a.mp4"
+      },
+      "B": {
+        "key": "omnis3d_gyroid",
+        "label": "Omnis3D · gyroid (1,797 B + 32 B)",
+        "sourceRel": "experiments/universal-3d-kernel-e1-v1/gyroid.mp4",
+        "mp4Sha256": "5fe57b8ae8c023c37ff7ab1a767bd8872b6384c6be084b38f0f185d2eafdd58a",
+        "video": "videos/e03_b.mp4"
+      }
+    },
+    {
+      "id": "E04",
+      "matchup": "Omnis3D soliton vs Vortica",
+      "A": {
+        "key": "omnis3d_soliton",
+        "label": "Omnis3D · soliton (1,797 B + 32 B)",
+        "sourceRel": "experiments/universal-3d-kernel-e1-v1/soliton.mp4",
+        "mp4Sha256": "c9c6d17530e858622998b32ba828ff7cfe1a191d3c52e21876c0b5565d947cd1",
+        "video": "videos/e04_a.mp4"
+      },
+      "B": {
+        "key": "vortica",
+        "label": "Vortica (1,791 B 3D Champion)",
+        "sourceRel": "experiments/volumetric-vortex-3d-v1/vortica.mp4",
+        "mp4Sha256": "1f56f935d6906f000e0f29ce817e1a61b5aabd1b5e994eed8312e79b928a5307",
+        "video": "videos/e04_b.mp4"
+      }
+    },
+    {
+      "id": "E05",
+      "matchup": "Bilateria G160 vs Vortica",
+      "A": {
+        "key": "vortica",
+        "label": "Vortica (1,791 B 3D Champion)",
+        "sourceRel": "experiments/volumetric-vortex-3d-v1/vortica.mp4",
+        "mp4Sha256": "1f56f935d6906f000e0f29ce817e1a61b5aabd1b5e994eed8312e79b928a5307",
+        "video": "videos/e05_a.mp4"
+      },
+      "B": {
+        "key": "bilateria_g160",
+        "label": "Bilateria · G160 (1,783 B + 160 B)",
+        "sourceRel": "experiments/bilateral-genome-e2-v1/bilateria-g160.mp4",
+        "mp4Sha256": "29f796009c1b2bcdbc92fc00bac3045b876da4cbc8881551f5d882b712bc85be",
+        "video": "videos/e05_b.mp4"
+      }
+    }
+  ]
+}

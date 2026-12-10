@@ -1,0 +1,34 @@
+{
+  "submittedAt": "2026-12-10T11:27:05.190Z",
+  "part1": {
+    "S01": "two little salsiches jumping",
+    "S02": "an ugly rabbit"
+  },
+  "part2": {
+    "E01": {
+      "winner": "A",
+      "margin": "tie",
+      "note": "seems im comparing two different \"things\""
+    },
+    "E02": {
+      "winner": "A",
+      "margin": "slight",
+      "note": "this one has a unique behaviour i havent seen so far"
+    },
+    "E03": {
+      "winner": "B",
+      "margin": "slight",
+      "note": ""
+    },
+    "E04": {
+      "winner": "B",
+      "margin": "clear",
+      "note": ""
+    },
+    "E05": {
+      "winner": "B",
+      "margin": "clear",
+      "note": ""
+    }
+  }
+}

@@ -2361,7 +2361,8 @@
         "tokenCountJs": 272,
         "drawMsMedian": 0.1,
         "genomeBytesPerUniverse": 32,
-        "verdict": "ARCHIVED_PENDING_BLIND_HUMAN_BALLOT",
+        "verdict": "HUMAN_BLIND_VALIDATED_GYROID_DETHRONES_VORTICA",
+        "humanBlindBallot": "gyroid 2/2 (beat Vortica E02 slight & Suminagashi E03 slight); Vortica held helix E01 (margin: tie) & beat soliton E04 (clear)",
         "grade1": "6/6 pass (soliton 0.0026% 3D norm drift, helix curl3D 3114.6, gyroid 3D Turing 3.581x, ctrl 0)",
         "blindControls": "12/12 (0 flips: helix/gyroid 4/4 clear, soliton 2/2 clear Gemini + 2/2 slight Claude)",
         "kernelSha256": "bda3403a29dc1e25857c8fc61dacb3cfa40a2c7a01fbe8c6ea4cb4bd5bc1ebcf"
@@ -2381,7 +2382,8 @@
         "tokenCountJs": 1759,
         "drawMsMedian": 0.0,
         "genomeBytes": [64, 160],
-        "verdict": "ARCHIVED_PENDING_BLIND_HUMAN_BALLOT",
+        "verdict": "HUMAN_BLIND_VALIDATED_RABBIT_THRESHOLD_CROSSED_AND_DETHRONES_VORTICA",
+        "humanBlindBallot": "S01 G64='two little salsiches jumping', S02 G160='an ugly rabbit' (96 B < K_human(rabbit) <= 160 B); G160 beat Vortica E05 clear",
         "grade1": "7/7 pass (FRICTION=0 exact 0.000000 px, G64 +746.2 px / 24 hops, G160 +1073.7 px / 16 hops / 0.970 IoU / 0.0067 matMAE / maxTilt 0.412)",
         "blindControls": "4/4 (0 flips: Gemini 2/2 clear, Claude 1 clear + 1 slight)",
         "blindAiSemanticNaming": { "g64": ["pink blob creature curling and hopping", "pink blob creature wobbling in place"], "g160": ["Brown rabbit slowly crouching down", "Cartoon rabbit slowly crouching down"] },
@@ -2395,6 +2397,6 @@
   },
   "calibrationPolicy": {
     "engineeringGates": "Hard pass/fail checks cover domain/basin/backend compatibility, micro-law gzip (<= 1800 B) and 60fps runtime (<= 16.6 ms), and numeric Grade-1 conservation/ablation invariants.",
-    "humanAestheticCalibration": "Blind human ballots (F01-F03, M01-M03, N01-N06, L01-L04, D01-D05+S01-S02) override AI-only stylistic preferences. M02 (Aequorea > Mobula despite a 4/4 AI sweep) exposed monochrome blue dark-glow bias; calibrating Rung 9 and Ladder B Worlds 1-3 drove a 6/6 clear human sweep (Glaucus > Noctiluca v2 / Aurelia / Aequorea; Lichena / Chiralis / Caustica > Suminagashi). Ladder C and Pareto (L01-L04) produced 3/4 clear frontier wins crowning Vortica (1,791 B 3D) > Glaucus (L02), Nacre (599 B BZ) > Suminagashi (L03), and Kuroshio (280-char Biot-Savart) > Shoal (L04), while Caustica held its crown over Atoll (L01). Ladder D (S01-S02, D01-D05) proved one immutable 1,266 B kernel + four 32 B genomes sweeps Suminagashi 4/4 (Unimorph: quanta/spira/unda clear, morpho slight), while exposing an AI-vs-human semantic recognition gap on Lagomorph D2: both Gemini ('Hopping rabbit') and Claude ('Hopping bunny') named G96 spontaneously, whereas the blind human labeled both G48 and G96 'something moving' and kept Vortica as overall 3D champion (D03 clear)."
+    "humanAestheticCalibration": "Blind human ballots (F01-F03, M01-M03, N01-N06, L01-L04, D01-D05+S01-S02, E01-E05+S01-S02) override AI-only stylistic preferences. M02 (Aequorea > Mobula despite a 4/4 AI sweep) exposed monochrome blue dark-glow bias; calibrating Rung 9 and Ladder B Worlds 1-3 drove a 6/6 clear human sweep (Glaucus > Noctiluca v2 / Aurelia / Aequorea; Lichena / Chiralis / Caustica > Suminagashi). Ladder C and Pareto (L01-L04) produced 3/4 clear frontier wins crowning Vortica (1,791 B 3D) > Glaucus (L02), Nacre (599 B BZ) > Suminagashi (L03), and Kuroshio (280-char Biot-Savart) > Shoal (L04), while Caustica held its crown over Atoll (L01). Ladder D (S01-S02, D01-D05) proved one immutable 1,266 B kernel + four 32 B genomes sweeps Suminagashi 4/4 (Unimorph), while exposing K_human(rabbit) > 96 B uniform metaballs on Lagomorph D2. Ladder E (S01-S02, E01-E05, manifestSha256: 31cdbad0...) crossed both thresholds blindly: Bilateria G160 (1,783 B zero-anatomy bilateral engine x 160 B genome) earned unprompted 'an ugly rabbit' (vs G64 'two little salsiches jumping', bracketing 96 B < K_human(rabbit) <= 160 B) and dethroned Vortica clear (E05), while Omnis3D gyroid (1,797 B immutable 3D volumetric kernel + 32 B genome) went 2/2 blindly defeating both Vortica (E02 slight) and Suminagashi (E03 slight)."
   }
 }

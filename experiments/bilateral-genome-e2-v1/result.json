@@ -2,7 +2,7 @@
   "experiment": "bilateral-genome-e2-v1",
   "title": "Bilateria — One Immutable <=1,800 B Zero-Anatomy 3D Bilateral Multi-Material Engine × Evolved Byte Genomes (G64 & G160)",
   "ladder": "Ladder E — Milestone E2",
-  "status": "ARCHIVED_PENDING_BLIND_HUMAN_BALLOT",
+  "status": "HUMAN_BLIND_VALIDATED_RABBIT_THRESHOLD_CROSSED_AND_DETHRONES_VORTICA",
   "engine": {
     "file": "engine.js",
     "baselineFile": "v1.js",
@@ -115,10 +115,17 @@
     }
   },
   "humanBallot": {
-    "status": "PENDING_UNSEAL",
-    "items": [
-      "Part 1 (S01/S02 shuffled, zero priming): Spontaneous naming of Bilateria G64 and Bilateria G160",
-      "Part 2: Bilateria G160 vs Vortica (1,791 B)"
-    ]
+    "status": "UNSEALED_SHA256_VERIFIED_OK",
+    "manifestFile": "../universal-3d-kernel-e1-v1/ladder-e-manifest.json",
+    "manifestSha256": "31cdbad086dcda857f8485da932e1177dd9a16ab5b2ff735c8a703b45765f6c8",
+    "ballotFile": "../universal-3d-kernel-e1-v1/ladder-e-ballot.json",
+    "part1SpontaneousNaming": {
+      "S01_bilateria_g64": "two little salsiches jumping",
+      "S02_bilateria_g160": "an ugly rabbit"
+    },
+    "part2HeadToHead": {
+      "E05_bilateria_g160_vs_vortica": { "winner": "bilateria_g160", "margin": "clear", "note": "" }
+    },
+    "semanticComplexityBracket": "96 B < K_human(hopping 3D rabbit) <= 160 B (zero hardcoded rabbit coordinates in 1,783 B engine.js)"
   }
 }

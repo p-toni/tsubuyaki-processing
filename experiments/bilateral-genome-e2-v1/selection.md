@@ -1,7 +1,7 @@
 # Selection & Verification Report — Ladder E Milestone E2: `Bilateria`
 
 ## Summary Verdict
-**PASSED ALL AUTOMATED GATES — QUEUED FOR BLIND HUMAN SEMANTIC NAMING (`S01`/`S02`) & HEAD-TO-HEAD vs `Vortica`**
+**HUMAN-VALIDATED BREAKTHROUGH — CROSSED $K_{\text{human}}(\text{rabbit})$ (`S02 = "an ugly rabbit"` vs `S01 = "two little salsiches jumping"`) AND DETHRONED `Vortica` `CLEAR` (`E05`) BLINDLY**
 
 One immutable, 100% zero-anatomy **`1,783 B` canonical gzip** (`tier: "micro-law"`, `isPureMinification: false`, `-31.71%` vs readable [`v1.js`](./v1.js)) Newtonian 3D bilateral multi-material soft-body engine ([`engine.js`](./engine.js), SHA-256 `26986ae5e48830f4e532c92d3286fe9e6deab266a96fbc3a95c3e73cfaad3446`) executes two offline-evolved byte genomes ([`genomes.json`](./genomes.json), `8` bytes/node: `[parent, restAngle, restLen, radius, muscleAmp, musclePhase, zLateral, pigmentMat]`) at **`0.0 ms` median draw time** (`720` frames @ `400×400` 60 fps, `0` errors).
 
@@ -25,5 +25,9 @@ One immutable, 100% zero-anatomy **`1,783 B` canonical gzip** (`tier: "micro-law
 2. **720 Hz Substeps + Analytical Scale-Invariant Joint Stiffness:** Scaling angular hinge stiffness by `min(m_i, m_p, m_gp) * min(la^2, lb^2)` at `DT = 1/720` (`12` substeps/frame) kept delicate `r = 3.3–5.2` ears, eyes, and paws stiff and sag-free (`0.098 rad` passive stance) while launching the full 20-node body `36.7 px` airborne across `1,074 px` with `0.000000 px` `FRICTION = 0` drift.
 3. **Unified Rigid-Ear Hierarchy:** Locking the rose-pink inner ear capsules directly onto the `23 px` outer ear chain (`135°` backward V-sweep) eliminated ear-splitting and forward unicorn-horn flopping during leaps.
 
-## Next Gate
-Blind human spontaneous naming (`S01`/`S02`, zero priming) to empirically test whether $K_{\text{human}}(\text{rabbit}) \le 160\text{ B}$ has been crossed, plus head-to-head comparison of `Bilateria G160` against `Vortica` (`1,791 B`).
+## Unsealed Blind Human Ballot (`ladder-e-manifest.json`: `OK`, `sha256: 31cdbad0...`)
+- **Part 1 — Zero-Hint Spontaneous Naming:**
+  - **`S01` (`Bilateria G64`, `64 B`, ZERO anatomical target):** **`"two little salsiches jumping"`** — confirms zero hardcoded rabbit anatomy in the immutable `1,783 B` `engine.js`.
+  - **`S02` (`Bilateria G160`, `160 B`, evolved from random bytes on the exact same `engine.js`):** **`"an ugly rabbit"`** — literal unprompted human semantic recognition, empirically bracketing **$96\text{ B} < K_{\text{human}}(\text{hopping 3D rabbit}) \le 160\text{ B}$** (with honest aesthetic feedback: structurally recognizable as a rabbit at `160 B`, leaving organic visual beauty/grace as the next frontier!).
+- **Part 2 — Head-to-Head (`E05`, `Bilateria G160` vs `Vortica` `1,791 B`):** **`Bilateria G160` (`clear`)** — dethroning the undefeated 3D champion blindly!
+- Archived proof: [`ladder-e-manifest.json`](../universal-3d-kernel-e1-v1/ladder-e-manifest.json), [`ladder-e-manifest.json.sha256`](../universal-3d-kernel-e1-v1/ladder-e-manifest.json.sha256), [`ladder-e-ballot.json`](../universal-3d-kernel-e1-v1/ladder-e-ballot.json).

@@ -2,7 +2,7 @@
   "experiment": "universal-3d-kernel-e1-v1",
   "title": "Omnis3D — One Immutable <=1,800 B 3D Volumetric Field Kernel -> Three 3D Physical Universes",
   "ladder": "Ladder E — Milestone E1",
-  "status": "ARCHIVED_PENDING_BLIND_HUMAN_BALLOT",
+  "status": "HUMAN_BLIND_VALIDATED_GYROID_DETHRONES_VORTICA",
   "kernel": {
     "file": "kernel3d.js",
     "baselineFile": "v1.js",
@@ -120,12 +120,16 @@
     }
   },
   "humanBallot": {
-    "status": "PENDING_UNSEAL",
-    "matchups": [
-      "Omnis3D · soliton vs Vortica (1,791 B)",
-      "Omnis3D · helix vs Vortica (1,791 B)",
-      "Omnis3D · gyroid vs Vortica (1,791 B)",
-      "Omnis3D · gyroid vs Suminagashi (1,065 B)"
-    ]
+    "status": "UNSEALED_SHA256_VERIFIED_OK",
+    "manifestFile": "ladder-e-manifest.json",
+    "manifestSha256": "31cdbad086dcda857f8485da932e1177dd9a16ab5b2ff735c8a703b45765f6c8",
+    "ballotFile": "ladder-e-ballot.json",
+    "results": {
+      "E01_helix_vs_vortica": { "winner": "vortica", "margin": "tie", "note": "seems im comparing two different \"things\"" },
+      "E02_gyroid_vs_vortica": { "winner": "omnis3d_gyroid", "margin": "slight", "note": "this one has a unique behaviour i havent seen so far" },
+      "E03_gyroid_vs_suminagashi": { "winner": "omnis3d_gyroid", "margin": "slight", "note": "" },
+      "E04_soliton_vs_vortica": { "winner": "vortica", "margin": "clear", "note": "" }
+    },
+    "summary": "Omnis3D gyroid went 2/2 blindly (beating both undefeated 3D champion Vortica in E02 slight and Suminagashi in E03 slight), passing the preregistered >=1/3 Vortica gate; helix earned a tie-margin lean to Vortica (E01), while Vortica beat soliton clear (E04)."
   }
 }
