@@ -204,6 +204,27 @@
         "basin": "phyla_tapered_newtonian_3d",
         "resolution": 400
       }
+    },
+    "BoussinesqThermalField": {
+      "description": "2D incompressible vorticity-streamfunction Boussinesq thermal-buoyancy plume field inside a circular optical vessel",
+      "constraints": {
+        "basin": "boussinesq_vessel_2d",
+        "resolution": 400
+      }
+    },
+    "CahnHilliardSpinodalField": {
+      "description": "Mass-conserving 2D Cahn-Hilliard spinodal phase-separation order parameter (Dekker hi+lo fp16) with active divergence-free shear",
+      "constraints": {
+        "basin": "cahn_hilliard_torus_2d",
+        "resolution": 400
+      }
+    },
+    "RFTSerpent3DState": {
+      "description": "18-node overdamped 3D Gray & Hancock Resistive Force Theory undulating swimming ribbon with anisotropic viscous drag",
+      "constraints": {
+        "basin": "rft_viscous_3d",
+        "resolution": 400
+      }
     }
   },
   "morphisms": [
@@ -2164,6 +2185,113 @@
         "realtimeGpu"
       ],
       "failureModes": []
+    },
+    {
+      "id": "g2_b1_boussinesq_convection_kernel",
+      "role": "universal_kernel",
+      "rung": "Ladder G2-B1",
+      "status": "verified_g2_zero_rescue",
+      "gzipBytesEst": 1598,
+      "drawMsEst": 0.1,
+      "inputs": [
+        "RenderBufferConfig"
+      ],
+      "outputs": [
+        "BoussinesqThermalField",
+        "FrameStream400"
+      ],
+      "domainConstraints": {
+        "basin": "boussinesq_vessel_2d",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "maxDiv < 1e-12",
+        "plumeRiseY > 0.3",
+        "buoy0ExactZeroVelocity",
+        "coupling0ZeroDelta"
+      ],
+      "ablationSwitches": [
+        "COUPLING",
+        "BUOY"
+      ],
+      "qualities": [
+        "negativeSpacePreserved",
+        "dualToneMineralPalette",
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "g2_b2_cahn_hilliard_spinodal_kernel",
+      "role": "universal_kernel",
+      "rung": "Ladder G2-B2",
+      "status": "verified_g2_zero_rescue",
+      "gzipBytesEst": 1604,
+      "drawMsEst": 0.2,
+      "inputs": [
+        "RenderBufferConfig"
+      ],
+      "outputs": [
+        "CahnHilliardSpinodalField",
+        "FrameStream400"
+      ],
+      "domainConstraints": {
+        "basin": "cahn_hilliard_torus_2d",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "massConservationDrift < 1e-3",
+        "maxDivU < 1e-12",
+        "spinodalCoarseningStdGrowth >= 5x",
+        "coupling0ZeroDelta"
+      ],
+      "ablationSwitches": [
+        "COUPLING"
+      ],
+      "qualities": [
+        "negativeSpacePreserved",
+        "dualToneMineralPalette",
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "g2_b3_rft_serpent_3d_kernel",
+      "role": "universal_kernel",
+      "rung": "Ladder G2-B3",
+      "status": "verified_g2_zero_rescue",
+      "gzipBytesEst": 1606,
+      "drawMsEst": 0.1,
+      "inputs": [
+        "RenderBufferConfig"
+      ],
+      "outputs": [
+        "RFTSerpent3DState",
+        "FrameStream400"
+      ],
+      "domainConstraints": {
+        "basin": "rft_viscous_3d",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "netDispXZ_px >= 200",
+        "aniso0ExactZeroNetThrust",
+        "impulse0ExactZeroMotion"
+      ],
+      "ablationSwitches": [
+        "IMPULSE",
+        "ANISO"
+      ],
+      "qualities": [
+        "articulatedSilhouette",
+        "negativeSpacePreserved",
+        "dualToneMineralPalette",
+        "realtimeGpu"
+      ],
+      "failureModes": []
     }
   ],
   "presets": {
@@ -2526,6 +2654,69 @@
       },
       "morphisms": [
         "phyla_f2_tapered_multispecies_kernel",
+        "shell_webgl_p5_scaffolding"
+      ]
+    },
+    "g2_b1_convection_candidate": {
+      "title": "Ladder G2-B1 Convection (Zero-Rescue Autonomous 1,788 B Boussinesq Thermal-Buoyancy Plumes)",
+      "targetTier": "micro-law",
+      "experiment": "experiments/modeb-unseen-g2-v1/b1-convection",
+      "empiricalMeasured": {
+        "winner": "law.js",
+        "gzipBytes": 1788,
+        "tokenCountJs": 351,
+        "drawMsMedian": 0.1,
+        "attemptsUsed": 2,
+        "parentRescues": 0,
+        "verdict": "VERIFIED_ZERO_RESCUE_AWAITING_BLIND_HUMAN_BALLOT",
+        "grade1": "7/7 pass (maxDiv=2.22e-16, plumeRiseY=0.6875, BUOY=0 exact 0, COUPLING=0 exact 0)",
+        "blindControls": "4/4 clear (0 flips across dual-timescale Claude + Gemini MP4)",
+        "lawSha256": "b89877e8144fc96875f8dd67bef06a48402385e5ed63f819f187f5ae1ae93ed7"
+      },
+      "morphisms": [
+        "g2_b1_boussinesq_convection_kernel",
+        "shell_webgl_p5_scaffolding"
+      ]
+    },
+    "g2_b2_spinodal_candidate": {
+      "title": "Ladder G2-B2 Spinodal (Zero-Rescue Autonomous 1,794 B Dekker-Compensated Cahn-Hilliard Coarsening)",
+      "targetTier": "micro-law",
+      "experiment": "experiments/modeb-unseen-g2-v1/b2-spinodal",
+      "empiricalMeasured": {
+        "winner": "law.js",
+        "gzipBytes": 1794,
+        "tokenCountJs": 359,
+        "drawMsMedian": 0.2,
+        "attemptsUsed": 3,
+        "parentRescues": 0,
+        "verdict": "VERIFIED_ZERO_RESCUE_AWAITING_BLIND_HUMAN_BALLOT",
+        "grade1": "10/10 pass (Dekker hi+lo fp16 mass drift 1.597e-8, maxDivU=4.34e-19, std 21.15x, COUPLING=0 exact 0)",
+        "blindControls": "4/4 clear (0 flips across dual-timescale Claude + Gemini MP4)",
+        "lawSha256": "0c018e7c0a3d32f3f14568504032a1c1af43ae2118180f95fd323a7e9aec827d"
+      },
+      "morphisms": [
+        "g2_b2_cahn_hilliard_spinodal_kernel",
+        "shell_webgl_p5_scaffolding"
+      ]
+    },
+    "g2_b3_serpent_candidate": {
+      "title": "Ladder G2-B3 Serpent (Zero-Rescue Autonomous 1,796 B 3D Viscous RFT Undulating Sea-Serpent)",
+      "targetTier": "micro-law",
+      "experiment": "experiments/modeb-unseen-g2-v1/b3-serpent",
+      "empiricalMeasured": {
+        "winner": "law.js",
+        "gzipBytes": 1796,
+        "tokenCountJs": 1035,
+        "drawMsMedian": 0.1,
+        "attemptsUsed": 4,
+        "parentRescues": 0,
+        "verdict": "VERIFIED_ZERO_RESCUE_AWAITING_BLIND_HUMAN_BALLOT",
+        "grade1": "10/10 pass (netDispXZ=630.42 px, maxInternalForceSum=8.51e-15, ANISO=0 exact 0.000000 px thrust, IMPULSE=0 exact 0)",
+        "blindControls": "4/4 clear (0 flips across dual-timescale Claude + Gemini MP4)",
+        "lawSha256": "2c64f2eefcdfa8a03acb5861ce9453b2448ba2d37d12f885ffde6c06a87bd087"
+      },
+      "morphisms": [
+        "g2_b3_rft_serpent_3d_kernel",
         "shell_webgl_p5_scaffolding"
       ]
     }

@@ -255,3 +255,24 @@ test('Ladder F (Genesis3D F1 48^3 self-advecting kernel & Phyla F2 tapered multi
   assert.equal(illegalCrossF.pass, false);
   assert.ok(illegalCrossF.domainErrors.some((e) => e.includes('DOMAIN_BASIN_MISMATCH')));
 });
+
+test('Ladder G2 zero-rescue unseen presets (B1 convection, B2 spinodal, B3 3D RFT serpent) pass strict micro-law checks', () => {
+  for (const key of ['g2_b1_convection_candidate', 'g2_b2_spinodal_candidate', 'g2_b3_serpent_candidate']) {
+    const res = verifyComposition(catalog, catalog.presets[key]);
+    assert.equal(res.pass, true, `${key} should pass`);
+    assert.equal(res.actualTier, 'micro-law', `${key} should be micro-law`);
+    assert.ok(res.totalGzipBytes <= 1800, `${key} gzip <= 1800`);
+    assert.ok(res.qualities.includes('dualToneMineralPalette'), `${key} dualToneMineralPalette`);
+  }
+  const illegalCrossG = verifyComposition(catalog, {
+    title: 'Illegal B1 Boussinesq convection spliced into B3 3D RFT serpent',
+    targetTier: 'micro-law',
+    morphisms: [
+      'g2_b1_boussinesq_convection_kernel',
+      'g2_b3_rft_serpent_3d_kernel',
+      'shell_webgl_p5_scaffolding',
+    ],
+  });
+  assert.equal(illegalCrossG.pass, false);
+  assert.ok(illegalCrossG.domainErrors.some((e) => e.includes('DOMAIN_BASIN_MISMATCH')));
+});
