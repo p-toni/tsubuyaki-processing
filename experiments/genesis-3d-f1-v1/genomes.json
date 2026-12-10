@@ -1,0 +1,20 @@
+{
+  "schema": "genesis3d-f1-genomes-v1",
+  "description": "Three 10-float (40-byte) 3D symmetry + self-advection genomes [Du, Dv, Dx, mu, om, al, be, ga, chi, eta] driving ONE immutable 48x48x48 WebGL2 3D field kernel (kernel48.js) with zero code edits.",
+  "genomeFloatCount": 10,
+  "genomeBytesFloat32": 40,
+  "universes": {
+    "vascular": {
+      "label": "48^3 Self-Advecting 3D Turing Vascular Coral Sculpture",
+      "G": [0.16, 1.38, 0.0, 0.94, 1.06, 0.82, 0.0, -1.08, 2.6, 3.2]
+    },
+    "mitosis": {
+      "label": "48^3 Chemotactic + Madelung Self-Dividing 3D Living Protocells",
+      "G": [0.22, 0.68, 0.24, 0.88, 1.42, 0.80, 1.35, 0.32, -2.4, 3.2]
+    },
+    "toroid": {
+      "label": "48^3 Chiral Self-Advecting 3D Helical Scroll Filaments",
+      "G": [0.52, 0.52, -0.40, 1.08, -1.30, 0.86, 1.48, 1.08, 1.4, 2.6]
+    }
+  }
+}

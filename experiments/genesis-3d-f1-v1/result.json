@@ -1,0 +1,143 @@
+{
+  "experiment": "genesis-3d-f1-v1",
+  "title": "Genesis3D — One Immutable 1,800 B 48^3 Self-Advecting 3D Volumetric Continuum Kernel -> Three 3D Physical Worlds",
+  "ladder": "Ladder F — Milestone F1",
+  "status": "VERIFIED_AWAITING_BLIND_HUMAN_BALLOT",
+  "kernel": {
+    "file": "kernel48.js",
+    "baselineFile": "v1.js",
+    "sha256": "8f61f93a2a928e6b282884f00c4124b26a9327a82e4763dcb943a4e390442d14",
+    "tier": "micro-law",
+    "gzipBytes": 1800,
+    "canonicalBytes": 3377,
+    "tokenCount": 310,
+    "baselineGzipBytes": 2821,
+    "gzipReductionPct": 36.19,
+    "isPureMinification": false,
+    "volumeGrid": "48x48x48 packed into 384x288 (8x6 slices) HALF_FLOAT FBO with LINEAR textureFiltering (3.375x Omnis3D voxels)",
+    "selfAdvectionLaw": "u(psi) = ADVECT * (chi * Re(psi* grad psi) + eta * Im(psi* grad psi)) = ADVECT * (chi*(u*grad u + v*grad v) + eta*(u*grad v - v*grad u))"
+  },
+  "genomeSpec": {
+    "file": "genomes.json",
+    "floatCount": 10,
+    "bytesFloat32": 40,
+    "fields": ["Du", "Dv", "Dx", "mu", "om", "al", "be", "ga", "chi", "eta"]
+  },
+  "grade1": {
+    "script": "check-genesis3d-law.mjs",
+    "pass": true,
+    "checks": {
+      "singleImmutable48Kernel40BGenomesOk": true,
+      "allFiniteBounded48Ok": true,
+      "selfAdvectionCausalImpactAll3Ok": true,
+      "vascular3DTuringGrowthOk": true,
+      "mitosis3DSelfDividingCurlAndFluxOk": true,
+      "toroid3DChiralScrollCurlAndFluxOk": true,
+      "controlZero3DEvolutionOk": true
+    },
+    "turing3D": {
+      "Dx": 0,
+      "trJ0": -0.14,
+      "detJ0": 0.1084,
+      "minDetJk": -1.3231,
+      "turingUnstable": true
+    },
+    "universes": {
+      "vascular": {
+        "G": [0.16, 1.38, 0.0, 0.94, 1.06, 0.82, 0.0, -1.08, 2.6, 3.2],
+        "maxAbs": 1.7109,
+        "growthRatio": 2.676,
+        "curl3D": 152.14,
+        "meanSpeed3D": 0.0354,
+        "advect0MeanSpeed3D": 0,
+        "advectDeltaL2": 0.07529,
+        "mp4": "vascular.mp4",
+        "mp4Sha256": "69436a323a38c4cb07d1853f176338de9fc2858d67c2f353df364ea291107fa1",
+        "drawMsMedian": 0.1,
+        "vitalityStrictPass": true,
+        "vitalityVetoes": 0,
+        "vitalityWarnings": 0,
+        "varianceRetention4xTo1x": 0.966
+      },
+      "mitosis": {
+        "G": [0.22, 0.68, 0.24, 0.88, 1.42, 0.80, 1.35, 0.32, -2.4, 3.2],
+        "maxAbs": 1.7231,
+        "growthRatio": 3.274,
+        "curl3D": 4681.91,
+        "lateFlux": 0.00298,
+        "meanSpeed3D": 0.16373,
+        "advect0MeanSpeed3D": 0,
+        "advectDeltaL2": 0.40667,
+        "mp4": "mitosis.mp4",
+        "mp4Sha256": "6c9e30a11a84fbc25ba01413dce2024f8bbffe9bf506034da8719bb0b1cf2fb9",
+        "drawMsMedian": 0.1,
+        "vitalityStrictPass": true,
+        "vitalityVetoes": 0,
+        "vitalityWarnings": 0,
+        "varianceRetention4xTo1x": 0.986
+      },
+      "toroid": {
+        "G": [0.52, 0.52, -0.40, 1.08, -1.30, 0.86, 1.48, 1.08, 1.4, 2.6],
+        "maxAbs": 1.7174,
+        "growthRatio": 4.269,
+        "curl3D": 6710.54,
+        "lateFlux": 0.01126,
+        "meanSpeed3D": 0.22041,
+        "advect0MeanSpeed3D": 0,
+        "advectDeltaL2": 0.64131,
+        "mp4": "toroid.mp4",
+        "mp4Sha256": "274c953037ec137aa37ca155fffb02de0323688829bc76522073dccbecf81622",
+        "drawMsMedian": 0.1,
+        "vitalityStrictPass": true,
+        "vitalityVetoes": 0,
+        "vitalityWarnings": 0,
+        "lateToPeakRatio": 0.951,
+        "varianceRetention4xTo1x": 0.975
+      }
+    },
+    "controlCoupling0": {
+      "maxDeltaFromInit": 0,
+      "meanFlux": 0,
+      "meanSpeed3D": 0,
+      "mp4Sha256": "c7181ed59cb44751821e80d09daeab114e6958acfcb1a978523dc901266a7037",
+      "vitalityStrictPass": false,
+      "vitalityVetoes": ["DEAD_STATIC"],
+      "vitalityWarnings": ["LATE_FREEZE"]
+    }
+  },
+  "blindSwapPairVsControl": {
+    "totalTrials": 12,
+    "wins": 12,
+    "flips": 0,
+    "clearWins": 12,
+    "slightWins": 0,
+    "byUniverse": {
+      "vascular": {
+        "geminiMp4": ["clear", "clear"],
+        "claudeStrip": ["clear", "clear"],
+        "wins": 4,
+        "flips": 0
+      },
+      "mitosis": {
+        "geminiMp4": ["clear", "clear"],
+        "claudeStrip": ["clear", "clear"],
+        "wins": 4,
+        "flips": 0
+      },
+      "toroid": {
+        "geminiMp4": ["clear", "clear"],
+        "claudeStrip": ["clear", "clear"],
+        "wins": 4,
+        "flips": 0
+      }
+    }
+  },
+  "humanBallot": {
+    "status": "PENDING_BLIND_HUMAN_BALLOT",
+    "scheduledPairs": [
+      "Genesis3D vascular vs Omnis3D gyroid",
+      "Genesis3D mitosis vs Omnis3D gyroid",
+      "Genesis3D toroid vs Vortica"
+    ]
+  }
+}
