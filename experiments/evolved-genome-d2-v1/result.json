@@ -1,0 +1,92 @@
+{
+  "experiment": "evolved-genome-d2-v1",
+  "title": "Lagomorph — Immutable 1,772 B Newtonian 3D Engine × Offline-Evolved Byte Genomes (48 B vs 96 B)",
+  "rung": "Ladder D · Milestone D2",
+  "date": "2026-12-09",
+  "status": "ARCHIVED_LOCAL_PENDING_HUMAN_BALLOT",
+  "engine": {
+    "file": "engine.js",
+    "sha256": "e25a90e70b5ceec872639feea2ee1949ac89ee2a61e2a3b3db9cc9709eaa6545",
+    "baselineFile": "v1.js",
+    "tier": "micro-law",
+    "gzipBytes": 1772,
+    "baselineGzipBytes": 2482,
+    "gzipReductionPct": 28.61,
+    "rawCodePoints": 5600,
+    "tokenCountJs": 1745,
+    "isPureMinification": false,
+    "zeroHardcodedSpeciesAnatomy": true,
+    "renderer": "3D sphere-traced smooth-union capsule ceramic SDF + soft shadows + backlit SSS"
+  },
+  "genomes": {
+    "g48": {
+      "bytes": 48,
+      "nodes": 8,
+      "objective": "Open-ended Newtonian hopping locomotion only (zero anatomical target)",
+      "mp4": "lagomorph-g48.mp4",
+      "mp4Sha256": "ff63b58f38c541ecbf213c54312817a7509206a67c06db35821a39fcbbc6fc05"
+    },
+    "g96": {
+      "bytes": 96,
+      "nodes": 16,
+      "objective": "Ontogenetic Evo-Devo lagomorph silhouette + full 720-frame cyclic Newtonian hopping gait",
+      "mp4": "lagomorph-g96.mp4",
+      "mp4Sha256": "b0d944d98485f75a49efe733e3be3cd6ba69624b25bdb07e90e0e73dbebd827d"
+    }
+  },
+  "render": {
+    "renderer": "scripts/render-p5-webgl.mjs",
+    "frames": 720,
+    "fps": 60,
+    "size": "400x400",
+    "drawMsMedian": 0.1,
+    "errors": 0
+  },
+  "grade1": {
+    "verifier": "check-lagomorph-law.mjs",
+    "pass": true,
+    "checksPassed": 7,
+    "checksTotal": 7,
+    "g48Intact": { "travelX": 528.6891, "airborneFrac": 0.4611, "hops": 43, "hopLift": 15.1 },
+    "g48Impulse0": { "travelX": 0.8675, "airborneFrac": 0, "hops": 0 },
+    "g48Friction0": { "travelX": 0, "airborneFrac": 0.4556, "hops": 40 },
+    "g96Intact": { "travelX": 925.4663, "airborneFrac": 0.3375, "hops": 19, "hopLift": 28.79, "maxFootClear": 27.11, "maxTilt": 0.599 },
+    "g96Impulse0": { "travelX": -1.331, "airborneFrac": 0, "hops": 0 },
+    "g96Friction0": { "travelX": 0, "airborneFrac": 0.325, "hops": 43 },
+    "evolution": {
+      "g48FitnessGain": 1601.57,
+      "g96MorphRawIoU": [0.2902, 0.885],
+      "g96GaitFitnessGain": 6411.73
+    }
+  },
+  "vitalityStrict": {
+    "g48": { "pass": true, "vetoes": 0, "warnings": 0, "overallL1": 0.01006, "lateToPeakRatio": 0.871, "varianceRetention4xTo1x": 0.968 },
+    "g96": { "pass": true, "vetoes": 0, "warnings": 0, "overallL1": 0.02044, "lateToPeakRatio": 0.983, "varianceRetention4xTo1x": 0.954 },
+    "controlImpulse0": { "passStrict": false, "warnings": ["LATE_FREEZE", "TIGHT_LOOP_OR_PLATEAU"], "lateL1": 0.00035, "lateToPeakRatio": 0.073 }
+  },
+  "blindEvaluations": {
+    "g96VsImpulse0Control": {
+      "geminiMp4": "2/2 clear",
+      "claudeStrip": "2/2 clear",
+      "total": "4/4 clear",
+      "flips": 0
+    },
+    "zeroHintBlindSemanticNaming": {
+      "g48": {
+        "geminiMp4": { "label": "squirming blob", "description": "A glossy, peach-colored 3D form made of fused rounded lobes tilts, stretches, and undulates in place above a ground plane like a soft-bodied organism squirming." },
+        "claudeStrip": { "label": "Hopping blob", "description": "A peach-colored, lumpy, multi-lobed blob tumbles and bounces along a foggy gridded floor, tilting and deforming as it lands and pushes off in a hopping or rolling motion." }
+      },
+      "g96": {
+        "geminiMp4": { "label": "Hopping rabbit", "description": "A smooth, glossy peach-colored 3D rabbit form stretches upward from a crouch into an airborne hop while slowly turning." },
+        "claudeStrip": { "label": "Hopping bunny", "description": "A pinkish, blobby 3D rabbit-like form with long ears hops or bounds across the frames, tilting and pitching its body and ears upward and back as it leaps and lands." }
+      }
+    }
+  },
+  "humanBallot": {
+    "status": "PENDING_CONSOLIDATED_LADDER_D_BALLOT",
+    "tests": [
+      "Blind semantic naming on G48 and G96 (shuffled S01/S02)",
+      "Blind head-to-head face-off: G96 vs Vortica (1,791 B)"
+    ]
+  }
+}
