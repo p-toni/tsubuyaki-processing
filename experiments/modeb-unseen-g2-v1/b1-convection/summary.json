@@ -1,0 +1,101 @@
+{
+  "brief": "b1-convection",
+  "title": "Boussinesq Thermal-Buoyancy Convection Plumes",
+  "category": "optical-fluid",
+  "status": "PASS",
+  "attemptsUsed": 2,
+  "maxAttemptsBudget": 4,
+  "promotedAttempt": 2,
+  "controlVar": "COUPLING",
+  "physicsLaw": {
+    "formulation": "2D incompressible Boussinesq vorticity-streamfunction PDE (T, omega, psi) in a circular free-slip optical vessel (R=0.445) on a 144x144 WebGL2 FLOAT/LINEAR ping-pong FBO",
+    "equations": [
+      "u = (d(psi)/dy, -d(psi)/dx), exact discrete div(u) = 0",
+      "lap(psi) = -omega (22 warm-started Jacobi passes/frame, psi = 0 for r >= R)",
+      "d(omega)/dt + (u . grad)omega = NU * lap(omega) - DRAG * omega + BUOY * dT/dx",
+      "dT/dt + (u . grad)T = KAPPA * lap(T) - COOL_BG * T + boundary hearth/dome relaxation"
+    ],
+    "autonomousZeroTimeClock": true,
+    "ablationBehavior": "globalThis.COUPLING = 0 skips advection, baroclinic torque, thermal forcing, and Poisson updates identically, leaving all 720 frames frozen at the quiescent Frame-1 stratified vessel state."
+  },
+  "artifacts": {
+    "baseline": "experiments/modeb-unseen-g2-v1/b1-convection/v1.js",
+    "candidate": "experiments/modeb-unseen-g2-v1/b1-convection/law.js",
+    "verifier": "experiments/modeb-unseen-g2-v1/b1-convection/check-law.mjs",
+    "video": "experiments/modeb-unseen-g2-v1/b1-convection/b1-convection.mp4",
+    "keyframes": "experiments/modeb-unseen-g2-v1/b1-convection/keyframes.jpg",
+    "verifyReport": "experiments/modeb-unseen-g2-v1/b1-convection/verify/verify-report.json",
+    "claudeCausalReport": "experiments/modeb-unseen-g2-v1/b1-convection/verify/claude-causal.json",
+    "attemptsLog": "experiments/modeb-unseen-g2-v1/b1-convection/attempts.json"
+  },
+  "hashes": {
+    "candidateSha256": "b89877e8144fc96875f8dd67bef06a48402385e5ed63f819f187f5ae1ae93ed7",
+    "intactMp4Sha256": "f7cd672c6b9ceaa841808104d4f0131cca76f45ca3940aac68433d1e21883f88",
+    "controlMp4Sha256": "9c64dd85e63878dae14074c357e17c103bfd60de8173c79f7d0a3d08f3b4c23d"
+  },
+  "metrics": {
+    "complexity": {
+      "tier": "micro-law",
+      "gzipBytes": 1788,
+      "maxGzipBytes": 1800,
+      "tokenCount": 351,
+      "maxTokenCount": 4500,
+      "baselineGzipBytes": 2379,
+      "gzipReductionPct": 24.84,
+      "statementReductionPct": 43.55,
+      "isPureMinification": false
+    },
+    "runtime": {
+      "glVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "framesWritten": 720,
+      "fps": 60,
+      "resolution": "400x400",
+      "drawMsMedian": 0.1,
+      "drawMsP95": 0.2,
+      "drawMsMax": 1.1,
+      "errors": 0
+    },
+    "grade1": {
+      "pass": true,
+      "checksPassed": 7,
+      "checksTotal": 7,
+      "cflThermal": 0.01104,
+      "cflViscous": 0.023,
+      "hasNaN": false,
+      "maxDiv": "2.22e-16",
+      "meanSpeed": 0.69663,
+      "meanAbsOmega": 0.09646,
+      "meanHeatFluxVT": 0.07048,
+      "plumeRiseY": 0.6875,
+      "maxHotY": 0.4063,
+      "lateMeanDelta": 0.00796,
+      "zeroBuoyMeanSpeed": 0,
+      "zeroBuoyHeatFluxVT": 0,
+      "controlMaxDeltaFromInit": 0
+    },
+    "vitality": {
+      "intactPass": true,
+      "intactVetoes": 0,
+      "intactWarnings": 0,
+      "overallL1": 0.08202,
+      "earlyL1": 0.0673,
+      "midL1": 0.09182,
+      "lateL1": 0.08585,
+      "lateToPeakRatio": 0.935,
+      "motionSpikiness": 1.19,
+      "secondHalfNoveltyL1": 0.08832,
+      "varianceRetention4xTo1x": 0.968,
+      "controlPass": false,
+      "controlVetoes": ["DEAD_STATIC"],
+      "controlWarnings": ["LATE_FREEZE"],
+      "motionRatio": 0.0005
+    },
+    "claudeCausal": {
+      "pass": true,
+      "wins": 2,
+      "flips": 0,
+      "fwd": { "winner": "A", "margin": "clear" },
+      "rev": { "winner": "B", "margin": "clear" }
+    }
+  }
+}

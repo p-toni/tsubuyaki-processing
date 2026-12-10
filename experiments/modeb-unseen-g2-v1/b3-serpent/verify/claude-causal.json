@@ -1,0 +1,15 @@
+{
+  "pass": true,
+  "wins": 2,
+  "flips": 0,
+  "fwd": {
+    "winner": "A",
+    "margin": "clear",
+    "reason": "Sheet A shows continuous sinusoidal body-wave undulation with progressive posture changes and lateral translation across all 24 frames; Sheet B shows a rigid straight rod with no body deformation whatsoever across all rows, indicating a collapsed/frozen physical state."
+  },
+  "rev": {
+    "winner": "B",
+    "margin": "clear",
+    "reason": "Sheet B shows a serpentine body continuously changing curvature and translating across both timescales, while Sheet A's rigid rod-shaped body merely drifts with no deformation — a static object in motion rather than genuine physical evolution."
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "schema": "autonomous-loop-verify-v1",
+  "verifiedAt": "2026-12-10T13:36:45.948Z",
+  "baselinePath": "/Users/ptoni/.gemini/antigravity/scratch/tsubuyaki-processing/experiments/modeb-unseen-g2-v1/b3-serpent/v1.js",
+  "candidatePath": "/Users/ptoni/.gemini/antigravity/scratch/tsubuyaki-processing/experiments/modeb-unseen-g2-v1/b3-serpent/law.js",
+  "candidateSha256": "2c64f2eefcdfa8a03acb5861ce9453b2448ba2d37d12f885ffde6c06a87bd087",
+  "controlVar": "IMPULSE",
+  "gates": {
+    "complexityOk": true,
+    "controlSwitchPresentOk": true,
+    "renderIntactOk": true,
+    "renderControlOk": true,
+    "vitalityAndCausalCollapseOk": true
+  },
+  "reasons": [],
+  "complexity": {
+    "baseline": {
+      "file": "experiments/modeb-unseen-g2-v1/b3-serpent/v1.js",
+      "rawCodePoints": 18479,
+      "xWeightedLength": 18479,
+      "nonEmptyLines": 459,
+      "tokenCount": 2353,
+      "canonicalBytes": 12550,
+      "gzipBytes": 3977,
+      "statementEst": 271,
+      "tier": "lab-study"
+    },
+    "candidate": {
+      "file": "experiments/modeb-unseen-g2-v1/b3-serpent/law.js",
+      "rawCodePoints": 4813,
+      "xWeightedLength": 4813,
+      "nonEmptyLines": 72,
+      "tokenCount": 1035,
+      "canonicalBytes": 3523,
+      "gzipBytes": 1796,
+      "statementEst": 78,
+      "tier": "micro-law"
+    },
+    "deltas": {
+      "rawCharReductionPct": 73.95,
+      "tokenReductionPct": 56.01,
+      "canonicalReductionPct": 71.93,
+      "gzipReductionPct": 54.84,
+      "statementReductionPct": 71.22,
+      "isPureMinification": false
+    }
+  },
+  "render": {
+    "intact": {
+      "sketch": "experiments/modeb-unseen-g2-v1/b3-serpent/verify/_run_intact.js",
+      "out": "experiments/modeb-unseen-g2-v1/b3-serpent/verify/intact.mp4",
+      "mp4Sha256": "31683182b63c864904cb145e40dd4f11ee30d99caa556c33b68989ba6eb39de9",
+      "framesWritten": 720,
+      "frameCount": 720,
+      "drawCalls": 720,
+      "drawMsMedian": 0.1,
+      "drawMsP95": 0.2,
+      "drawMsMax": 4.2,
+      "glVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "errors": []
+    },
+    "control": {
+      "sketch": "experiments/modeb-unseen-g2-v1/b3-serpent/verify/_run_control.js",
+      "out": "experiments/modeb-unseen-g2-v1/b3-serpent/verify/control.mp4",
+      "mp4Sha256": "92e4dc4db23ff59462d142ac19d7a5f60d1bbd314fb6bf89aad5d112ba3f2919",
+      "framesWritten": 720,
+      "frameCount": 720,
+      "drawCalls": 720,
+      "drawMsMedian": 0.1,
+      "drawMsP95": 0.2,
+      "drawMsMax": 2.1,
+      "glVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "errors": []
+    }
+  },
+  "vitality": {
+    "intact": {
+      "input": "experiments/modeb-unseen-g2-v1/b3-serpent/verify/intact.mp4",
+      "sampledFrames": 24,
+      "motion": {
+        "overallL1": 0.06593,
+        "earlyL1": 0.05291,
+        "midL1": 0.0714,
+        "lateL1": 0.0718,
+        "lateToPeakRatio": 1,
+        "motionSpikiness": 1.03
+      },
+      "temporalEvolution": {
+        "secondHalfNoveltyL1": 0.07809,
+        "firstToLastDeltaL1": 0.10831
+      },
+      "multiscaleComplexity": {
+        "scale1x": 0.1939,
+        "scale2x": 0.2791,
+        "scale4x": 0.4026,
+        "scaleRetention4xTo1x": 2.077,
+        "varianceRetention4xTo1x": 0.973
+      },
+      "vetoes": [],
+      "warnings": [],
+      "pass": true,
+      "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+    },
+    "control": {
+      "input": "experiments/modeb-unseen-g2-v1/b3-serpent/verify/control.mp4",
+      "sampledFrames": 24,
+      "motion": {
+        "overallL1": 0.00012,
+        "earlyL1": 0.00002,
+        "midL1": 0.00038,
+        "lateL1": 0,
+        "lateToPeakRatio": 0.002,
+        "motionSpikiness": 2095.94
+      },
+      "temporalEvolution": {
+        "secondHalfNoveltyL1": 0,
+        "firstToLastDeltaL1": 0.00073
+      },
+      "multiscaleComplexity": {
+        "scale1x": 0.1927,
+        "scale2x": 0.283,
+        "scale4x": 0.4142,
+        "scaleRetention4xTo1x": 2.15,
+        "varianceRetention4xTo1x": 0.975
+      },
+      "vetoes": [
+        "DEAD_STATIC: negligible frame-to-frame motion across horizon"
+      ],
+      "warnings": [
+        "LATE_FREEZE: motion in the final third drops below 8% of peak band and <0.0008 L1"
+      ],
+      "pass": false,
+      "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+    },
+    "causal": {
+      "pass": true,
+      "reasons": [],
+      "ctrlFailedStrict": true,
+      "motionRatio": 0.0018
+    }
+  },
+  "media": {
+    "intact": {
+      "macroPath": "experiments/modeb-unseen-g2-v1/b3-serpent/verify/intact_macro_1fps.jpg",
+      "microPath": "experiments/modeb-unseen-g2-v1/b3-serpent/verify/intact_micro_12fps.jpg",
+      "dualPath": "experiments/modeb-unseen-g2-v1/b3-serpent/verify/intact_dual.jpg",
+      "rowPath": "experiments/modeb-unseen-g2-v1/b3-serpent/verify/intact_keyframes_5x1.jpg"
+    },
+    "control": {
+      "macroPath": "experiments/modeb-unseen-g2-v1/b3-serpent/verify/control_macro_1fps.jpg",
+      "microPath": "experiments/modeb-unseen-g2-v1/b3-serpent/verify/control_micro_12fps.jpg",
+      "dualPath": "experiments/modeb-unseen-g2-v1/b3-serpent/verify/control_dual.jpg",
+      "rowPath": "experiments/modeb-unseen-g2-v1/b3-serpent/verify/control_keyframes_5x1.jpg"
+    }
+  },
+  "pass": true
+}

@@ -1,0 +1,84 @@
+{
+  "schema": "modeb-summary-v1",
+  "brief": "b3-serpent",
+  "title": "3D Viscous Resistive Force Theory Undulating Sea-Serpent",
+  "domain": "Embodied / 3D",
+  "milestone": "ladder-g-g2",
+  "status": "PASS",
+  "attemptsUsed": 4,
+  "maxAttempts": 4,
+  "promotedAttempt": 4,
+  "files": {
+    "baseline": "experiments/modeb-unseen-g2-v1/b3-serpent/v1.js",
+    "law": "experiments/modeb-unseen-g2-v1/b3-serpent/law.js",
+    "checkLaw": "experiments/modeb-unseen-g2-v1/b3-serpent/check-law.mjs",
+    "video": "experiments/modeb-unseen-g2-v1/b3-serpent/b3-serpent.mp4",
+    "keyframes": "experiments/modeb-unseen-g2-v1/b3-serpent/keyframes.jpg",
+    "verifyReport": "experiments/modeb-unseen-g2-v1/b3-serpent/verify/verify-report.json",
+    "claudeCausalReport": "experiments/modeb-unseen-g2-v1/b3-serpent/verify/claude-causal.json",
+    "attempts": "experiments/modeb-unseen-g2-v1/b3-serpent/attempts.json"
+  },
+  "hashes": {
+    "lawSha256": "2c64f2eefcdfa8a03acb5861ce9453b2448ba2d37d12f885ffde6c06a87bd087",
+    "intactMp4Sha256": "31683182b63c864904cb145e40dd4f11ee30d99caa556c33b68989ba6eb39de9",
+    "controlMp4Sha256": "92e4dc4db23ff59462d142ac19d7a5f60d1bbd314fb6bf89aad5d112ba3f2919"
+  },
+  "complexity": {
+    "tier": "micro-law",
+    "gzipBytes": 1796,
+    "tokenCount": 1035,
+    "canonicalBytes": 3523,
+    "rawCodePoints": 4813,
+    "baselineGzipBytes": 3977,
+    "gzipReductionPct": 54.84,
+    "isPureMinification": false
+  },
+  "runtime": {
+    "glVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "frames": 720,
+    "fps": 60,
+    "resolution": "400x400",
+    "drawMsMedian": 0.1,
+    "drawMsP95": 0.2,
+    "drawMsMax": 4.2,
+    "errors": 0
+  },
+  "grade1Physics": {
+    "pass": true,
+    "nodes": 18,
+    "segments": 17,
+    "dragAnisotropyRatio": 3.2,
+    "intactNetDispUnits": 4.121946,
+    "intactNetDispXZ_px": 630.415156,
+    "intactTotalPath_px": 649.8522,
+    "intactMaxLenErr": 0.02811,
+    "intactMaxInternalForceSum": 8.511e-15,
+    "intactYRange": [0.4799, 0.6701],
+    "aniso0NetDisp3D_px": 0,
+    "aniso0MaxNodeMotion_px": 115.701223,
+    "impulse0NetDisp3D_px": 0,
+    "impulse0MaxNodeMotion_px": 0
+  },
+  "vitality": {
+    "intactPass": true,
+    "intactVetoes": 0,
+    "intactWarnings": 0,
+    "intactOverallL1": 0.06593,
+    "intactLateToPeakRatio": 1.0,
+    "intactMotionSpikiness": 1.03,
+    "intactSecondHalfNoveltyL1": 0.07809,
+    "intactScale1x": 0.1939,
+    "intactVarianceRetention4xTo1x": 0.973,
+    "controlPass": false,
+    "controlVetoes": ["DEAD_STATIC: negligible frame-to-frame motion across horizon"],
+    "controlWarnings": ["LATE_FREEZE: motion in the final third drops below 8% of peak band and <0.0008 L1"],
+    "controlToIntactMotionRatio": 0.0018
+  },
+  "claudeCausal": {
+    "pass": true,
+    "wins": 2,
+    "flips": 0,
+    "fwd": { "winner": "A", "margin": "clear" },
+    "rev": { "winner": "B", "margin": "clear" }
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "brief": "b2-spinodal",
+  "ladder": "Ladder G Milestone G2 (Mode B unseen autonomous)",
+  "budgetMaxAttempts": 4,
+  "attemptsUsed": 3,
+  "finalStatus": "PASS",
+  "promotedAttempt": 3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "decision": "ITERATE",
+      "candidateSha256": "588ace5cf6a66aef6c3d64e085e4cb0e2d43ecf4e71f089677a31a5cceddadd1",
+      "designSummary": "Initial 2D conserved Cahn-Hilliard micro-law (G=128, KAPPA=0.9, DT=0.032, SUB=14, SHEAR=0.45, MEAN0=-0.14) with 9-point isotropic Laplacian, Dekker hi+lo compensated precision on 2 HALF_FLOAT LINEAR FBOs, staggered 3-mode periodic streamfunction flux divergence, and 2-tap gradient copper/porcelain shading.",
+      "complexity": {
+        "tier": "micro-law",
+        "gzipBytes": 1651,
+        "tokenCount": 359,
+        "gzipReductionPct": 21.12,
+        "isPureMinification": false
+      },
+      "runtime": {
+        "drawMsMedian": 0.2,
+        "drawMsP95": 0.4,
+        "errors": 0
+      },
+      "grade1": {
+        "pass": true,
+        "meanAbsDiff": 1.355e-8,
+        "maxMeanDrift": 2.165e-8,
+        "maxDiscreteDivU": 3.25e-19,
+        "std0": 0.0325,
+        "stdFinal": 0.803,
+        "stdGrowthRatio": 24.72,
+        "domainScaleOnset": 1.834,
+        "domainScaleFinal": 3.631,
+        "coarseningRatio": 1.979,
+        "controlMaxDelta": 0
+      },
+      "vitality": {
+        "intactPass": true,
+        "intactVetoes": 0,
+        "intactWarnings": 0,
+        "overallL1": 0.10314,
+        "lateToPeakRatio": 0.724,
+        "controlFailedStrict": true,
+        "motionRatio": 0.0008
+      },
+      "verifyPass": true,
+      "visualInspectionDiagnosis": "All numerical and vitality gates passed on attempt 1, but visual inspection of intact_keyframes_5x1.jpg and intact_dual.jpg showed three improvable craft issues: (1) ridges skewed slightly cool pewter-beige due to cool fill light and early porcelain transition, (2) troughs read too close to flat black rather than rich deep nocturnal sapphire-slate, and (3) dominant horizontal shear mode (0.55) produced straight horizontal bars by 9-12s."
+    },
+    {
+      "attempt": 2,
+      "decision": "ITERATE",
+      "candidateSha256": "7eb4eef32998f94e1f66f792896d32183142c290ca39a99a8927c014d135699a",
+      "designSummary": "Upgraded to warm hammered copper flanks + cream-porcelain crowns + velvety nocturnal sapphire-slate bathymetric troughs, balanced 4-mode swirling periodic streamfunction (SHEAR=0.44, MEAN0=-0.08) for richer bicontinuous S-curves, calmer initial harmonic field, and soft radial gallery spotlight framing.",
+      "complexity": {
+        "tier": "micro-law",
+        "gzipBytes": 1705,
+        "tokenCount": 359,
+        "gzipReductionPct": 21.9,
+        "isPureMinification": false
+      },
+      "runtime": {
+        "drawMsMedian": 0.2,
+        "drawMsP95": 0.3,
+        "errors": 0
+      },
+      "grade1": {
+        "pass": true,
+        "meanAbsDiff": 1.597e-8,
+        "maxMeanDrift": 2.372e-8,
+        "maxDiscreteDivU": 4.34e-19,
+        "std0": 0.0383,
+        "stdFinal": 0.8101,
+        "stdGrowthRatio": 21.15,
+        "domainScaleOnset": 1.92,
+        "domainScaleFinal": 3.652,
+        "coarseningRatio": 1.902,
+        "controlMaxDelta": 0
+      },
+      "vitality": {
+        "intactPass": true,
+        "intactVetoes": 0,
+        "intactWarnings": 0,
+        "overallL1": 0.10104,
+        "lateToPeakRatio": 0.7,
+        "controlFailedStrict": true,
+        "motionRatio": 0.001
+      },
+      "verifyPass": true,
+      "visualInspectionDiagnosis": "Palette, copper/porcelain luster, sapphire-slate depth, and swirling bicontinuous morphology improved dramatically. However, 1:1 native 400x400 frame inspection (f360, f660) revealed a subtle detached contour echo inside flat troughs and slight ridge-center creasing caused by the wide 2.8*H gradient tap, plus faint bilinear diamond facets on specular highlights."
+    },
+    {
+      "attempt": 3,
+      "decision": "PROMOTED",
+      "candidateSha256": "0c018e7c0a3d32f3f14568504032a1c1af43ae2118180f95fd323a7e9aec827d",
+      "designSummary": "Preserved exact Attempt 2 mass-conserving PDE dynamics and replaced the wide 2.8*H gradient tap with C1-smooth cubic texel coordinate interpolation (PS) and a local 9-point isotropic Sobel gradient at 1.0*H in the optical render pass.",
+      "complexity": {
+        "tier": "micro-law",
+        "gzipBytes": 1794,
+        "tokenCount": 359,
+        "gzipReductionPct": 21.18,
+        "isPureMinification": false
+      },
+      "runtime": {
+        "drawMsMedian": 0.2,
+        "drawMsP95": 0.2,
+        "drawMsMax": 1.2,
+        "errors": 0
+      },
+      "grade1": {
+        "pass": true,
+        "meanAbsDiff": 1.597e-8,
+        "maxMeanDrift": 2.372e-8,
+        "maxDiscreteDivU": 4.34e-19,
+        "biharmonicCfl": 1.1605,
+        "std0": 0.0383,
+        "stdFinal": 0.8101,
+        "stdGrowthRatio": 21.15,
+        "domainScaleOnset": 1.92,
+        "domainScaleFinal": 3.652,
+        "coarseningRatio": 1.902,
+        "controlMaxDelta": 0
+      },
+      "vitality": {
+        "intactPass": true,
+        "intactVetoes": 0,
+        "intactWarnings": 0,
+        "overallL1": 0.10533,
+        "earlyL1": 0.12596,
+        "midL1": 0.10775,
+        "lateL1": 0.08739,
+        "lateToPeakRatio": 0.694,
+        "secondHalfNoveltyL1": 0.12572,
+        "varianceRetention4xTo1x": 0.939,
+        "controlFailedStrict": true,
+        "motionRatio": 0.0008
+      },
+      "verifyPass": true,
+      "claudeCausal": {
+        "pass": true,
+        "wins": 2,
+        "flips": 0,
+        "fwdWinner": "A",
+        "fwdMargin": "clear",
+        "revWinner": "B",
+        "revMargin": "clear"
+      },
+      "visualInspectionDiagnosis": "1:1 400x400 frames and dual-timescale sheets confirmed complete removal of trough contour echoes and ridge creasing; silky C1-smooth copper-rimmed cream porcelain domes glide, pinch off, and coarsen cleanly over deep glossy nocturnal sapphire-slate troughs across all 12s."
+    }
+  ]
+}

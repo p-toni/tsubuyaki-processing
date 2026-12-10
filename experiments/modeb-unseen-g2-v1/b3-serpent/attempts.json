@@ -1,0 +1,181 @@
+{
+  "schema": "modeb-attempts-v1",
+  "brief": "b3-serpent",
+  "milestone": "ladder-g-g2",
+  "maxAttempts": 4,
+  "attemptsUsed": 4,
+  "finalStatus": "PASS",
+  "promotedAttempt": 4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "timestamp": "2026-12-10T13:24:49.705Z",
+      "candidateSha256": "0b8d20d7fab49c22072e7c48fdd7267a2b6be1c8d6dd32cd643a35df9cbdf96f",
+      "description": "Initial distilled micro-law: N=16 (15 segments) overdamped Gray & Hancock Stokes RFT with self-equilibrated 3D traveling muscular curvature wave and unified tapered capsule + dorsal fin 3D SDF raymarcher over sunlit caustic seabed.",
+      "complexity": {
+        "tier": "micro-law",
+        "gzipBytes": 1786,
+        "tokenCount": 1012,
+        "gzipReductionPct": 55.09,
+        "isPureMinification": false
+      },
+      "grade1Cpu": {
+        "pass": true,
+        "intactNetDispXZ_px": 593.096,
+        "aniso0NetDisp3D_px": 0,
+        "impulse0NetDisp3D_px": 0,
+        "maxLenErr": 0.04111,
+        "maxInternalForceSum": 9.274e-15
+      },
+      "verify": {
+        "pass": true,
+        "drawMsMedian": 0.1,
+        "intactOverallL1": 0.05552,
+        "intactLateToPeakRatio": 0.946,
+        "intactSecondHalfNoveltyL1": 0.06124,
+        "intactVetoes": 0,
+        "intactWarnings": 0,
+        "controlMotionRatio": 0.0022
+      },
+      "visualInspection": {
+        "accepted": false,
+        "findings": [
+          "Visible circular shadow-cutoff halo on seabed at length(fp.xz + L.xz * 0.6) == 2.2.",
+          "Segment-to-segment smin bulged joint vertices into bead-like lumps along spine.",
+          "Tiny snout protrusion at s=0 where fin clamp did not retract inside head.",
+          "Last tail segment (i=14) hooked sharply (~70 deg) under untapered tail-tip bending stiffness.",
+          "Seabed parallax grid (0.42 opacity) and polka-dot scale rings looked overly synthetic."
+        ]
+      },
+      "outcome": "ITERATE_VISUAL_POLISH"
+    },
+    {
+      "attempt": 2,
+      "timestamp": "2026-12-10T13:28:56.831Z",
+      "candidateSha256": "3f4c8643b633857f2adc830890ad94f92eab12607a370ef15972c6fddcde7fa9",
+      "description": "Removed shadow bounding-circle cutoff, switched segment union from smin to exact seamless min, tapered tail curvature & stiffness with w = 1 - 0.5*s*s, retracted dorsal fin behind head, softened parallax grid to 0.22, moved camera closer (ro=(0,2.62,2.72)), and replaced polka-dot bands with sleek iridescent jade-gold shading.",
+      "complexity": {
+        "tier": "micro-law",
+        "gzipBytes": 1799,
+        "tokenCount": 1035,
+        "gzipReductionPct": 54.76,
+        "isPureMinification": false
+      },
+      "grade1Cpu": {
+        "pass": true,
+        "intactNetDispXZ_px": 818.609,
+        "aniso0NetDisp3D_px": 0,
+        "impulse0NetDisp3D_px": 0,
+        "maxLenErr": 0.03076,
+        "maxInternalForceSum": 8.296e-15
+      },
+      "verify": {
+        "pass": true,
+        "drawMsMedian": 0.1,
+        "intactOverallL1": 0.06515,
+        "intactLateToPeakRatio": 0.95,
+        "intactSecondHalfNoveltyL1": 0.07668,
+        "intactVetoes": 0,
+        "intactWarnings": 0,
+        "controlMotionRatio": 0.0017
+      },
+      "visualInspection": {
+        "accepted": false,
+        "findings": [
+          "Shadow halo, spine beads, heavy grid, and tail-tip hook cleanly fixed; sunlit floor and shadow looked crisp.",
+          "Steep smoothstep(-0.01, 0.05, s) nose taper still left a tiny pointed bump at the snout tip.",
+          "Per-segment dorsal fin walls created tiny saw-tooth step notches at segment joints on sharp bends."
+        ]
+      },
+      "outcome": "ITERATE_VISUAL_POLISH"
+    },
+    {
+      "attempt": 3,
+      "timestamp": "2026-12-10T13:32:34.248Z",
+      "candidateSha256": "073fc3970b292b2015d8e35e4172c809c4f62d3c5b83ea0c08f79ba449dec72b",
+      "description": "Upgraded articulated spine to N=18 nodes (17 segments, L0=0.14, max bend 31.5 deg), replaced nose taper with parabolic ellipsoid sqrt(min(s*11+0.22, 1)), and moved dorsal fin SDF out of the segment loop onto the single closest spine vector qb.",
+      "complexity": {
+        "tier": "micro-law",
+        "gzipBytes": 1799,
+        "tokenCount": 1035,
+        "gzipReductionPct": 54.76,
+        "isPureMinification": false
+      },
+      "grade1Cpu": {
+        "pass": true,
+        "intactNetDispXZ_px": 630.415,
+        "aniso0NetDisp3D_px": 0,
+        "impulse0NetDisp3D_px": 0,
+        "maxLenErr": 0.02811,
+        "maxInternalForceSum": 8.511e-15
+      },
+      "verify": {
+        "pass": true,
+        "drawMsMedian": 0.1,
+        "intactOverallL1": 0.03055,
+        "intactLateToPeakRatio": 0.993,
+        "intactSecondHalfNoveltyL1": 0.03066,
+        "intactVetoes": 0,
+        "intactWarnings": 0,
+        "controlMotionRatio": 0.0033
+      },
+      "visualInspection": {
+        "accepted": false,
+        "findings": [
+          "Serpent snout, 18-node ribbon smoothness, and dorsal fin looked dramatically cleaner with zero nose bump or tail hook.",
+          "BUG CAUGHT: initializing d=9.0 in M(p) caused unbounded shadow-march steps (ts > 9) to never update qb, returning negative df=-0.016 and clamping shadow sv=0.24 across the entire floor, darkening the seabed and caustics."
+        ]
+      },
+      "outcome": "ITERATE_VISUAL_BUGFIX"
+    },
+    {
+      "attempt": 4,
+      "timestamp": "2026-12-10T13:36:45.948Z",
+      "candidateSha256": "2c64f2eefcdfa8a03acb5861ce9453b2448ba2d37d12f885ffde6c06a87bd087",
+      "description": "Fixed Attempt 3 far-field shadow-march underflow (d=99.0 with bounded shadow step clamp(hs, 0.06, 0.2)), softened fin-to-body smooth blend (0.04) and fin thickness (0.018), and harmonized sunlit caustic seabed & iridescent jade-gold-ivory shading.",
+      "complexity": {
+        "tier": "micro-law",
+        "gzipBytes": 1796,
+        "tokenCount": 1035,
+        "gzipReductionPct": 54.84,
+        "isPureMinification": false
+      },
+      "grade1Cpu": {
+        "pass": true,
+        "intactNetDispXZ_px": 630.415,
+        "aniso0NetDisp3D_px": 0,
+        "impulse0NetDisp3D_px": 0,
+        "maxLenErr": 0.02811,
+        "maxInternalForceSum": 8.511e-15
+      },
+      "verify": {
+        "pass": true,
+        "drawMsMedian": 0.1,
+        "drawMsP95": 0.2,
+        "intactOverallL1": 0.06593,
+        "intactLateToPeakRatio": 1.0,
+        "intactMotionSpikiness": 1.03,
+        "intactSecondHalfNoveltyL1": 0.07809,
+        "intactVetoes": 0,
+        "intactWarnings": 0,
+        "controlMotionRatio": 0.0018
+      },
+      "claudeCausal": {
+        "pass": true,
+        "wins": 2,
+        "flips": 0,
+        "fwdMargin": "clear",
+        "revMargin": "clear"
+      },
+      "visualInspection": {
+        "accepted": true,
+        "findings": [
+          "Radiant sunlit golden-sand/turquoise caustic ocean floor restored with zero bounding-circle shadow halo.",
+          "Soft 3D floating cast shadow clearly grounds the undulating serpent's height and motion over the moving parallax grid.",
+          "Sleek 18-node jade-gold-ivory serpent with parabolic ellipsoid snout, flowing translucent golden dorsal crest, and smooth 3D serpentine propulsion across both macro (1 fps) and micro (12 fps) timescales."
+        ]
+      },
+      "outcome": "PASS_PROMOTED"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "brief": "b1-convection",
+  "milestone": "ladder-g-m2-zero-rescue-modeb",
+  "maxAttemptsBudget": 4,
+  "attemptsUsed": 2,
+  "finalOutcome": "PASS",
+  "promotedAttempt": 2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "timestamp": "2026-12-10T13:13:33.742Z",
+      "description": "Initial 128x128 WebGL2 FLOAT/LINEAR vorticity-streamfunction Boussinesq convection (T, omega, psi) with 20 Jacobi Poisson passes, RK2 semi-Lagrangian advection, baroclinic torque (BUOY=0.145), Schlieren caustics, and amber-obsidian / celadon-ivory 3D relief.",
+      "candidateSha256": "b36f2baeca174a7bf1ef0f00b1c94eb0187cc1b5aaf5aca47cb5c23765fd14de",
+      "intactMp4Sha256": "f6b00a45c562e39ffc2f0ad0f4e59f1923aea4d924ca9bb517f6db06e42c23f8",
+      "controlMp4Sha256": "06a732aaeedf01f8ed633673dfaf239f63c7e1b264122b62096892f6e5db43e3",
+      "complexity": {
+        "baselineGzipBytes": 2787,
+        "candidateGzipBytes": 1768,
+        "candidateTokenCount": 335,
+        "gzipReductionPct": 36.56,
+        "isPureMinification": false,
+        "tier": "micro-law"
+      },
+      "render": {
+        "intactDrawMsMedian": 0.2,
+        "intactDrawMsP95": 0.3,
+        "controlDrawMsMedian": 0,
+        "framesWritten": 720,
+        "errors": []
+      },
+      "grade1": {
+        "pass": true,
+        "checksPassed": 7,
+        "checksTotal": 7,
+        "maxDiv": "2.22e-16",
+        "meanHeatFluxVT": 0.04029,
+        "plumeRiseY": 0.5703,
+        "maxHotY": 0.2852,
+        "zeroBuoyHeatFluxVT": 0,
+        "controlMaxDeltaFromInit": 0
+      },
+      "vitality": {
+        "intactPass": true,
+        "intactVetoes": 0,
+        "intactWarnings": 0,
+        "overallL1": 0.0734,
+        "earlyL1": 0.05254,
+        "midL1": 0.08804,
+        "lateL1": 0.07824,
+        "lateToPeakRatio": 0.889,
+        "secondHalfNoveltyL1": 0.08231,
+        "controlPass": false,
+        "controlVetoes": ["DEAD_STATIC"],
+        "motionRatio": 0.0005
+      },
+      "lockedVerifyPass": true,
+      "claudeCausal": null,
+      "status": "REFINED",
+      "notes": "Passed all locked verify and Grade-1 gates on first try. Visual inspection of intact_dual.jpg and intact_keyframes_5x1.jpg revealed faint 128x128 circular grid-mask stair-stepping along the top/bottom vessel bezel in Frame 1, slightly subdued dark middle period at 9-10s, and matte shadow side on thick amber stems. Iterated to Attempt 2 for polish."
+    },
+    {
+      "attempt": 2,
+      "timestamp": "2026-12-10T13:17:35.126Z",
+      "description": "Upgraded 144x144 WebGL2 FLOAT/LINEAR Boussinesq convection (DT=0.92, BUOY=0.165, JACOBI=22, HEAT_RATE=0.21, COOL_RATE=0.15) with boundary normal damping (edgeSoft) eliminating rim stair-stepping, unified signed-temperature mineral material law with backlit molten-amber & translucent celadon subsurface glow, and stronger double-bloom plume reach.",
+      "candidateSha256": "b89877e8144fc96875f8dd67bef06a48402385e5ed63f819f187f5ae1ae93ed7",
+      "intactMp4Sha256": "f7cd672c6b9ceaa841808104d4f0131cca76f45ca3940aac68433d1e21883f88",
+      "controlMp4Sha256": "9c64dd85e63878dae14074c357e17c103bfd60de8173c79f7d0a3d08f3b4c23d",
+      "preVerifyCompressionAdjustments": "Initial Attempt 2 draft measured 1,823 B gzip (then 1,806 B after hoisting shared thermal arc masks); unifying the duplicated hot/cold 3-stop mineral shading branches into one signed-temperature material law reduced canonical gzip to 1,788 B prior to rendering.",
+      "complexity": {
+        "baselineGzipBytes": 2379,
+        "candidateGzipBytes": 1788,
+        "candidateTokenCount": 351,
+        "gzipReductionPct": 24.84,
+        "statementReductionPct": 43.55,
+        "isPureMinification": false,
+        "tier": "micro-law"
+      },
+      "render": {
+        "intactDrawMsMedian": 0.1,
+        "intactDrawMsP95": 0.2,
+        "intactDrawMsMax": 1.1,
+        "controlDrawMsMedian": 0,
+        "framesWritten": 720,
+        "errors": []
+      },
+      "grade1": {
+        "pass": true,
+        "checksPassed": 7,
+        "checksTotal": 7,
+        "cflThermal": 0.01104,
+        "cflViscous": 0.023,
+        "maxDiv": "2.22e-16",
+        "meanSpeed": 0.69663,
+        "meanAbsOmega": 0.09646,
+        "meanHeatFluxVT": 0.07048,
+        "initHotY": -0.2813,
+        "maxHotY": 0.4063,
+        "plumeRiseY": 0.6875,
+        "upperHotPeakFrac": 0.0695,
+        "lateMeanDelta": 0.00796,
+        "zeroBuoyHeatFluxVT": 0,
+        "zeroBuoyMeanSpeed": 0,
+        "controlMaxDeltaFromInit": 0
+      },
+      "vitality": {
+        "intactPass": true,
+        "intactVetoes": 0,
+        "intactWarnings": 0,
+        "overallL1": 0.08202,
+        "earlyL1": 0.0673,
+        "midL1": 0.09182,
+        "lateL1": 0.08585,
+        "lateToPeakRatio": 0.935,
+        "motionSpikiness": 1.19,
+        "secondHalfNoveltyL1": 0.08832,
+        "firstToLastDeltaL1": 0.09035,
+        "varianceRetention4xTo1x": 0.968,
+        "controlPass": false,
+        "controlVetoes": ["DEAD_STATIC"],
+        "controlWarnings": ["LATE_FREEZE"],
+        "motionRatio": 0.0005
+      },
+      "lockedVerifyPass": true,
+      "claudeCausal": {
+        "pass": true,
+        "wins": 2,
+        "flips": 0,
+        "fwdWinner": "A",
+        "fwdMargin": "clear",
+        "revWinner": "B",
+        "revMargin": "clear"
+      },
+      "status": "PROMOTED",
+      "notes": "Rim stair-stepping completely eliminated; crisp backlit molten-amber rising plumes and celadon-ivory descending counter-currents with preserved obsidian negative space across all 720 frames. Passed all locked verify, Grade-1 (both law.js and v1.js), and 2/2 clear Claude dual-timescale causal kill-gate."
+    }
+  ]
+}

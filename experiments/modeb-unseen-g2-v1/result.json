@@ -1,0 +1,74 @@
+{
+  "experiment": "modeb-unseen-g2-v1",
+  "title": "Ladder G Milestone G2 — Zero-Rescue Mode B Fresh-Brief Autonomous Stress Test (3/3 Unseen Briefs Passed)",
+  "ladder": "Ladder G — Milestone G2",
+  "status": "VERIFIED_3_OF_3_ZERO_RESCUE_AWAITING_BLIND_HUMAN_BALLOT",
+  "protocol": {
+    "lockedVerifier": "scripts/autonomous-loop.mjs",
+    "coderVerifierSeparation": true,
+    "parentRescues": 0,
+    "externalFileEdits": 0,
+    "maxAttemptsPerBrief": 4,
+    "autonomousPassRate": "3/3 (100%)"
+  },
+  "briefs": {
+    "b1_convection": {
+      "title": "Boussinesq Thermal-Buoyancy Convection Plumes",
+      "domain": "Optical / Fluid",
+      "status": "PASS",
+      "attemptsUsed": 2,
+      "gzipBytes": 1788,
+      "baselineGzipBytes": 2379,
+      "tokenCount": 351,
+      "isPureMinification": false,
+      "drawMsMedian": 0.1,
+      "lawSha256": "b89877e8144fc96875f8dd67bef06a48402385e5ed63f819f187f5ae1ae93ed7",
+      "mp4": "b1-convection/b1-convection.mp4",
+      "mp4Sha256": "f7cd672c6b9ceaa841808104d4f0131cca76f45ca3940aac68433d1e21883f88",
+      "grade1Summary": "7/7 PASS (maxDiv=2.22e-16, plumeRiseY=0.6875, meanHeatFluxVT=+0.07048, BUOY=0 exact 0, COUPLING=0 exact 0)",
+      "vitalityStrictPass": true,
+      "controlCollapseRatio": 0.0005,
+      "blindCausalSweep": "4/4 clear (0 flips: Gemini MP4 2/2 clear, Claude dual-timescale 2/2 clear)"
+    },
+    "b2_spinodal": {
+      "title": "Conserved Cahn-Hilliard Spinodal Coarsening with Active Shear",
+      "domain": "Morphogenetic / Active",
+      "status": "PASS",
+      "attemptsUsed": 3,
+      "gzipBytes": 1794,
+      "baselineGzipBytes": 2276,
+      "tokenCount": 359,
+      "isPureMinification": false,
+      "drawMsMedian": 0.2,
+      "lawSha256": "0c018e7c0a3d32f3f14568504032a1c1af43ae2118180f95fd323a7e9aec827d",
+      "mp4": "b2-spinodal/b2-spinodal.mp4",
+      "mp4Sha256": "5d789791039bd4223a9e3ae05e94d735465823d77f59039ded5544aef22a8c7b",
+      "grade1Summary": "10/10 PASS (Dekker hi+lo fp16 mass drift 1.597e-8 < 1e-3, maxDivU=4.34e-19, std growth 21.15x, domain coarsening 1.902x, COUPLING=0 exact 0)",
+      "vitalityStrictPass": true,
+      "controlCollapseRatio": 0.0008,
+      "blindCausalSweep": "4/4 clear (0 flips: Gemini MP4 2/2 clear, Claude dual-timescale 2/2 clear)"
+    },
+    "b3_serpent": {
+      "title": "3D Viscous Resistive Force Theory Undulating Sea-Serpent",
+      "domain": "Embodied / 3D",
+      "status": "PASS",
+      "attemptsUsed": 4,
+      "gzipBytes": 1796,
+      "baselineGzipBytes": 3977,
+      "tokenCount": 1035,
+      "isPureMinification": false,
+      "drawMsMedian": 0.1,
+      "lawSha256": "2c64f2eefcdfa8a03acb5861ce9453b2448ba2d37d12f885ffde6c06a87bd087",
+      "mp4": "b3-serpent/b3-serpent.mp4",
+      "mp4Sha256": "31683182b63c864904cb145e40dd4f11ee30d99caa556c33b68989ba6eb39de9",
+      "grade1Summary": "10/10 PASS (netDispXZ=630.42 px, maxInternalForceSum=8.51e-15, ANISO=0 exact 0.000000 px net thrust while undulating 115.7 px, IMPULSE=0 exact 0.000000 px)",
+      "vitalityStrictPass": true,
+      "controlCollapseRatio": 0.0018,
+      "blindCausalSweep": "4/4 clear (0 flips: Gemini MP4 2/2 clear, Claude dual-timescale 2/2 clear)"
+    }
+  },
+  "blindCausalTotal": "12/12 clear (0 flips across dual-timescale Claude + native MP4 Gemini)",
+  "humanBallot": {
+    "status": "PENDING_BLIND_HUMAN_BALLOT"
+  }
+}

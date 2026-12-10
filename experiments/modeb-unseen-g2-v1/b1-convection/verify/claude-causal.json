@@ -1,0 +1,15 @@
+{
+  "pass": true,
+  "wins": 2,
+  "flips": 0,
+  "fwd": {
+    "winner": "A",
+    "margin": "clear",
+    "reason": "Sheet A shows genuine causal evolution — sparse wisps nucleating into rich convective plumes across the macro arc, with continuously morphing filament structure in the burst rows — while Sheet B collapses to a nearly static warm-glow lentil across all 24 frames with no structural change."
+  },
+  "rev": {
+    "winner": "B",
+    "margin": "clear",
+    "reason": "Sheet B shows genuine causal convection evolution — sparse curl nucleation expanding into rich folded plumes across all 24 frames with continuous structural change; Sheet A is collapsed static, every frame nearly identical with only a thin amber rim and no interior motion."
+  }
+}

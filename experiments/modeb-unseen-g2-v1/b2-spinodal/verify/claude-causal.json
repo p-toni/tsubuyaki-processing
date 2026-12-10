@@ -1,0 +1,15 @@
+{
+  "pass": true,
+  "wins": 2,
+  "flips": 0,
+  "fwd": {
+    "winner": "A",
+    "margin": "clear",
+    "reason": "Sheet A shows rich, spatially-varying spinodal labyrinth structure with distinct morphology changes across all six rows, confirming genuine sustained evolution; Sheet B is a near-static blurred noise field with virtually identical frames across all rows, indicating collapse to a featureless attractor."
+  },
+  "rev": {
+    "winner": "B",
+    "margin": "clear",
+    "reason": "Sheet B shows rich, spatially-varying spinodal labyrinth structure with distinct morphological evolution across both timescales — coarsening topology visible in the macro arc and fine filament dynamics in the burst — while Sheet A is a near-static, blurry, low-contrast dot pattern with no discernible temporal evolution at either timescale."
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "schema": "autonomous-loop-verify-v1",
+  "verifiedAt": "2026-12-10T13:17:35.126Z",
+  "baselinePath": "/Users/ptoni/.gemini/antigravity/scratch/tsubuyaki-processing/experiments/modeb-unseen-g2-v1/b1-convection/v1.js",
+  "candidatePath": "/Users/ptoni/.gemini/antigravity/scratch/tsubuyaki-processing/experiments/modeb-unseen-g2-v1/b1-convection/law.js",
+  "candidateSha256": "b89877e8144fc96875f8dd67bef06a48402385e5ed63f819f187f5ae1ae93ed7",
+  "controlVar": "COUPLING",
+  "gates": {
+    "complexityOk": true,
+    "controlSwitchPresentOk": true,
+    "renderIntactOk": true,
+    "renderControlOk": true,
+    "vitalityAndCausalCollapseOk": true
+  },
+  "reasons": [],
+  "complexity": {
+    "baseline": {
+      "file": "experiments/modeb-unseen-g2-v1/b1-convection/v1.js",
+      "rawCodePoints": 9664,
+      "xWeightedLength": 9664,
+      "nonEmptyLines": 237,
+      "tokenCount": 500,
+      "canonicalBytes": 8160,
+      "gzipBytes": 2379,
+      "statementEst": 62,
+      "tier": "lab-study"
+    },
+    "candidate": {
+      "file": "experiments/modeb-unseen-g2-v1/b1-convection/law.js",
+      "rawCodePoints": 4913,
+      "xWeightedLength": 4913,
+      "nonEmptyLines": 81,
+      "tokenCount": 351,
+      "canonicalBytes": 4334,
+      "gzipBytes": 1788,
+      "statementEst": 35,
+      "tier": "micro-law"
+    },
+    "deltas": {
+      "rawCharReductionPct": 49.16,
+      "tokenReductionPct": 29.8,
+      "canonicalReductionPct": 46.89,
+      "gzipReductionPct": 24.84,
+      "statementReductionPct": 43.55,
+      "isPureMinification": false
+    }
+  },
+  "render": {
+    "intact": {
+      "sketch": "experiments/modeb-unseen-g2-v1/b1-convection/verify/_run_intact.js",
+      "out": "experiments/modeb-unseen-g2-v1/b1-convection/verify/intact.mp4",
+      "mp4Sha256": "f7cd672c6b9ceaa841808104d4f0131cca76f45ca3940aac68433d1e21883f88",
+      "framesWritten": 720,
+      "frameCount": 720,
+      "drawCalls": 720,
+      "drawMsMedian": 0.1,
+      "drawMsP95": 0.2,
+      "drawMsMax": 1.1,
+      "glVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "errors": []
+    },
+    "control": {
+      "sketch": "experiments/modeb-unseen-g2-v1/b1-convection/verify/_run_control.js",
+      "out": "experiments/modeb-unseen-g2-v1/b1-convection/verify/control.mp4",
+      "mp4Sha256": "9c64dd85e63878dae14074c357e17c103bfd60de8173c79f7d0a3d08f3b4c23d",
+      "framesWritten": 720,
+      "frameCount": 720,
+      "drawCalls": 720,
+      "drawMsMedian": 0,
+      "drawMsP95": 0.1,
+      "drawMsMax": 0.9,
+      "glVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "errors": []
+    }
+  },
+  "vitality": {
+    "intact": {
+      "input": "experiments/modeb-unseen-g2-v1/b1-convection/verify/intact.mp4",
+      "sampledFrames": 24,
+      "motion": {
+        "overallL1": 0.08202,
+        "earlyL1": 0.0673,
+        "midL1": 0.09182,
+        "lateL1": 0.08585,
+        "lateToPeakRatio": 0.935,
+        "motionSpikiness": 1.19
+      },
+      "temporalEvolution": {
+        "secondHalfNoveltyL1": 0.08832,
+        "firstToLastDeltaL1": 0.09035
+      },
+      "multiscaleComplexity": {
+        "scale1x": 0.2149,
+        "scale2x": 0.2904,
+        "scale4x": 0.3637,
+        "scaleRetention4xTo1x": 1.692,
+        "varianceRetention4xTo1x": 0.968
+      },
+      "vetoes": [],
+      "warnings": [],
+      "pass": true,
+      "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+    },
+    "control": {
+      "input": "experiments/modeb-unseen-g2-v1/b1-convection/verify/control.mp4",
+      "sampledFrames": 24,
+      "motion": {
+        "overallL1": 0.00004,
+        "earlyL1": 0,
+        "midL1": 0.00014,
+        "lateL1": 0,
+        "lateToPeakRatio": 0.007,
+        "motionSpikiness": 866.31
+      },
+      "temporalEvolution": {
+        "secondHalfNoveltyL1": 0,
+        "firstToLastDeltaL1": 0.0004
+      },
+      "multiscaleComplexity": {
+        "scale1x": 0.0837,
+        "scale2x": 0.1186,
+        "scale4x": 0.1657,
+        "scaleRetention4xTo1x": 1.978,
+        "varianceRetention4xTo1x": 0.973
+      },
+      "vetoes": [
+        "DEAD_STATIC: negligible frame-to-frame motion across horizon"
+      ],
+      "warnings": [
+        "LATE_FREEZE: motion in the final third drops below 8% of peak band and <0.0008 L1"
+      ],
+      "pass": false,
+      "interpretation": "Layer 1 deterministic veto & dynamical vitality diagnostic only; never an aesthetic score."
+    },
+    "causal": {
+      "pass": true,
+      "reasons": [],
+      "ctrlFailedStrict": true,
+      "motionRatio": 0.0005
+    }
+  },
+  "media": {
+    "intact": {
+      "macroPath": "experiments/modeb-unseen-g2-v1/b1-convection/verify/intact_macro_1fps.jpg",
+      "microPath": "experiments/modeb-unseen-g2-v1/b1-convection/verify/intact_micro_12fps.jpg",
+      "dualPath": "experiments/modeb-unseen-g2-v1/b1-convection/verify/intact_dual.jpg",
+      "rowPath": "experiments/modeb-unseen-g2-v1/b1-convection/verify/intact_keyframes_5x1.jpg"
+    },
+    "control": {
+      "macroPath": "experiments/modeb-unseen-g2-v1/b1-convection/verify/control_macro_1fps.jpg",
+      "microPath": "experiments/modeb-unseen-g2-v1/b1-convection/verify/control_micro_12fps.jpg",
+      "dualPath": "experiments/modeb-unseen-g2-v1/b1-convection/verify/control_dual.jpg",
+      "rowPath": "experiments/modeb-unseen-g2-v1/b1-convection/verify/control_keyframes_5x1.jpg"
+    }
+  },
+  "pass": true
+}
