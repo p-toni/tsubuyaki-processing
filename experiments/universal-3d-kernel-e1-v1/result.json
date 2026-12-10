@@ -1,0 +1,131 @@
+{
+  "experiment": "universal-3d-kernel-e1-v1",
+  "title": "Omnis3D — One Immutable <=1,800 B 3D Volumetric Field Kernel -> Three 3D Physical Universes",
+  "ladder": "Ladder E — Milestone E1",
+  "status": "ARCHIVED_PENDING_BLIND_HUMAN_BALLOT",
+  "kernel": {
+    "file": "kernel3d.js",
+    "baselineFile": "v1.js",
+    "sha256": "bda3403a29dc1e25857c8fc61dacb3cfa40a2c7a01fbe8c6ea4cb4bd5bc1ebcf",
+    "tier": "micro-law",
+    "gzipBytes": 1797,
+    "canonicalBytes": 3439,
+    "tokenCount": 272,
+    "baselineGzipBytes": 2890,
+    "gzipReductionPct": 37.82,
+    "isPureMinification": false,
+    "volumeGrid": "32x32x32 packed into 256x128 (8x4 slices) HALF_FLOAT FBO with LINEAR textureFiltering"
+  },
+  "genomeSpec": {
+    "file": "genomes.json",
+    "floatCount": 8,
+    "bytesFloat32": 32,
+    "fields": ["Du", "Dv", "Dx", "mu", "om", "al", "be", "ga"]
+  },
+  "grade1": {
+    "script": "check-omnis3d-law.mjs",
+    "pass": true,
+    "checks": {
+      "singleImmutable3DKernel32BGenomesOk": true,
+      "allFiniteBounded3DOk": true,
+      "soliton3DUnitaryNormAndCurlOk": true,
+      "helix3DScrollFilamentsOk": true,
+      "gyroid3DTuringMorphogenesisOk": true,
+      "controlZero3DEvolutionOk": true
+    },
+    "turing3D": {
+      "Dx": 0,
+      "trJ0": -0.14,
+      "detJ0": 0.1804,
+      "minDetJk": -1.0954,
+      "turingUnstable": true
+    },
+    "universes": {
+      "soliton": {
+        "G": [0.0, 0.0, 0.28, 0.0, 0.0, 0.0, 0.55, 0.0],
+        "normDriftPct": 0.0026,
+        "maxAbs": 1.8643,
+        "curl3D": 1040.27,
+        "lateFlux": 0.00153,
+        "mp4": "soliton.mp4",
+        "mp4Sha256": "c9c6d17530e858622998b32ba828ff7cfe1a191d3c52e21876c0b5565d947cd1",
+        "drawMsMedian": 0.1,
+        "vitalityStrictPass": true,
+        "vitalityVetoes": 0,
+        "vitalityWarnings": 0,
+        "varianceRetention4xTo1x": 0.979
+      },
+      "helix": {
+        "G": [0.46, 0.46, -0.36, 1.05, -1.35, 0.85, 1.52, 1.05],
+        "maxAbs": 1.6793,
+        "curl3D": 3114.61,
+        "lateFlux": 0.00721,
+        "growthRatio": 4.46,
+        "mp4": "helix.mp4",
+        "mp4Sha256": "83928e674faa6669330ac658bb5f49a766881d676e032e1b0044a6b8141d860c",
+        "drawMsMedian": 0.1,
+        "vitalityStrictPass": true,
+        "vitalityVetoes": 0,
+        "vitalityWarnings": 0,
+        "lateToPeakRatio": 1.0,
+        "varianceRetention4xTo1x": 0.99
+      },
+      "gyroid": {
+        "G": [0.13, 1.18, 0.0, 0.86, 1.02, 0.88, 0.0, -1.0],
+        "maxAbs": 1.7156,
+        "curl3D": 150.42,
+        "growthRatio": 3.581,
+        "mp4": "gyroid.mp4",
+        "mp4Sha256": "5fe57b8ae8c023c37ff7ab1a767bd8872b6384c6be084b38f0f185d2eafdd58a",
+        "drawMsMedian": 0.1,
+        "vitalityStrictPass": true,
+        "vitalityVetoes": 0,
+        "vitalityWarnings": 0,
+        "varianceRetention4xTo1x": 0.983
+      }
+    },
+    "controlCoupling0": {
+      "maxDeltaFromInit": 0,
+      "meanFlux": 0,
+      "vitalityStrictPass": false,
+      "vitalityVetoes": ["DEAD_STATIC"],
+      "vitalityWarnings": ["LATE_FREEZE"]
+    }
+  },
+  "blindSwapPairVsControl": {
+    "totalTrials": 12,
+    "wins": 12,
+    "flips": 0,
+    "clearWins": 10,
+    "slightWins": 2,
+    "byUniverse": {
+      "soliton": {
+        "geminiMp4": ["clear", "clear"],
+        "claudeStrip": ["slight", "slight"],
+        "wins": 4,
+        "flips": 0
+      },
+      "helix": {
+        "geminiMp4": ["clear", "clear"],
+        "claudeStrip": ["clear", "clear"],
+        "wins": 4,
+        "flips": 0
+      },
+      "gyroid": {
+        "geminiMp4": ["clear", "clear"],
+        "claudeStrip": ["clear", "clear"],
+        "wins": 4,
+        "flips": 0
+      }
+    }
+  },
+  "humanBallot": {
+    "status": "PENDING_UNSEAL",
+    "matchups": [
+      "Omnis3D · soliton vs Vortica (1,791 B)",
+      "Omnis3D · helix vs Vortica (1,791 B)",
+      "Omnis3D · gyroid vs Vortica (1,791 B)",
+      "Omnis3D · gyroid vs Suminagashi (1,065 B)"
+    ]
+  }
+}
