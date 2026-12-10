@@ -196,3 +196,32 @@ test('Ladder D (Unimorph D1 universal kernel & Lagomorph D2 law-times-genome) pr
   assert.equal(illegalCrossD.pass, false);
   assert.ok(illegalCrossD.domainErrors.some((e) => e.includes('DOMAIN_BASIN_MISMATCH')));
 });
+
+test('Ladder E (Omnis3D E1 volumetric 3D kernel & Bilateria E2 bilateral multi-material engine) presets pass strict micro-law checks', () => {
+  const omnis = verifyComposition(catalog, catalog.presets.omnis3d_e1_candidate);
+  assert.equal(omnis.pass, true);
+  assert.equal(omnis.actualTier, 'micro-law');
+  assert.ok(omnis.totalGzipBytes <= 1800);
+  assert.ok(omnis.ablationSwitches.includes('COUPLING'));
+  assert.ok(omnis.qualities.includes('dualToneMineralPalette'));
+
+  const bilateria = verifyComposition(catalog, catalog.presets.bilateria_e2_candidate);
+  assert.equal(bilateria.pass, true);
+  assert.equal(bilateria.actualTier, 'micro-law');
+  assert.ok(bilateria.totalGzipBytes <= 1800);
+  assert.ok(bilateria.ablationSwitches.includes('IMPULSE'));
+  assert.ok(bilateria.ablationSwitches.includes('FRICTION'));
+  assert.ok(bilateria.qualities.includes('articulatedSilhouette'));
+
+  const illegalCrossE = verifyComposition(catalog, {
+    title: 'Illegal E1 3D volumetric field spliced into E2 bilateral Newtonian 3D body',
+    targetTier: 'micro-law',
+    morphisms: [
+      'omnis3d_e1_volumetric_kernel',
+      'bilateria_e2_bilateral_genome_kernel',
+      'shell_webgl_p5_scaffolding',
+    ],
+  });
+  assert.equal(illegalCrossE.pass, false);
+  assert.ok(illegalCrossE.domainErrors.some((e) => e.includes('DOMAIN_BASIN_MISMATCH')));
+});

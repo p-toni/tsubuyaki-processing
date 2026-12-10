@@ -176,6 +176,20 @@
         "basin": "articulated_newtonian_3d",
         "resolution": 400
       }
+    },
+    "VolumetricField3D": {
+      "description": "32x32x32 2-component complex/coupled 3D field packed into 256x128 (8x4 slices) HALF_FLOAT LINEAR FBO driven by a 32 B symmetry genome G",
+      "constraints": {
+        "basin": "volumetric_3d_box",
+        "resolution": 400
+      }
+    },
+    "BilateralGenomeBody3D": {
+      "description": "M-node (M<=20) 720 Hz Newtonian bilateral (q.z=abs(p.z)) multi-material creature decoded from compact 8-B/node uint8 genome G",
+      "constraints": {
+        "basin": "bilateral_newtonian_3d",
+        "resolution": 400
+      }
     }
   },
   "morphisms": [
@@ -1989,6 +2003,79 @@
         "realtimeGpu"
       ],
       "failureModes": []
+    },
+    {
+      "id": "omnis3d_e1_volumetric_kernel",
+      "role": "universal_kernel",
+      "rung": "Ladder E1",
+      "status": "verified_e1",
+      "gzipBytesEst": 1607,
+      "drawMsEst": 0.1,
+      "inputs": [
+        "RenderBufferConfig"
+      ],
+      "outputs": [
+        "VolumetricField3D",
+        "FrameStream400"
+      ],
+      "domainConstraints": {
+        "basin": "volumetric_3d_box",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "soliton3DNormDriftPct < 5.0",
+        "helix3DCurl >= 80",
+        "gyroid3DTuringUnstableAndGrowth >= 2.5",
+        "coupling0ZeroDelta"
+      ],
+      "ablationSwitches": [
+        "COUPLING"
+      ],
+      "qualities": [
+        "negativeSpacePreserved",
+        "dualToneMineralPalette",
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "bilateria_e2_bilateral_genome_kernel",
+      "role": "universal_kernel",
+      "rung": "Ladder E2",
+      "status": "verified_e2",
+      "gzipBytesEst": 1593,
+      "drawMsEst": 0.0,
+      "inputs": [
+        "RenderBufferConfig"
+      ],
+      "outputs": [
+        "BilateralGenomeBody3D",
+        "FrameStream400"
+      ],
+      "domainConstraints": {
+        "basin": "bilateral_newtonian_3d",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "friction0ExactZeroHorizontalDrift",
+        "g160TravelX >= 350",
+        "g160MaxTilt <= 0.48",
+        "bilateralOffMidlineAndPigmentDiversity",
+        "impulse0ZeroHops"
+      ],
+      "ablationSwitches": [
+        "IMPULSE",
+        "FRICTION"
+      ],
+      "qualities": [
+        "articulatedSilhouette",
+        "negativeSpacePreserved",
+        "dualToneMineralPalette",
+        "realtimeGpu"
+      ],
+      "failureModes": []
     }
   ],
   "presets": {
@@ -2261,6 +2348,47 @@
       },
       "morphisms": [
         "lagomorph_d2_newtonian_genome_kernel",
+        "shell_webgl_p5_scaffolding"
+      ]
+    },
+    "omnis3d_e1_candidate": {
+      "title": "Ladder E1 Omnis3D (One 1,797 B Immutable 3D Volumetric Kernel → 3 Universes from 32 B Genomes)",
+      "targetTier": "micro-law",
+      "experiment": "experiments/universal-3d-kernel-e1-v1",
+      "empiricalMeasured": {
+        "winner": "kernel3d.js",
+        "gzipBytes": 1797,
+        "tokenCountJs": 272,
+        "drawMsMedian": 0.1,
+        "genomeBytesPerUniverse": 32,
+        "verdict": "ARCHIVED_PENDING_BLIND_HUMAN_BALLOT",
+        "grade1": "6/6 pass (soliton 0.0026% 3D norm drift, helix curl3D 3114.6, gyroid 3D Turing 3.581x, ctrl 0)",
+        "blindControls": "12/12 (0 flips: helix/gyroid 4/4 clear, soliton 2/2 clear Gemini + 2/2 slight Claude)",
+        "kernelSha256": "bda3403a29dc1e25857c8fc61dacb3cfa40a2c7a01fbe8c6ea4cb4bd5bc1ebcf"
+      },
+      "morphisms": [
+        "omnis3d_e1_volumetric_kernel",
+        "shell_webgl_p5_scaffolding"
+      ]
+    },
+    "bilateria_e2_candidate": {
+      "title": "Ladder E2 Bilateria (Immutable 1,783 B Zero-Anatomy Bilateral 3D Engine × Evolved 64 B / 160 B Genomes)",
+      "targetTier": "micro-law",
+      "experiment": "experiments/bilateral-genome-e2-v1",
+      "empiricalMeasured": {
+        "winner": "engine.js",
+        "gzipBytes": 1783,
+        "tokenCountJs": 1759,
+        "drawMsMedian": 0.0,
+        "genomeBytes": [64, 160],
+        "verdict": "ARCHIVED_PENDING_BLIND_HUMAN_BALLOT",
+        "grade1": "7/7 pass (FRICTION=0 exact 0.000000 px, G64 +746.2 px / 24 hops, G160 +1073.7 px / 16 hops / 0.970 IoU / 0.0067 matMAE / maxTilt 0.412)",
+        "blindControls": "4/4 (0 flips: Gemini 2/2 clear, Claude 1 clear + 1 slight)",
+        "blindAiSemanticNaming": { "g64": ["pink blob creature curling and hopping", "pink blob creature wobbling in place"], "g160": ["Brown rabbit slowly crouching down", "Cartoon rabbit slowly crouching down"] },
+        "engineSha256": "26986ae5e48830f4e532c92d3286fe9e6deab266a96fbc3a95c3e73cfaad3446"
+      },
+      "morphisms": [
+        "bilateria_e2_bilateral_genome_kernel",
         "shell_webgl_p5_scaffolding"
       ]
     }
