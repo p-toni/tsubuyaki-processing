@@ -162,6 +162,20 @@
         "basin": "vortex_dish_2d",
         "resolution": 400
       }
+    },
+    "UniversalComplexField": {
+      "description": "2-component complex/coupled field state (u, v) on 200x200 HALF_FLOAT FBO driven by a 32 B symmetry genome G",
+      "constraints": {
+        "basin": "universal_field_disk(R=182)",
+        "resolution": 400
+      }
+    },
+    "ArticulatedGenomeBody3D": {
+      "description": "M-node (M<=16) Newtonian spring-mass & momentum-conserving 3-body hinge creature decoded from compact uint8 genome G",
+      "constraints": {
+        "basin": "articulated_newtonian_3d",
+        "resolution": 400
+      }
     }
   },
   "morphisms": [
@@ -1901,6 +1915,80 @@
         "articulatedSilhouette"
       ],
       "failureModes": []
+    },
+    {
+      "id": "unimorph_d1_universal_field_kernel",
+      "role": "universal_kernel",
+      "rung": "Ladder D1",
+      "status": "verified_d1",
+      "gzipBytesEst": 1076,
+      "drawMsEst": 0.1,
+      "inputs": [
+        "RenderBufferConfig"
+      ],
+      "outputs": [
+        "UniversalComplexField",
+        "FrameStream400"
+      ],
+      "domainConstraints": {
+        "basin": "universal_field_disk(R=182)",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "quantaNormDriftPct < 5.0",
+        "spiraLateFlux >= 0.005",
+        "morphoTuringUnstable && growthRatio >= 3.0",
+        "undaDecayRatio in (0.05, 0.90)",
+        "controlMaxDelta == 0"
+      ],
+      "ablationSwitches": [
+        "COUPLING"
+      ],
+      "qualities": [
+        "continuous400pxAdvection",
+        "negativeSpacePreserved",
+        "dualToneMineralPalette",
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "lagomorph_d2_newtonian_genome_kernel",
+      "role": "universal_kernel",
+      "rung": "Ladder D2",
+      "status": "verified_d2",
+      "gzipBytesEst": 1582,
+      "drawMsEst": 0.1,
+      "inputs": [
+        "RenderBufferConfig"
+      ],
+      "outputs": [
+        "ArticulatedGenomeBody3D",
+        "FrameStream400"
+      ],
+      "domainConstraints": {
+        "basin": "articulated_newtonian_3d",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "friction0ExactZeroHorizontalDrift",
+        "intactBallisticHoppingTravel >= 300",
+        "impulse0ZeroHops",
+        "evolutionFitnessGain > 0"
+      ],
+      "ablationSwitches": [
+        "IMPULSE",
+        "FRICTION"
+      ],
+      "qualities": [
+        "articulatedSilhouette",
+        "negativeSpacePreserved",
+        "dualToneMineralPalette",
+        "realtimeGpu"
+      ],
+      "failureModes": []
     }
   ],
   "presets": {
@@ -2131,6 +2219,47 @@
       },
       "morphisms": [
         "kuroshio_tweet_biot_savart_kernel"
+      ]
+    },
+    "unimorph_d1_candidate": {
+      "title": "Ladder D1 Unimorph (One 1,266 B Immutable Kernel → 4 Universes from 32 B Genomes)",
+      "targetTier": "micro-law",
+      "experiment": "experiments/universal-kernel-d1-v1",
+      "empiricalMeasured": {
+        "winner": "kernel.js",
+        "gzipBytes": 1266,
+        "combinedJsGlslTokens": 1464,
+        "drawMsMedian": 0.1,
+        "genomeBytesPerUniverse": 32,
+        "verdict": "ARCHIVED_LOCAL_PENDING_HUMAN_BALLOT",
+        "grade1": "7/7 pass (quanta 0.048% norm drift, spira 233.5 cross, morpho Turing 3.14x, unda 0.852 decay, ctrl 0)",
+        "blindControls": "16/16 clear (4/4 per universe, 0 flips)",
+        "kernelSha256": "a55deee63894e67e648a691f3cffaa7a2a6bfaa1aafd40f1674343ea35914471"
+      },
+      "morphisms": [
+        "unimorph_d1_universal_field_kernel",
+        "shell_webgl_p5_scaffolding"
+      ]
+    },
+    "lagomorph_d2_candidate": {
+      "title": "Ladder D2 Lagomorph (Immutable 1,772 B 3D Newtonian Engine × Evolved 48 B / 96 B Genomes)",
+      "targetTier": "micro-law",
+      "experiment": "experiments/evolved-genome-d2-v1",
+      "empiricalMeasured": {
+        "winner": "engine.js",
+        "gzipBytes": 1772,
+        "tokenCountJs": 1745,
+        "drawMsMedian": 0.1,
+        "genomeBytes": [48, 96],
+        "verdict": "ARCHIVED_LOCAL_PENDING_HUMAN_BALLOT",
+        "grade1": "7/7 pass (FRICTION=0 exact 0.000000 px drift, G48 528.7 px / 43 hops, G96 925.5 px / 19 hops / 0.885 IoU)",
+        "blindControls": "4/4 clear (0 flips)",
+        "blindAiSemanticNaming": { "g48": ["squirming blob", "Hopping blob"], "g96": ["Hopping rabbit", "Hopping bunny"] },
+        "engineSha256": "e25a90e70b5ceec872639feea2ee1949ac89ee2a61e2a3b3db9cc9709eaa6545"
+      },
+      "morphisms": [
+        "lagomorph_d2_newtonian_genome_kernel",
+        "shell_webgl_p5_scaffolding"
       ]
     }
   },

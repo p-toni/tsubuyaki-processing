@@ -167,3 +167,32 @@ test('Ladder C (Vortica 3D, Atoll Hybrid) and Pareto Frontier (Nacre <=600B, Kur
   assert.equal(illegal3dTo2d.pass, false);
   assert.ok(illegal3dTo2d.domainErrors.some((e) => e.includes('DOMAIN_BASIN_MISMATCH')));
 });
+
+test('Ladder D (Unimorph D1 universal kernel & Lagomorph D2 law-times-genome) presets pass strict micro-law checks', () => {
+  const unimorph = verifyComposition(catalog, catalog.presets.unimorph_d1_candidate);
+  assert.equal(unimorph.pass, true);
+  assert.equal(unimorph.actualTier, 'micro-law');
+  assert.ok(unimorph.totalGzipBytes <= 1800);
+  assert.ok(unimorph.ablationSwitches.includes('COUPLING'));
+  assert.ok(unimorph.qualities.includes('dualToneMineralPalette'));
+
+  const lagomorph = verifyComposition(catalog, catalog.presets.lagomorph_d2_candidate);
+  assert.equal(lagomorph.pass, true);
+  assert.equal(lagomorph.actualTier, 'micro-law');
+  assert.ok(lagomorph.totalGzipBytes <= 1800);
+  assert.ok(lagomorph.ablationSwitches.includes('IMPULSE'));
+  assert.ok(lagomorph.ablationSwitches.includes('FRICTION'));
+  assert.ok(lagomorph.qualities.includes('articulatedSilhouette'));
+
+  const illegalCrossD = verifyComposition(catalog, {
+    title: 'Illegal D1 universal field spliced into D2 Newtonian 3D body',
+    targetTier: 'micro-law',
+    morphisms: [
+      'unimorph_d1_universal_field_kernel',
+      'lagomorph_d2_newtonian_genome_kernel',
+      'shell_webgl_p5_scaffolding',
+    ],
+  });
+  assert.equal(illegalCrossD.pass, false);
+  assert.ok(illegalCrossD.domainErrors.some((e) => e.includes('DOMAIN_BASIN_MISMATCH')));
+});

@@ -81,3 +81,12 @@ Extending the typed registry with 3D volumetric (`biot_savart_3d`), bidirectiona
 - **`L03` (`Nacre` vs `Suminagashi`):** **`Nacre` (`clear`)** — `599 B` pure-GPU Barkley BZ porcelain relief defeated `1,065 B` `Suminagashi` (`56%` of its budget), overturning `0–4` AI overall verdicts while validating Claude's `2/2` `materiality` preference.
 - **`L04` (`Kuroshio` vs `Shoal`):** **`Kuroshio` (`clear`)** — `280`-weighted-char (`164 B` gzip) coupled 2D Biot-Savart fluid dethroned `280`-char `Shoal`, matching native-video Gemini (`2/2 clear`).
 - **`L01` (`Atoll` vs `Caustica`):** **`Caustica` (`clear`)** — focused single-domain pilot-wave optical caustics (`1,795 B`) held its crown over the denser `Atoll` two-PDE hybrid (`1,742 B`), isolating optical breathing room as a hard composition constraint when merging domains.
+
+## Ladder D — Law vs. Genome (`Unimorph` D1 & `Lagomorph` D2)
+
+Testing the factorization **`Universe = K(Law) × K(Genome)`** directly inside the `<= 1,800 B` `micro-law` boundary produced two verified architectures (locally archived, pending consolidated blind human ballot):
+
+| Preset / World | Domain & Factorization | Actual Size | Draw Median | Grade-1 Gate | Blind Dual-Family & Zero-Hint Semantic Result |
+| --- | --- | ---: | ---: | --- | --- |
+| [`unimorph_d1_candidate` / **Unimorph**](../experiments/universal-kernel-d1-v1/README.md) | **1 immutable symplectic-unitary WebGL2 kernel** × four `32 B` (`8`-float) symmetry genomes (`quanta`, `spira`, `morpho`, `unda`) | **`1,266 B`** (`micro-law`, `0` code edits) | `0.1 ms` | 7/7 (`quanta 0.048%` norm drift, `spira 233.5` cross / `0.961` macro retention, `morpho` Turing `3.14×`, `unda 0.852` decay, `ctrl 0`) | **`16/16` clear (`4/4` per universe, `0` flips)** vs shared `COUPLING = 0` static control |
+| [`lagomorph_d2_candidate` / **Lagomorph**](../experiments/evolved-genome-d2-v1/README.md) | **1 immutable 3D raymarched Newtonian soft-body engine (`0` species anatomy)** × offline-evolved byte genomes (`G48` `48 B` open hopper vs `G96` `96 B` Evo-Devo lagomorph) | **`1,772 B`** (`micro-law`, `0` rabbit code) | `0.1 ms` | 7/7 (`FRICTION = 0` exact `0.000000 px` horizontal drift; `G48` `528.7 px` / `43` hops; `G96` `925.5 px` / `19` hops / `+28.8 px` lift / `0.885` IoU; `IMPULSE = 0` `0` hops & `LATE_FREEZE`) | **`4/4` clear (`0` flips)** vs `IMPULSE = 0`; zero-hint blind AI naming: `G48` → `"squirming blob"` / `"Hopping blob"`, `G96` → **`"Hopping rabbit"` / `"Hopping bunny"`** |
