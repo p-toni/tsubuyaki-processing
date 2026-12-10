@@ -1,0 +1,107 @@
+{
+  "experiment": "qd-discovery-g1-v1",
+  "title": "Ladder G Milestone G1 — Unattended Mode A Pure-Physics MAP-Elites Discovery (Genesis3D 48^3 + Phyla Zero-ORGANS)",
+  "ladder": "Ladder G — Milestone G1",
+  "status": "VERIFIED_AWAITING_BLIND_HUMAN_BALLOT",
+  "g1aGenesis3D": {
+    "immutableKernel": "../genesis-3d-f1-v1/kernel48.js",
+    "kernelSha256": "8f61f93a2a928e6b282884f00c4124b26a9327a82e4763dcb943a4e390442d14",
+    "kernelGzipBytes": 1800,
+    "coarseRollouts": 400,
+    "validCoarseRollouts": 222,
+    "filledNiches": 6,
+    "gpuVerifiedPassRate": "6/6",
+    "archivedElites": {
+      "g1a_cleave": {
+        "niche": "1_3",
+        "distToF1": 6.77,
+        "G": [0.495, 1.137, -0.212, 0.53, 0.74, 0.667, -1.162, 0.909, -2.769, -2.96],
+        "growthRatio": 4.156,
+        "curl3D": 2236.48,
+        "lateFlux": 0.00624,
+        "advectDeltaL2": 0.56457,
+        "coupling0MaxDelta": 0,
+        "mp4": "g1a-cleave.mp4",
+        "mp4Sha256": "75f7d79a257812c7addf142ecaeedb23c713da61772ff48a9068af5c1e8675de",
+        "drawMsMedian": 0.1,
+        "vitalityStrictPass": true,
+        "blindCausalSweep": "4/4 clear (0 flips: Gemini MP4 2/2 clear, Claude dual-timescale 2/2 clear)"
+      },
+      "g1a_labyrinth": {
+        "niche": "3_3",
+        "distToF1": 2.123,
+        "G": [0.143, 0.544, 0.219, 1.295, 1.074, 0.734, 0.256, 0.275, -1.667, 1.635],
+        "growthRatio": 4.28,
+        "curl3D": 18702.98,
+        "lateFlux": 0.00405,
+        "advectDeltaL2": 0.57804,
+        "coupling0MaxDelta": 0,
+        "mp4": "g1a-labyrinth.mp4",
+        "mp4Sha256": "9dced58b9826fd05bec2243f4168aef8f614acc0cb6932cd871f091bc404b508",
+        "drawMsMedian": 0.1,
+        "vitalityStrictPass": true,
+        "blindCausalSweep": "4/4 clear (0 flips: Gemini MP4 2/2 clear, Claude dual-timescale 2/2 clear)"
+      }
+    }
+  },
+  "g1bPhylaZeroOrgans": {
+    "engine": "engine-qd.js",
+    "baselineFile": "v1-qd.js",
+    "engineSha256": "dd69803eeee8dd21a4156846c778813da7374c71dcfe95e1d589f3610106d9b8",
+    "tier": "micro-law",
+    "gzipBytes": 1799,
+    "tokenCount": 1781,
+    "isPureMinification": false,
+    "zeroOrgansTemplate": true,
+    "zeroVlmInLoop": true,
+    "evolvableOmegaFormula": "3.5 + PH[0] * 0.9 in [3.50, 9.15] rad/s",
+    "totalRollouts": 1800,
+    "filledNiches": 14,
+    "archivedElites": {
+      "g1b_hopper": {
+        "niche": "1_1",
+        "bytes": 96,
+        "evolvedOmega": 8.312,
+        "aspectHOverW": 0.771,
+        "travelX": 596.182,
+        "hops": 33,
+        "airborneFrac": 0.6819,
+        "hopLift": 30.58,
+        "maxTilt": 0.615,
+        "friction0DriftX": 0,
+        "impulse0Hops": 0,
+        "mp4": "g1b-hopper.mp4",
+        "mp4Sha256": "a74288ee346dfd191fbf26936738675b1f47055dfa0c451c671a9fdf4b052c2a",
+        "drawMsMedian": 0.0,
+        "vitalityStrictPass": true,
+        "blindCausalSweep": "4/4 clear (0 flips: Gemini MP4 2/2 clear, Claude dual-timescale 2/2 clear)"
+      },
+      "g1b_sprinter": {
+        "niche": "0_0",
+        "bytes": 96,
+        "evolvedOmega": 8.312,
+        "aspectHOverW": 0.528,
+        "travelX": 524.883,
+        "hops": 35,
+        "airborneFrac": 0.4611,
+        "hopLift": 17.27,
+        "maxTilt": 0.596,
+        "friction0DriftX": 0,
+        "impulse0Hops": 0,
+        "mp4": "g1b-sprinter.mp4",
+        "mp4Sha256": "fefc02f174b6684f367622ecf6182cd06d4dd35386f0c0839fde5293ba529bd5",
+        "drawMsMedian": 0.0,
+        "vitalityStrictPass": true,
+        "blindCausalSweep": "4/4 clear (0 flips: Gemini MP4 2/2 clear, Claude dual-timescale 2/2 clear)"
+      }
+    }
+  },
+  "grade1": {
+    "script": "check-g1-qd-law.mjs",
+    "pass": true
+  },
+  "blindCausalTotal": "16/16 clear (0 flips across dual-timescale Claude + native MP4 Gemini)",
+  "humanBallot": {
+    "status": "PENDING_BLIND_HUMAN_BALLOT"
+  }
+}
