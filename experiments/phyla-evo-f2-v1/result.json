@@ -1,0 +1,168 @@
+{
+  "experiment": "phyla-evo-f2-v1",
+  "title": "Phyla — One Immutable 1,800 B Tapered-Capsule RGB-Blended Zero-Anatomy 3D Newtonian Engine × Multi-Species Byte Genomes (g_open, g_rabbit, g_frog)",
+  "ladder": "Ladder F — Milestone F2",
+  "status": "VERIFIED_AWAITING_BLIND_HUMAN_BALLOT",
+  "engine": {
+    "file": "engine.js",
+    "baselineFile": "v1.js",
+    "sha256": "58db9c394ff755f4b7afb507fac43a2daebe1261b69be252b866cb668f370925",
+    "tier": "micro-law",
+    "gzipBytes": 1800,
+    "canonicalBytes": 4097,
+    "tokenCount": 1772,
+    "baselineGzipBytes": 2174,
+    "gzipReductionPct": 17.2,
+    "isPureMinification": false,
+    "zeroSpeciesAnatomyPrior": true,
+    "omegaRadPerSec": 5.2,
+    "geneSchemaBytesPerNode": 8,
+    "geneFields": ["parent", "restAngle", "restLen", "radius", "muscleAmp", "musclePhase", "zLateral", "pigmentMat"],
+    "upgradesOverBilateria": [
+      "Tapered organic capsules packing floor(MT*60) + R_parent*s into uP[i].w with clamp min(rP, r_i * 1.55) to keep eyes/nose crisp pearls",
+      "Pre-smin 3D RGB albedo blending across a 5-stop biological spectrum (obsidian -> fawn -> emerald -> rose -> ivory) eliminating false pink paw/tail rings",
+      "Velvet Fresnel rim shading + gloss contrast via dark-albedo detection",
+      "Incommensurate actuator cadence OMEGA = 5.2 rad/s (T = 1.208 s) eliminating 1-fps stroboscopic phase aliasing"
+    ]
+  },
+  "grade1": {
+    "script": "check-phyla-law.mjs",
+    "pass": true,
+    "checks": {
+      "singleImmutable1800BEngineZeroSpeciesCodeOk": true,
+      "allRolloutsFiniteZeroNaNOk": true,
+      "exactMomentumConservationFriction0All3Ok": true,
+      "sustainedBallisticLocomotionAll3Ok": true,
+      "postureDisciplineRabbitAndFrogOk": true,
+      "passiveAblationImpulse0All3Ok": true,
+      "multiPhylaDivergenceAndEvolutionGainOk": true
+    }
+  },
+  "genomes": {
+    "g_open": {
+      "bytes": 64,
+      "nodes": 8,
+      "class": "Open-ended locomotion control (ZERO anatomical or pigment target)",
+      "evolutionGain": 2983.87,
+      "aspectHOverW": 0.832,
+      "pigmentFractions": { "obsidian": 0.125, "fawn": 0, "emerald": 0.625, "rose": 0.25, "ivory": 0 },
+      "rollout720": {
+        "travelX": 592.0097,
+        "airborneFrac": 0.5778,
+        "hops": 29,
+        "hopLift": 50.64,
+        "maxFootClear": 50.82,
+        "maxTilt": 0.834,
+        "impulse0TravelX": 0.7978,
+        "impulse0Hops": 0,
+        "friction0AbsDriftX": 0
+      },
+      "mp4": "phyla-open.mp4",
+      "mp4Sha256": "34ce1806cdc1516ae21a42d1a28ed9ca08088e02d3b3af7c1335e5e38aa7c4bb",
+      "drawMsMedian": 0.0,
+      "vitalityStrictPass": true,
+      "vitalityVetoes": 0,
+      "vitalityWarnings": 0
+    },
+    "g_rabbit": {
+      "bytes": 160,
+      "nodes": 20,
+      "class": "Mammalia — Graceful tapered velvet cottontail rabbit",
+      "organErrReduction": "6286.91 -> 23.75",
+      "gaitEvolutionGain": 3865.42,
+      "aspectHOverW": 1.018,
+      "pigmentFractions": { "obsidian": 0.1, "fawn": 0.6, "emerald": 0, "rose": 0.1, "ivory": 0.2 },
+      "rollout720": {
+        "travelX": 705.9353,
+        "airborneFrac": 0.4583,
+        "hops": 20,
+        "hopLift": 27.65,
+        "maxFootClear": 20.16,
+        "maxTilt": 0.529,
+        "impulse0TravelX": 1.4669,
+        "impulse0Hops": 0,
+        "friction0AbsDriftX": 0
+      },
+      "mp4": "phyla-rabbit.mp4",
+      "mp4Sha256": "d6ffd8923cd2aa84caa34121c65d7f64ceb29f52a770929690e0753d26319550",
+      "drawMsMedian": 0.0,
+      "vitalityStrictPass": true,
+      "vitalityVetoes": 0,
+      "vitalityWarnings": 0,
+      "lateToPeakRatio": 1.0,
+      "motionSpikiness": 1.17
+    },
+    "g_frog": {
+      "bytes": 160,
+      "nodes": 20,
+      "class": "Amphibia — Leaping emerald tree frog",
+      "organErrReduction": "5975.80 -> 68.65",
+      "gaitEvolutionGain": 5156.96,
+      "aspectHOverW": 0.64,
+      "pigmentFractions": { "obsidian": 0.05, "fawn": 0.25, "emerald": 0.6, "rose": 0, "ivory": 0.1 },
+      "rollout720": {
+        "travelX": 816.8556,
+        "airborneFrac": 0.4278,
+        "hops": 11,
+        "hopLift": 34.16,
+        "maxFootClear": 31.54,
+        "maxTilt": 0.406,
+        "impulse0TravelX": -0.4738,
+        "impulse0Hops": 0,
+        "friction0AbsDriftX": 0
+      },
+      "mp4": "phyla-frog.mp4",
+      "mp4Sha256": "30c27011b1face635abc3d54b4f71da43a63bd390d5459007584a755da11326e",
+      "drawMsMedian": 0.0,
+      "vitalityStrictPass": true,
+      "vitalityVetoes": 0,
+      "vitalityWarnings": 0,
+      "lateToPeakRatio": 0.992,
+      "motionSpikiness": 1.35
+    },
+    "controlsImpulse0": {
+      "rabbit": {
+        "mp4Sha256": "aca1d05f71d13d9b02657dbc3f7be0c989166fe9a3055e8a6274069680dadcd2",
+        "vitalityStrictPass": false,
+        "vitalityWarnings": ["LATE_FREEZE", "TIGHT_LOOP_OR_PLATEAU"]
+      },
+      "frog": {
+        "mp4Sha256": "b46d4766df90cb2ceac3a3426cbd79111e48ce37bad481e081715931aaa55cdd",
+        "vitalityStrictPass": false,
+        "vitalityWarnings": ["LATE_FREEZE", "TIGHT_LOOP_OR_PLATEAU"]
+      }
+    }
+  },
+  "blindAiEvaluation": {
+    "swapPairVsImpulse0Controls": {
+      "totalTrials": 8,
+      "wins": 8,
+      "clearWins": 8,
+      "flips": 0,
+      "g_rabbit": { "geminiMp4": ["clear", "clear"], "claudeStrip": ["clear", "clear"], "wins": 4, "flips": 0 },
+      "g_frog": { "geminiMp4": ["clear", "clear"], "claudeStrip": ["clear", "clear"], "wins": 4, "flips": 0 }
+    },
+    "zeroHintSpontaneousNaming": {
+      "g_open": {
+        "geminiMp4": "blobby green creature hopping and curling up",
+        "claudeStrip": "blob creature landing and tumbling on ground"
+      },
+      "g_rabbit": {
+        "geminiMp4": "brown rabbit hopping forward",
+        "claudeStrip": "cartoon rabbit hopping and running around"
+      },
+      "g_frog": {
+        "geminiMp4": "green frog hopping forward",
+        "claudeStrip": "green cartoon frog tumbling and crawling"
+      }
+    }
+  },
+  "humanBallot": {
+    "status": "PENDING_BLIND_HUMAN_BALLOT",
+    "part1SpontaneousNaming": ["Phyla g_open", "Phyla g_rabbit", "Phyla g_frog"],
+    "part2HeadToHead": [
+      "Phyla g_rabbit vs Bilateria G160",
+      "Phyla g_frog vs Bilateria G160"
+    ]
+  }
+}

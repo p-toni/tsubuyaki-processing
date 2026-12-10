@@ -1,0 +1,172 @@
+{
+  "seed": 20261211,
+  "g_open": {
+    "gen0F": 538.26,
+    "finalF": 3522.14,
+    "gain": 2983.87,
+    "rollout720": {
+      "intact": {
+        "hasNaN": false,
+        "travelX": 592.0097,
+        "lateTravelX": 252.0691,
+        "airborneFrac": 0.5778,
+        "lateAirFrac": 0.6083,
+        "hops": 29,
+        "lateHops": 15,
+        "cmY0": 25.36,
+        "maxCmY": 76,
+        "hopLift": 50.64,
+        "maxFootClear": 50.82,
+        "lateFootClear": 9.11,
+        "maxTilt": 0.834,
+        "ampSqSum": 3.34
+      },
+      "impulse0": {
+        "hasNaN": false,
+        "travelX": 0.7978,
+        "lateTravelX": 0,
+        "airborneFrac": 0,
+        "lateAirFrac": 0,
+        "hops": 0,
+        "lateHops": 0,
+        "cmY0": 25.36,
+        "maxCmY": 25.29,
+        "hopLift": -0.07,
+        "maxFootClear": 0,
+        "lateFootClear": 0,
+        "maxTilt": 0.14,
+        "ampSqSum": 3.34
+      },
+      "friction0": {
+        "hasNaN": false,
+        "travelX": 0,
+        "lateTravelX": 0,
+        "airborneFrac": 0.3597,
+        "lateAirFrac": 0.3167,
+        "hops": 33,
+        "lateHops": 20,
+        "cmY0": 25.36,
+        "maxCmY": 79.63,
+        "hopLift": 54.27,
+        "maxFootClear": 54.14,
+        "lateFootClear": 8.47,
+        "maxTilt": 3.138,
+        "ampSqSum": 3.34
+      }
+    }
+  },
+  "g_rabbit": {
+    "gen0OrganErr": 6286.91,
+    "finalOrganErr": 23.75,
+    "gen0F": 4559.03,
+    "finalF": 8424.44,
+    "gain": 3865.42,
+    "rollout720": {
+      "intact": {
+        "hasNaN": false,
+        "travelX": 705.9353,
+        "lateTravelX": 370.7493,
+        "airborneFrac": 0.4583,
+        "lateAirFrac": 0.4694,
+        "hops": 20,
+        "lateHops": 10,
+        "cmY0": 36.41,
+        "maxCmY": 64.07,
+        "hopLift": 27.65,
+        "maxFootClear": 20.16,
+        "lateFootClear": 20.16,
+        "maxTilt": 0.529,
+        "ampSqSum": 1.58
+      },
+      "impulse0": {
+        "hasNaN": false,
+        "travelX": 1.4669,
+        "lateTravelX": 0.0002,
+        "airborneFrac": 0,
+        "lateAirFrac": 0,
+        "hops": 0,
+        "lateHops": 0,
+        "cmY0": 36.41,
+        "maxCmY": 36.33,
+        "hopLift": -0.08,
+        "maxFootClear": 0,
+        "lateFootClear": 0,
+        "maxTilt": 0.118,
+        "ampSqSum": 1.58
+      },
+      "friction0": {
+        "hasNaN": false,
+        "travelX": 0,
+        "lateTravelX": 0,
+        "airborneFrac": 0.0986,
+        "lateAirFrac": 0,
+        "hops": 5,
+        "lateHops": 0,
+        "cmY0": 36.41,
+        "maxCmY": 63.16,
+        "hopLift": 26.75,
+        "maxFootClear": 22.71,
+        "lateFootClear": 0,
+        "maxTilt": 3.141,
+        "ampSqSum": 1.58
+      }
+    }
+  },
+  "g_frog": {
+    "gen0OrganErr": 5975.8,
+    "finalOrganErr": 68.65,
+    "gen0F": 5407.85,
+    "finalF": 10564.8,
+    "gain": 5156.96,
+    "rollout720": {
+      "intact": {
+        "hasNaN": false,
+        "travelX": 816.8556,
+        "lateTravelX": 412.4709,
+        "airborneFrac": 0.4278,
+        "lateAirFrac": 0.425,
+        "hops": 11,
+        "lateHops": 5,
+        "cmY0": 25.4,
+        "maxCmY": 59.56,
+        "hopLift": 34.16,
+        "maxFootClear": 31.54,
+        "lateFootClear": 31.54,
+        "maxTilt": 0.406,
+        "ampSqSum": 3.04
+      },
+      "impulse0": {
+        "hasNaN": false,
+        "travelX": -0.4738,
+        "lateTravelX": -0.0002,
+        "airborneFrac": 0,
+        "lateAirFrac": 0,
+        "hops": 0,
+        "lateHops": 0,
+        "cmY0": 25.4,
+        "maxCmY": 25.32,
+        "hopLift": -0.08,
+        "maxFootClear": 0,
+        "lateFootClear": 0,
+        "maxTilt": 0.096,
+        "ampSqSum": 3.04
+      },
+      "friction0": {
+        "hasNaN": false,
+        "travelX": 0,
+        "lateTravelX": 0,
+        "airborneFrac": 0.0264,
+        "lateAirFrac": 0,
+        "hops": 4,
+        "lateHops": 0,
+        "cmY0": 25.4,
+        "maxCmY": 42.98,
+        "hopLift": 17.57,
+        "maxFootClear": 3.47,
+        "lateFootClear": 0,
+        "maxTilt": 3.141,
+        "ampSqSum": 3.04
+      }
+    }
+  }
+}
