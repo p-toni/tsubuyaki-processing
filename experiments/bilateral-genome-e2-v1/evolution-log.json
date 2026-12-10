@@ -1,0 +1,177 @@
+{
+  "seed": 20261210,
+  "g64": {
+    "gen0BestFitness": 751.61,
+    "finalBestFitness": 4193.82,
+    "gain": 3442.2,
+    "generations": 85,
+    "trace": [
+      {
+        "gen": 0,
+        "bestFitness": 751.61
+      },
+      {
+        "gen": 17,
+        "bestFitness": 2987.59
+      },
+      {
+        "gen": 34,
+        "bestFitness": 3614.55
+      },
+      {
+        "gen": 51,
+        "bestFitness": 3887.66
+      },
+      {
+        "gen": 68,
+        "bestFitness": 4118.26
+      },
+      {
+        "gen": 84,
+        "bestFitness": 4193.82
+      }
+    ],
+    "rollout720": {
+      "intact": {
+        "hasNaN": false,
+        "travelX": 746.1868,
+        "lateTravelX": 380.5953,
+        "airborneFrac": 0.5958,
+        "lateAirFrac": 0.6083,
+        "hops": 24,
+        "lateHops": 12,
+        "cmY0": 26.03,
+        "maxCmY": 68.02,
+        "hopLift": 41.99,
+        "maxFootClear": 35.56,
+        "lateFootClear": 35.56,
+        "maxTilt": 0.922,
+        "ampSqSum": 3.18
+      },
+      "impulse0": {
+        "hasNaN": false,
+        "travelX": -0.5577,
+        "lateTravelX": 0,
+        "airborneFrac": 0,
+        "lateAirFrac": 0,
+        "hops": 0,
+        "lateHops": 0,
+        "cmY0": 26.03,
+        "maxCmY": 25.95,
+        "hopLift": -0.08,
+        "maxFootClear": 0,
+        "lateFootClear": 0,
+        "maxTilt": 0.074,
+        "ampSqSum": 3.18
+      },
+      "friction0": {
+        "hasNaN": false,
+        "travelX": 0,
+        "lateTravelX": 0,
+        "airborneFrac": 0.2972,
+        "lateAirFrac": 0.2417,
+        "hops": 20,
+        "lateHops": 10,
+        "cmY0": 26.03,
+        "maxCmY": 60.17,
+        "hopLift": 34.14,
+        "maxFootClear": 29.96,
+        "lateFootClear": 2.73,
+        "maxTilt": 3.138,
+        "ampSqSum": 3.18
+      }
+    }
+  },
+  "g160": {
+    "morphGen0RawIoU": 0.3099,
+    "morphFinalRawIoU": 0.9704,
+    "morphFinalWeightedIoU": 0.9254,
+    "morphFinalMatMAE": 0.0067,
+    "dynamicPoseWIoUs": [
+      0.257,
+      0.362,
+      0.564
+    ],
+    "gaitGen0BestFitness": 8299.74,
+    "gaitFinalBestFitness": 13806.3,
+    "gaitGain": 5506.56,
+    "ontogeneticOrgans": 20,
+    "gaitGenerations": 120,
+    "trace": [
+      {
+        "gen": 0,
+        "bestFitness": 8299.74
+      },
+      {
+        "gen": 24,
+        "bestFitness": 12813.88
+      },
+      {
+        "gen": 48,
+        "bestFitness": 13334.07
+      },
+      {
+        "gen": 72,
+        "bestFitness": 13768.08
+      },
+      {
+        "gen": 96,
+        "bestFitness": 13806.3
+      },
+      {
+        "gen": 119,
+        "bestFitness": 13806.3
+      }
+    ],
+    "rollout720": {
+      "intact": {
+        "hasNaN": false,
+        "travelX": 1073.6921,
+        "lateTravelX": 623.8941,
+        "airborneFrac": 0.5653,
+        "lateAirFrac": 0.5,
+        "hops": 16,
+        "lateHops": 8,
+        "cmY0": 36.94,
+        "maxCmY": 73.61,
+        "hopLift": 36.67,
+        "maxFootClear": 36.46,
+        "lateFootClear": 25.98,
+        "maxTilt": 0.412,
+        "ampSqSum": 2.96
+      },
+      "impulse0": {
+        "hasNaN": false,
+        "travelX": 1.322,
+        "lateTravelX": -0.0001,
+        "airborneFrac": 0,
+        "lateAirFrac": 0,
+        "hops": 0,
+        "lateHops": 0,
+        "cmY0": 36.94,
+        "maxCmY": 36.86,
+        "hopLift": -0.08,
+        "maxFootClear": 0,
+        "lateFootClear": 0,
+        "maxTilt": 0.098,
+        "ampSqSum": 2.96
+      },
+      "friction0": {
+        "hasNaN": false,
+        "travelX": 0,
+        "lateTravelX": 0,
+        "airborneFrac": 0.2097,
+        "lateAirFrac": 0,
+        "hops": 8,
+        "lateHops": 0,
+        "cmY0": 36.94,
+        "maxCmY": 88.2,
+        "hopLift": 51.26,
+        "maxFootClear": 39.72,
+        "lateFootClear": 0,
+        "maxTilt": 3.141,
+        "ampSqSum": 2.96
+      }
+    }
+  }
+}

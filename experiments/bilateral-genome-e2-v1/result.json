@@ -1,0 +1,124 @@
+{
+  "experiment": "bilateral-genome-e2-v1",
+  "title": "Bilateria — One Immutable <=1,800 B Zero-Anatomy 3D Bilateral Multi-Material Engine × Evolved Byte Genomes (G64 & G160)",
+  "ladder": "Ladder E — Milestone E2",
+  "status": "ARCHIVED_PENDING_BLIND_HUMAN_BALLOT",
+  "engine": {
+    "file": "engine.js",
+    "baselineFile": "v1.js",
+    "sha256": "26986ae5e48830f4e532c92d3286fe9e6deab266a96fbc3a95c3e73cfaad3446",
+    "tier": "micro-law",
+    "gzipBytes": 1783,
+    "canonicalBytes": 4022,
+    "tokenCount": 1759,
+    "baselineGzipBytes": 2611,
+    "gzipReductionPct": 31.71,
+    "isPureMinification": false,
+    "zeroSpeciesAnatomyPrior": true,
+    "geneSchemaBytesPerNode": 8,
+    "geneFields": ["parent", "restAngle", "restLen", "radius", "muscleAmp", "musclePhase", "zLateral", "pigmentMat"]
+  },
+  "grade1": {
+    "script": "check-bilateria-law.mjs",
+    "pass": true,
+    "checks": {
+      "zeroNaNAndNonPenetratingGroundOk": true,
+      "exactHorizontalMomentumConservationFriction0Ok": true,
+      "g64OpenEndedBallisticHoppingOk": true,
+      "g160SleekHorizontalBoundingLagomorphOk": true,
+      "passiveImpulse0AblationZeroHopsOk": true,
+      "bilateral3DAndPigmentDiversityOk": true,
+      "positiveEvolutionaryGainLoggedOk": true
+    },
+    "bilateralStatsG160": {
+      "offMidlineNodes": 12,
+      "minMatByte": 3,
+      "maxMatByte": 252,
+      "pigmentSpanBytes": 249
+    }
+  },
+  "genomes": {
+    "g64": {
+      "bytes": 64,
+      "nodes": 8,
+      "target": "NONE (open-ended locomotion only)",
+      "evolutionGain": 3442.2,
+      "rollout720": {
+        "travelX": 746.1868,
+        "airborneFrac": 0.5958,
+        "hops": 24,
+        "hopLift": 41.99,
+        "maxFootClear": 35.56,
+        "maxTilt": 0.922,
+        "impulse0TravelX": -0.5577,
+        "impulse0Hops": 0,
+        "friction0AbsDriftX": 0
+      },
+      "mp4": "bilateria-g64.mp4",
+      "mp4Sha256": "a6332bf40dc5870309ffe9de6f5d0ce4e5b5f097395df694fc231f01a6279f17",
+      "drawMsMedian": 0.0,
+      "vitalityStrictPass": true,
+      "vitalityVetoes": 0,
+      "vitalityWarnings": 0
+    },
+    "g160": {
+      "bytes": 160,
+      "nodes": 20,
+      "target": "Offline 3D bilateral multi-material lagomorph ontogenesis + dynamic-pose horizontal bounding gait",
+      "morphGen0RawIoU": 0.31,
+      "morphFinalRawIoU": 0.97,
+      "morphFinalWeightedIoU": 0.925,
+      "morphFinalMatMAE": 0.0067,
+      "gaitEvolutionGain": 5506.6,
+      "rollout720": {
+        "travelX": 1073.6921,
+        "airborneFrac": 0.5653,
+        "hops": 16,
+        "hopLift": 36.67,
+        "maxFootClear": 36.46,
+        "maxTilt": 0.412,
+        "impulse0TravelX": 1.322,
+        "impulse0Hops": 0,
+        "friction0AbsDriftX": 0
+      },
+      "mp4": "bilateria-g160.mp4",
+      "mp4Sha256": "29f796009c1b2bcdbc92fc00bac3045b876da4cbc8881551f5d882b712bc85be",
+      "drawMsMedian": 0.0,
+      "vitalityStrictPass": true,
+      "vitalityVetoes": 0,
+      "vitalityWarnings": 0,
+      "lateToPeakRatio": 0.857,
+      "motionSpikiness": 1.1
+    },
+    "controlImpulse0": {
+      "vitalityStrictPass": false,
+      "vitalityWarnings": ["LATE_FREEZE", "TIGHT_LOOP_OR_PLATEAU"]
+    }
+  },
+  "blindAiEvaluation": {
+    "swapPairVsImpulse0Control": {
+      "totalTrials": 4,
+      "wins": 4,
+      "flips": 0,
+      "geminiMp4": ["clear", "clear"],
+      "claudeStrip": ["slight", "clear"]
+    },
+    "zeroHintSpontaneousNaming": {
+      "g64": {
+        "geminiMp4": "pink blob creature curling and hopping",
+        "claudeStrip": "pink blob creature wobbling in place"
+      },
+      "g160": {
+        "geminiMp4": "Brown rabbit slowly crouching down",
+        "claudeStrip": "Cartoon rabbit slowly crouching down"
+      }
+    }
+  },
+  "humanBallot": {
+    "status": "PENDING_UNSEAL",
+    "items": [
+      "Part 1 (S01/S02 shuffled, zero priming): Spontaneous naming of Bilateria G64 and Bilateria G160",
+      "Part 2: Bilateria G160 vs Vortica (1,791 B)"
+    ]
+  }
+}
