@@ -1,0 +1,35 @@
+{
+  "submittedAt": "2026-12-10T13:53:38.395Z",
+  "pairs": {
+    "G01": {
+      "winner": "right",
+      "margin": "clear",
+      "note": ""
+    },
+    "G02": {
+      "winner": "left",
+      "margin": "clear",
+      "note": ""
+    },
+    "G03": {
+      "winner": "right",
+      "margin": "clear",
+      "note": ""
+    },
+    "G04": {
+      "winner": "left",
+      "margin": "clear",
+      "note": ""
+    },
+    "G05": {
+      "winner": "right",
+      "margin": "slight",
+      "note": ""
+    },
+    "G06": {
+      "winner": "left",
+      "margin": "slight",
+      "note": ""
+    }
+  }
+}

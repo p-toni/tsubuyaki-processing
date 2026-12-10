@@ -2,7 +2,7 @@
   "experiment": "qd-discovery-g1-v1",
   "title": "Ladder G Milestone G1 — Unattended Mode A Pure-Physics MAP-Elites Discovery (Genesis3D 48^3 + Phyla Zero-ORGANS)",
   "ladder": "Ladder G — Milestone G1",
-  "status": "VERIFIED_AWAITING_BLIND_HUMAN_BALLOT",
+  "status": "HUMAN_BLIND_VALIDATED_G1A_LABYRINTH_DETHRONES_OMNIS3D_GYROID",
   "g1aGenesis3D": {
     "immutableKernel": "../genesis-3d-f1-v1/kernel48.js",
     "kernelSha256": "8f61f93a2a928e6b282884f00c4124b26a9327a82e4763dcb943a4e390442d14",
@@ -102,6 +102,15 @@
   },
   "blindCausalTotal": "16/16 clear (0 flips across dual-timescale Claude + native MP4 Gemini)",
   "humanBallot": {
-    "status": "PENDING_BLIND_HUMAN_BALLOT"
+    "status": "UNSEALED_SHA256_VERIFIED_OK",
+    "manifestFile": "../modeb-unseen-g2-v1/ladder-g-manifest.json",
+    "manifestSha256": "a03b3c2c5ae0c13ebbf8a93f0092c94660c401333aa5352d247f5f192bc1d84a",
+    "ballotFile": "../modeb-unseen-g2-v1/ladder-g-ballot.json",
+    "results": {
+      "G01_g1b_hopper_vs_bilateria_g160": { "winner": "bilateria_g160", "margin": "clear", "note": "" },
+      "G02_g1a_labyrinth_vs_omnis3d_gyroid": { "winner": "g1a_labyrinth", "margin": "clear", "note": "" },
+      "G05_g1a_cleave_vs_genesis3d_mitosis": { "winner": "genesis3d_mitosis", "margin": "slight", "note": "" }
+    },
+    "summary": "Unattended 48^3 MAP-Elites g1a_labyrinth (zero hand-picking) dethroned Ladder E volumetric champion Omnis3D gyroid clear (G02); g1a_cleave pushed Ladder F champion Genesis3D mitosis to a slight margin (G05); Bilateria G160 beat zero-ORGANS alien hopper g1b_hopper clear (G01)."
   }
 }

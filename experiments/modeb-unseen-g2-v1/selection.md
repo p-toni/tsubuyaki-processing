@@ -1,7 +1,7 @@
 # Selection & Verification Report — Ladder G Milestone G2: Zero-Rescue `Mode B` Stress Test
 
 ## Summary Verdict
-**ZERO-RESCUE AUTONOMOUS BREAKTHROUGH — `3/3 (100%)` UNSEEN PHYSICAL BRIEFS PASSED ALL LOCKED GATES UNATTENDED (`0` PARENT RESCUES, `12/12 CLEAR` CAUSAL SWEEP, `0` FLIPS) — AWAITING BLIND HUMAN BALLOT**
+**AUTONOMOUS DISCOVERY LOOP ESTABLISHED & HUMAN-VALIDATED — `3/3 (100%)` ZERO-RESCUE ENGINEERING PASS RATE, `2/3 CLEAR` MODE B BLIND HUMAN WINS (`b3-serpent` DETHRONED `Vortica` `CLEAR` IN `G03`; `b2-spinodal` BEAT `Suminagashi` `CLEAR` IN `G04`), AND `3/6 (50.0%)` COMBINED LADDER G PASS GATE CLEARED BLINDLY!**
 
 Three independent isolated autonomous coding workers received brand-new physical briefs NEVER built before in this repository, capped strictly at `<= 4` attempts each, verified exclusively through the locked read-only harness [`scripts/autonomous-loop.mjs`](../../scripts/autonomous-loop.mjs) (`0` external edits, `0` parent rescues). **All three passed 100% unattended** — clearing the preregistered `>= 2/3` autonomous pass gate.
 
@@ -17,5 +17,9 @@ Every single worker used visual inspection of locked dual-timescale renders (`in
 - **B2 (`Attempt 1 → 2 → 3`):** Autonomously invented Dekker hi+lo (`round(1024φ)/1024`) compensated fp16 storage to achieve `1.597e-8` mass conservation, then caught wide-tap contour echoes on 1:1 visual review and replaced them with $C^1$-smooth cubic texel interpolation + 9-point isotropic Sobel normals.
 - **B3 (`Attempt 1 → 2 → 3 → 4`):** Caught shadow cutoff halos, joint beads, tail-tip hook, snout pinch, and shadow-march underflow (`d=9.` darkening seabed) across 4 self-directed iterations, delivering graceful 18-node sunlit seabed swimming.
 
-## Next Step: Consolidated Blind Human Ballot
-Each autonomous G2 world faces a human-crafted Ladder B–F champion head-to-head alongside G1's autonomous MAP-Elites discoveries (`G01–G06`, interleaved and SHA-256-sealed).
+## Unsealed Blind Human Ballot (`ladder-g-manifest.json`: `OK`, `sha256: a03b3c2c...`)
+- **`G03` (`G2-B3 · serpent` vs `Vortica`):** **`G2-B3 · serpent` (`clear`)** — a zero-rescue autonomous 3D Resistive Force Theory sea-serpent (`1,796 B`, `0.1 ms`) decisively dethroned our 3D Biot-Savart champion `Vortica` (`1,791 B`) blindly!
+- **`G04` (`G2-B2 · spinodal` vs `Suminagashi`):** **`G2-B2 · spinodal` (`clear`)** — zero-rescue Dekker-compensated Cahn-Hilliard (`1,794 B`, `1.597e-8` mass drift) decisively beat `Suminagashi`!
+- **`G06` (`G2-B1 · convection` vs `Caustica`):** **`Caustica` (`slight`)** — undefeated optical champion `Caustica` retained its crown by only `slight` against zero-rescue `b1-convection` (`1,788 B`, `maxDiv = 2.22e-16`).
+- **Combined Ladder G Pass Gate (`G01–G06`):** **`3/6` (`50.0%`, all 3 `clear`!)** autonomous decisive wins vs human-crafted Ladder B–F champions (`G02` `g1a-labyrinth > Omnis3D gyroid` `clear`, `G03` `g2-b3-serpent > Vortica` `clear`, `G04` `g2-b2-spinodal > Suminagashi` `clear`) — **PASS (`>= 50%` preregistered gate cleared)!**
+- Archived proof: [`ladder-g-manifest.json`](./ladder-g-manifest.json), [`ladder-g-manifest.json.sha256`](./ladder-g-manifest.json.sha256), [`ladder-g-ballot.json`](./ladder-g-ballot.json).

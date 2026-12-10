@@ -2,7 +2,7 @@
   "experiment": "modeb-unseen-g2-v1",
   "title": "Ladder G Milestone G2 — Zero-Rescue Mode B Fresh-Brief Autonomous Stress Test (3/3 Unseen Briefs Passed)",
   "ladder": "Ladder G — Milestone G2",
-  "status": "VERIFIED_3_OF_3_ZERO_RESCUE_AWAITING_BLIND_HUMAN_BALLOT",
+  "status": "HUMAN_BLIND_VALIDATED_AUTONOMOUS_LOOP_ESTABLISHED_3_OF_6_CLEAR_AND_G2_2_OF_3_CLEAR",
   "protocol": {
     "lockedVerifier": "scripts/autonomous-loop.mjs",
     "coderVerifierSeparation": true,
@@ -69,6 +69,23 @@
   },
   "blindCausalTotal": "12/12 clear (0 flips across dual-timescale Claude + native MP4 Gemini)",
   "humanBallot": {
-    "status": "PENDING_BLIND_HUMAN_BALLOT"
+    "status": "UNSEALED_SHA256_VERIFIED_OK",
+    "manifestFile": "ladder-g-manifest.json",
+    "manifestSha256": "a03b3c2c5ae0c13ebbf8a93f0092c94660c401333aa5352d247f5f192bc1d84a",
+    "ballotFile": "ladder-g-ballot.json",
+    "results": {
+      "G03_b3_serpent_vs_vortica": { "winner": "g2_b3_serpent", "margin": "clear", "note": "" },
+      "G04_b2_spinodal_vs_suminagashi": { "winner": "g2_b2_spinodal", "margin": "clear", "note": "" },
+      "G06_b1_convection_vs_caustica": { "winner": "caustica", "margin": "slight", "note": "" }
+    },
+    "combinedLadderGPassGate": {
+      "autonomousDecisiveWins": 3,
+      "tieMargins": 0,
+      "humanCraftedDecisiveWins": 3,
+      "autonomousWinOrTieRatePct": 50.0,
+      "gateThresholdPct": 50.0,
+      "pass": true
+    },
+    "summary": "Autonomous Discovery Loop ESTABLISHED and passed both preregistered gates blindly: 3/3 (100%) zero-rescue engineering pass rate AND 3/6 (50.0%, all 3 clear) combined blind human wins vs human-crafted Ladder B-F champions. Zero-rescue Mode B went 2/3 clear (b3-serpent dethroned Vortica clear in G03; b2-spinodal beat Suminagashi clear in G04; undefeated Caustica held b1-convection only slight in G06)."
   }
 }

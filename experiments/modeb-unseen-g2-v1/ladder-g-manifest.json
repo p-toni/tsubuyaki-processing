@@ -1,0 +1,133 @@
+{
+  "schema": "ladder-g-blind-human-manifest-v1",
+  "createdAt": "2026-12-10T13:48:46.185Z",
+  "nonce": "1f5d02efb37b5bc3dab9cfeade65090f",
+  "pairs": [
+    {
+      "code": "G01",
+      "pairKey": "g1b_hopper_vs_bilateria_g160",
+      "category": "embodied3d",
+      "left": {
+        "media": "/media/g01_L.mp4",
+        "id": "g1b_hopper",
+        "origin": "autonomous_g1b",
+        "label": "G1b Autonomous Hopper (96 B zero-ORGANS, OMEGA=8.312)",
+        "sourcePath": "experiments/qd-discovery-g1-v1/g1b-hopper.mp4",
+        "mp4Sha256": "a74288ee346dfd191fbf26936738675b1f47055dfa0c451c671a9fdf4b052c2a"
+      },
+      "right": {
+        "media": "/media/g01_R.mp4",
+        "id": "bilateria_g160",
+        "origin": "human_crafted_e2",
+        "label": "Bilateria G160 (Ladder E embodied champion)",
+        "sourcePath": "experiments/bilateral-genome-e2-v1/bilateria-g160.mp4",
+        "mp4Sha256": "29f796009c1b2bcdbc92fc00bac3045b876da4cbc8881551f5d882b712bc85be"
+      }
+    },
+    {
+      "code": "G02",
+      "pairKey": "g1a_labyrinth_vs_omnis3d_gyroid",
+      "category": "volumetric3d",
+      "left": {
+        "media": "/media/g02_L.mp4",
+        "id": "g1a_labyrinth",
+        "origin": "autonomous_g1a",
+        "label": "G1a Autonomous Labyrinth (48^3 MAP-Elites, curl=18703)",
+        "sourcePath": "experiments/qd-discovery-g1-v1/g1a-labyrinth.mp4",
+        "mp4Sha256": "9dced58b9826fd05bec2243f4168aef8f614acc0cb6932cd871f091bc404b508"
+      },
+      "right": {
+        "media": "/media/g02_R.mp4",
+        "id": "omnis3d_gyroid",
+        "origin": "human_crafted_e1",
+        "label": "Omnis3D gyroid (Ladder E volumetric champion)",
+        "sourcePath": "experiments/universal-3d-kernel-e1-v1/gyroid.mp4",
+        "mp4Sha256": "5fe57b8ae8c023c37ff7ab1a767bd8872b6384c6be084b38f0f185d2eafdd58a"
+      }
+    },
+    {
+      "code": "G03",
+      "pairKey": "g2_b3_serpent_vs_vortica",
+      "category": "embodied3d",
+      "left": {
+        "media": "/media/g03_L.mp4",
+        "id": "vortica",
+        "origin": "human_crafted_c1",
+        "label": "Vortica (1,791 B 3D Biot-Savart champion)",
+        "sourcePath": "experiments/volumetric-vortex-3d-v1/vortica.mp4",
+        "mp4Sha256": "1f56f935d6906f000e0f29ce817e1a61b5aabd1b5e994eed8312e79b928a5307"
+      },
+      "right": {
+        "media": "/media/g03_R.mp4",
+        "id": "g2_b3_serpent",
+        "origin": "autonomous_g2_b3",
+        "label": "G2-B3 Autonomous 3D RFT Serpent (1,796 B, 0 rescues)",
+        "sourcePath": "experiments/modeb-unseen-g2-v1/b3-serpent/b3-serpent.mp4",
+        "mp4Sha256": "31683182b63c864904cb145e40dd4f11ee30d99caa556c33b68989ba6eb39de9"
+      }
+    },
+    {
+      "code": "G04",
+      "pairKey": "g2_b2_spinodal_vs_suminagashi",
+      "category": "morpho2d",
+      "left": {
+        "media": "/media/g04_L.mp4",
+        "id": "g2_b2_spinodal",
+        "origin": "autonomous_g2_b2",
+        "label": "G2-B2 Autonomous Spinodal (1,794 B Cahn-Hilliard, 0 rescues)",
+        "sourcePath": "experiments/modeb-unseen-g2-v1/b2-spinodal/b2-spinodal.mp4",
+        "mp4Sha256": "5d789791039bd4223a9e3ae05e94d735465823d77f59039ded5544aef22a8c7b"
+      },
+      "right": {
+        "media": "/media/g04_R.mp4",
+        "id": "suminagashi",
+        "origin": "human_crafted_r0",
+        "label": "Suminagashi (1,065 B marbling benchmark)",
+        "sourcePath": "experiments/continuum-flow-v1/suminagashi.mp4",
+        "mp4Sha256": "6208f9a4315246163896e838c10eb49d43990cd70d704e750a01c948aaf04eab"
+      }
+    },
+    {
+      "code": "G05",
+      "pairKey": "g1a_cleave_vs_genesis3d_mitosis",
+      "category": "volumetric3d",
+      "left": {
+        "media": "/media/g05_L.mp4",
+        "id": "g1a_cleave",
+        "origin": "autonomous_g1a",
+        "label": "G1a Autonomous Cleave (48^3 MAP-Elites, distF1=6.77)",
+        "sourcePath": "experiments/qd-discovery-g1-v1/g1a-cleave.mp4",
+        "mp4Sha256": "75f7d79a257812c7addf142ecaeedb23c713da61772ff48a9068af5c1e8675de"
+      },
+      "right": {
+        "media": "/media/g05_R.mp4",
+        "id": "genesis3d_mitosis",
+        "origin": "human_crafted_f1",
+        "label": "Genesis3D mitosis (Ladder F volumetric champion)",
+        "sourcePath": "experiments/genesis-3d-f1-v1/mitosis.mp4",
+        "mp4Sha256": "6c9e30a11a84fbc25ba01413dce2024f8bbffe9bf506034da8719bb0b1cf2fb9"
+      }
+    },
+    {
+      "code": "G06",
+      "pairKey": "g2_b1_convection_vs_caustica",
+      "category": "optical2d",
+      "left": {
+        "media": "/media/g06_L.mp4",
+        "id": "caustica",
+        "origin": "human_crafted_b3",
+        "label": "Caustica (Ladder B World 3 optical champion)",
+        "sourcePath": "experiments/wave-caustics-webgl-v1/caustica.mp4",
+        "mp4Sha256": "78dffe9c20cb2a2ee1f8d2178e4b85e53db92fae896e6a2946e1d9e82c57a0c1"
+      },
+      "right": {
+        "media": "/media/g06_R.mp4",
+        "id": "g2_b1_convection",
+        "origin": "autonomous_g2_b1",
+        "label": "G2-B1 Autonomous Convection (1,788 B Boussinesq, 0 rescues)",
+        "sourcePath": "experiments/modeb-unseen-g2-v1/b1-convection/b1-convection.mp4",
+        "mp4Sha256": "f7cd672c6b9ceaa841808104d4f0131cca76f45ca3940aac68433d1e21883f88"
+      }
+    }
+  ]
+}
