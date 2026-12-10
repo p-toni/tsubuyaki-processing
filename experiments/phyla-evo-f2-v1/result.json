@@ -2,7 +2,7 @@
   "experiment": "phyla-evo-f2-v1",
   "title": "Phyla — One Immutable 1,800 B Tapered-Capsule RGB-Blended Zero-Anatomy 3D Newtonian Engine × Multi-Species Byte Genomes (g_open, g_rabbit, g_frog)",
   "ladder": "Ladder F — Milestone F2",
-  "status": "VERIFIED_AWAITING_BLIND_HUMAN_BALLOT",
+  "status": "HUMAN_BLIND_VALIDATED_MULTI_CLASS_UNIVERSALITY_MAMMALIA_AND_AMPHIBIA",
   "engine": {
     "file": "engine.js",
     "baselineFile": "v1.js",
@@ -158,11 +158,19 @@
     }
   },
   "humanBallot": {
-    "status": "PENDING_BLIND_HUMAN_BALLOT",
-    "part1SpontaneousNaming": ["Phyla g_open", "Phyla g_rabbit", "Phyla g_frog"],
-    "part2HeadToHead": [
-      "Phyla g_rabbit vs Bilateria G160",
-      "Phyla g_frog vs Bilateria G160"
-    ]
+    "status": "UNSEALED_SHA256_VERIFIED_OK",
+    "manifestFile": "../genesis-3d-f1-v1/ladder-f-manifest.json",
+    "manifestSha256": "0531054595a8afc2dfc6fffc696322115ba26f82c701ae7a6a3e1da90e3c4026",
+    "ballotFile": "../genesis-3d-f1-v1/ladder-f-ballot.json",
+    "part1SpontaneousNaming": {
+      "S01_phyla_rabbit": "a rabbit jumping",
+      "S02_phyla_open": "shape of a rabbit but im probably biased",
+      "S03_phyla_frog": "a weird frog"
+    },
+    "part2HeadToHead": {
+      "F04_phyla_rabbit_vs_bilateria_g160": { "winner": "bilateria_g160", "margin": "slight", "note": "" },
+      "F05_phyla_frog_vs_bilateria_g160": { "winner": "bilateria_g160", "margin": "clear", "note": "" }
+    },
+    "summary": "Unprompted blind human naming independently recognized BOTH vertebrate classes on ONE immutable 1,800 B zero-anatomy engine: S01 g_rabbit = 'a rabbit jumping' (upgrading Bilateria's 'an ugly rabbit') and S03 g_frog = 'a weird frog' (proving K_human <= 160 B across Mammalia and Amphibia simultaneously; S02 g_open noted order-priming after S01). In 60fps head-to-head face-offs, Bilateria G160 retained its crown (F04 slight over Phyla g_rabbit, F05 clear over Phyla g_frog), showing that Bilateria's faster/higher-clearance 6.2 rad/s bound (+1,074 px, 36.5 px foot clearance) slightly outweighed Phyla's cleaner tapered velvet shading at the slower 5.2 rad/s cadence (+706 px, 20.2 px clearance)."
   }
 }

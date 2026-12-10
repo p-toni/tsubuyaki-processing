@@ -2,7 +2,7 @@
   "experiment": "genesis-3d-f1-v1",
   "title": "Genesis3D — One Immutable 1,800 B 48^3 Self-Advecting 3D Volumetric Continuum Kernel -> Three 3D Physical Worlds",
   "ladder": "Ladder F — Milestone F1",
-  "status": "VERIFIED_AWAITING_BLIND_HUMAN_BALLOT",
+  "status": "HUMAN_BLIND_VALIDATED_SWEEPS_OMNIS3D_GYROID_2_OF_2",
   "kernel": {
     "file": "kernel48.js",
     "baselineFile": "v1.js",
@@ -133,11 +133,15 @@
     }
   },
   "humanBallot": {
-    "status": "PENDING_BLIND_HUMAN_BALLOT",
-    "scheduledPairs": [
-      "Genesis3D vascular vs Omnis3D gyroid",
-      "Genesis3D mitosis vs Omnis3D gyroid",
-      "Genesis3D toroid vs Vortica"
-    ]
+    "status": "UNSEALED_SHA256_VERIFIED_OK",
+    "manifestFile": "ladder-f-manifest.json",
+    "manifestSha256": "0531054595a8afc2dfc6fffc696322115ba26f82c701ae7a6a3e1da90e3c4026",
+    "ballotFile": "ladder-f-ballot.json",
+    "results": {
+      "F01_mitosis_vs_omnis3d_gyroid": { "winner": "genesis3d_mitosis", "margin": "clear", "note": "" },
+      "F02_toroid_vs_vortica": { "winner": "vortica", "margin": "clear", "note": "" },
+      "F03_vascular_vs_omnis3d_gyroid": { "winner": "genesis3d_vascular", "margin": "slight", "note": "" }
+    },
+    "summary": "Genesis3D (1,800 B immutable 48^3 self-advecting kernel + 40 B genomes) swept Ladder E volumetric champion Omnis3D gyroid 2/2 blindly (mitosis clear in F01, vascular slight in F03), crowning Genesis3D mitosis as the new volumetric field champion; Vortica retained its crown over toroid (F02 clear)."
   }
 }

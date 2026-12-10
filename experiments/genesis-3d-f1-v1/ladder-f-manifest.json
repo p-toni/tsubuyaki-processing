@@ -1,0 +1,123 @@
+{
+  "schema": "ladder-f-blind-human-manifest-v1",
+  "createdAt": "2026-12-10T12:08:51.389Z",
+  "nonce": "de64ea9577c331262b627b7552b145f3",
+  "part1": [
+    {
+      "code": "S01",
+      "media": "/media/s01.mp4",
+      "candidateId": "phyla_rabbit",
+      "candidateLabel": "Phyla g_rabbit (160 B Mammalia)",
+      "sourcePath": "experiments/phyla-evo-f2-v1/phyla-rabbit.mp4",
+      "mp4Sha256": "d6ffd8923cd2aa84caa34121c65d7f64ceb29f52a770929690e0753d26319550"
+    },
+    {
+      "code": "S02",
+      "media": "/media/s02.mp4",
+      "candidateId": "phyla_open",
+      "candidateLabel": "Phyla g_open (64 B zero-target)",
+      "sourcePath": "experiments/phyla-evo-f2-v1/phyla-open.mp4",
+      "mp4Sha256": "34ce1806cdc1516ae21a42d1a28ed9ca08088e02d3b3af7c1335e5e38aa7c4bb"
+    },
+    {
+      "code": "S03",
+      "media": "/media/s03.mp4",
+      "candidateId": "phyla_frog",
+      "candidateLabel": "Phyla g_frog (160 B Amphibia)",
+      "sourcePath": "experiments/phyla-evo-f2-v1/phyla-frog.mp4",
+      "mp4Sha256": "30c27011b1face635abc3d54b4f71da43a63bd390d5459007584a755da11326e"
+    }
+  ],
+  "part2": [
+    {
+      "code": "F01",
+      "pairKey": "genesis3d_mitosis_vs_omnis3d_gyroid",
+      "left": {
+        "media": "/media/f01_L.mp4",
+        "id": "omnis3d_gyroid",
+        "label": "Omnis3D gyroid (1,797 B 32^3 + 32 B)",
+        "sourcePath": "experiments/universal-3d-kernel-e1-v1/gyroid.mp4",
+        "mp4Sha256": "5fe57b8ae8c023c37ff7ab1a767bd8872b6384c6be084b38f0f185d2eafdd58a"
+      },
+      "right": {
+        "media": "/media/f01_R.mp4",
+        "id": "genesis3d_mitosis",
+        "label": "Genesis3D mitosis (1,800 B 48^3 + 40 B)",
+        "sourcePath": "experiments/genesis-3d-f1-v1/mitosis.mp4",
+        "mp4Sha256": "6c9e30a11a84fbc25ba01413dce2024f8bbffe9bf506034da8719bb0b1cf2fb9"
+      }
+    },
+    {
+      "code": "F02",
+      "pairKey": "genesis3d_toroid_vs_vortica",
+      "left": {
+        "media": "/media/f02_L.mp4",
+        "id": "vortica",
+        "label": "Vortica (1,791 B 3D Biot-Savart)",
+        "sourcePath": "experiments/volumetric-vortex-3d-v1/vortica.mp4",
+        "mp4Sha256": "1f56f935d6906f000e0f29ce817e1a61b5aabd1b5e994eed8312e79b928a5307"
+      },
+      "right": {
+        "media": "/media/f02_R.mp4",
+        "id": "genesis3d_toroid",
+        "label": "Genesis3D toroid (1,800 B 48^3 + 40 B)",
+        "sourcePath": "experiments/genesis-3d-f1-v1/toroid.mp4",
+        "mp4Sha256": "274c953037ec137aa37ca155fffb02de0323688829bc76522073dccbecf81622"
+      }
+    },
+    {
+      "code": "F03",
+      "pairKey": "genesis3d_vascular_vs_omnis3d_gyroid",
+      "left": {
+        "media": "/media/f03_L.mp4",
+        "id": "genesis3d_vascular",
+        "label": "Genesis3D vascular (1,800 B 48^3 + 40 B)",
+        "sourcePath": "experiments/genesis-3d-f1-v1/vascular.mp4",
+        "mp4Sha256": "69436a323a38c4cb07d1853f176338de9fc2858d67c2f353df364ea291107fa1"
+      },
+      "right": {
+        "media": "/media/f03_R.mp4",
+        "id": "omnis3d_gyroid",
+        "label": "Omnis3D gyroid (1,797 B 32^3 + 32 B)",
+        "sourcePath": "experiments/universal-3d-kernel-e1-v1/gyroid.mp4",
+        "mp4Sha256": "5fe57b8ae8c023c37ff7ab1a767bd8872b6384c6be084b38f0f185d2eafdd58a"
+      }
+    },
+    {
+      "code": "F04",
+      "pairKey": "phyla_rabbit_vs_bilateria_g160",
+      "left": {
+        "media": "/media/f04_L.mp4",
+        "id": "phyla_rabbit",
+        "label": "Phyla g_rabbit (1,800 B + 160 B)",
+        "sourcePath": "experiments/phyla-evo-f2-v1/phyla-rabbit.mp4",
+        "mp4Sha256": "d6ffd8923cd2aa84caa34121c65d7f64ceb29f52a770929690e0753d26319550"
+      },
+      "right": {
+        "media": "/media/f04_R.mp4",
+        "id": "bilateria_g160",
+        "label": "Bilateria G160 (1,783 B + 160 B)",
+        "sourcePath": "experiments/bilateral-genome-e2-v1/bilateria-g160.mp4",
+        "mp4Sha256": "29f796009c1b2bcdbc92fc00bac3045b876da4cbc8881551f5d882b712bc85be"
+      }
+    },
+    {
+      "code": "F05",
+      "pairKey": "phyla_frog_vs_bilateria_g160",
+      "left": {
+        "media": "/media/f05_L.mp4",
+        "id": "phyla_frog",
+        "label": "Phyla g_frog (1,800 B + 160 B)",
+        "sourcePath": "experiments/phyla-evo-f2-v1/phyla-frog.mp4",
+        "mp4Sha256": "30c27011b1face635abc3d54b4f71da43a63bd390d5459007584a755da11326e"
+      },
+      "right": {
+        "media": "/media/f05_R.mp4",
+        "id": "bilateria_g160",
+        "label": "Bilateria G160 (1,783 B + 160 B)",
+        "sourcePath": "experiments/bilateral-genome-e2-v1/bilateria-g160.mp4",
+        "mp4Sha256": "29f796009c1b2bcdbc92fc00bac3045b876da4cbc8881551f5d882b712bc85be"
+      }
+    }
+  ]
+}

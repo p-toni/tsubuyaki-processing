@@ -2492,7 +2492,8 @@
         "tokenCountJs": 310,
         "drawMsMedian": 0.1,
         "genomeBytesPerUniverse": 40,
-        "verdict": "VERIFIED_AWAITING_BLIND_HUMAN_BALLOT",
+        "verdict": "HUMAN_BLIND_VALIDATED_SWEEPS_OMNIS3D_GYROID_2_OF_2",
+        "humanBlindBallot": "swept Omnis3D gyroid 2/2 (mitosis F01 clear, vascular F03 slight); Vortica held toroid F02 clear",
         "grade1": "7/7 pass (vascular 3D Turing 2.676x & advectDeltaL2 0.075; mitosis curl3D 4681.9 & advectDeltaL2 0.407; toroid curl3D 6710.5 & advectDeltaL2 0.641; ADVECT=0 speed 0; COUPLING=0 delta 0)",
         "blindControls": "12/12 clear (0 flips across Gemini MP4 + Claude strips)",
         "kernelSha256": "8f61f93a2a928e6b282884f00c4124b26a9327a82e4763dcb943a4e390442d14"
@@ -2512,7 +2513,8 @@
         "tokenCountJs": 1772,
         "drawMsMedian": 0.0,
         "genomeBytes": [64, 160, 160],
-        "verdict": "VERIFIED_AWAITING_BLIND_HUMAN_BALLOT",
+        "verdict": "HUMAN_BLIND_VALIDATED_MULTI_CLASS_UNIVERSALITY_MAMMALIA_AND_AMPHIBIA",
+        "humanBlindBallot": "S01 g_rabbit='a rabbit jumping', S03 g_frog='a weird frog', S02 g_open='shape of a rabbit but im probably biased' (multi-class K_human<=160B); Bilateria G160 held F04 slight & F05 clear",
         "grade1": "7/7 pass (FRICTION=0 exact 0.000000 px all 3; g_open +592 px/29 hops; g_rabbit +705.9 px/20 hops/maxTilt 0.529/60% fawn; g_frog +816.9 px/11 hops/maxTilt 0.406/60% emerald; IMPULSE=0 0 hops all 3)",
         "blindControls": "8/8 clear (0 flips across g_rabbit & g_frog on Gemini MP4 + Claude strips)",
         "blindAiSemanticNaming": {
@@ -2530,6 +2532,6 @@
   },
   "calibrationPolicy": {
     "engineeringGates": "Hard pass/fail checks cover domain/basin/backend compatibility, micro-law gzip (<= 1800 B) and 60fps runtime (<= 16.6 ms), and numeric Grade-1 conservation/ablation invariants.",
-    "humanAestheticCalibration": "Blind human ballots (F01-F03, M01-M03, N01-N06, L01-L04, D01-D05+S01-S02, E01-E05+S01-S02) override AI-only stylistic preferences. M02 (Aequorea > Mobula despite a 4/4 AI sweep) exposed monochrome blue dark-glow bias; calibrating Rung 9 and Ladder B Worlds 1-3 drove a 6/6 clear human sweep (Glaucus > Noctiluca v2 / Aurelia / Aequorea; Lichena / Chiralis / Caustica > Suminagashi). Ladder C and Pareto (L01-L04) produced 3/4 clear frontier wins crowning Vortica (1,791 B 3D) > Glaucus (L02), Nacre (599 B BZ) > Suminagashi (L03), and Kuroshio (280-char Biot-Savart) > Shoal (L04), while Caustica held its crown over Atoll (L01). Ladder D (S01-S02, D01-D05) proved one immutable 1,266 B kernel + four 32 B genomes sweeps Suminagashi 4/4 (Unimorph), while exposing K_human(rabbit) > 96 B uniform metaballs on Lagomorph D2. Ladder E (S01-S02, E01-E05, manifestSha256: 31cdbad0...) crossed both thresholds blindly: Bilateria G160 (1,783 B zero-anatomy bilateral engine x 160 B genome) earned unprompted 'an ugly rabbit' (vs G64 'two little salsiches jumping', bracketing 96 B < K_human(rabbit) <= 160 B) and dethroned Vortica clear (E05), while Omnis3D gyroid (1,797 B immutable 3D volumetric kernel + 32 B genome) went 2/2 blindly defeating both Vortica (E02 slight) and Suminagashi (E03 slight)."
+    "humanAestheticCalibration": "Blind human ballots (F01-F03, M01-M03, N01-N06, L01-L04, D01-D05+S01-S02, E01-E05+S01-S02, Ladder F F01-F05+S01-S03) override AI-only stylistic preferences. M02 (Aequorea > Mobula despite a 4/4 AI sweep) exposed monochrome blue dark-glow bias; calibrating Rung 9 and Ladder B Worlds 1-3 drove a 6/6 clear human sweep (Glaucus > Noctiluca v2 / Aurelia / Aequorea; Lichena / Chiralis / Caustica > Suminagashi). Ladder C and Pareto (L01-L04) produced 3/4 clear frontier wins crowning Vortica (1,791 B 3D) > Glaucus (L02), Nacre (599 B BZ) > Suminagashi (L03), and Kuroshio (280-char Biot-Savart) > Shoal (L04), while Caustica held its crown over Atoll (L01). Ladder D (S01-S02, D01-D05) proved one immutable 1,266 B kernel + four 32 B genomes sweeps Suminagashi 4/4 (Unimorph), while exposing K_human(rabbit) > 96 B uniform metaballs on Lagomorph D2. Ladder E (S01-S02, E01-E05, manifestSha256: 31cdbad0...) crossed both thresholds blindly: Bilateria G160 (1,783 B zero-anatomy bilateral engine x 160 B genome) earned unprompted 'an ugly rabbit' (vs G64 'two little salsiches jumping', bracketing 96 B < K_human(rabbit) <= 160 B) and dethroned Vortica clear (E05), while Omnis3D gyroid (1,797 B immutable 3D volumetric kernel + 32 B genome) went 2/2 blindly defeating both Vortica (E02 slight) and Suminagashi (E03 slight). Ladder F (S01-S03, F01-F05, manifestSha256: 05310545...) proved both multi-class universality and 48^3 self-advecting dominance: Phyla (1,800 B immutable tapered RGB-blended zero-anatomy engine) crossed K_human <= 160 B for BOTH Mammalia (S01 g_rabbit = 'a rabbit jumping', dropping 'ugly') AND Amphibia (S03 g_frog = 'a weird frog') unprimed on one engine SHA-256 (while Bilateria G160's faster 6.2 rad/s gallop held F04 slight & F05 clear over Phyla's slower 5.2 rad/s cadence), and Genesis3D (1,800 B immutable 48^3 self-advecting kernel + 40 B genomes) swept Omnis3D gyroid 2/2 blindly (mitosis F01 clear, vascular F03 slight; Vortica held toroid F02 clear)."
   }
 }

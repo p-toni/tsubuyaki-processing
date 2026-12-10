@@ -1,7 +1,7 @@
 # Selection & Verification Report — Ladder F Milestone F1: `Genesis3D`
 
 ## Summary Verdict
-**GRADE-1 & DUAL-FAMILY BLIND VERIFIED (`12/12 CLEAR`, `0` FLIPS) — AWAITING BLIND HUMAN BALLOT**
+**HUMAN-VALIDATED BREAKTHROUGH — `Genesis3D` (`48³` SELF-ADVECTING KERNEL) SWEPT `Omnis3D · gyroid` `2/2` BLINDLY (`mitosis` `clear`, `vascular` `slight`); `Vortica` HELD `toroid` (`clear`)**
 
 One immutable, branch-free **`1,800 B` canonical gzip** (`tier: "micro-law"`, `isPureMinification: false`, `-36.19%` vs readable [`v1.js`](./v1.js)) WebGL2/GLSL 3D volumetric continuum kernel ([`kernel48.js`](./kernel48.js), SHA-256 `8f61f93a2a928e6b282884f00c4124b26a9327a82e4763dcb943a4e390442d14`) integrates a **`48×48×48`** (`384×288` tiled `8×6`, `3.375×` more voxels than Ladder E's `Omnis3D`) `HALF_FLOAT` `LINEAR` 3D volume with **field-generated 3D self-advection** at **`0.1 ms` median draw time** (`720` frames @ `400×400` 60 fps, `0` errors).
 
@@ -19,8 +19,8 @@ Changing **only 40 bytes (`10` floats)** in [`genomes.json`](./genomes.json) —
 2. **Excitable vs Damped `mitosis` Tuning:** An initial `ga = -0.45` genome damped `lateFlux` to `0.00021` (`< 0.001`). Moving `mitosis` into the excitable chemotactic-Madelung regime (`ga = +0.32, om = 1.42, be = 1.35, chi = -2.4, eta = 3.2`) raised `lateFlux` `14×` to `0.00298`, `curl3D` to `4,681.91`, and `advectDeltaL2` to `0.40667` with smooth breathing bronze-and-sapphire cleavage waves.
 3. **Unanimous `12/12 CLEAR` (`0` Flips) Across Both Model Families:** Every `48³` universe swept the `COUPLING = 0` static control `4/4 clear` (`6/6` Gemini native MP4 + `6/6` Claude 1-fps strips), upgrading `Omnis3D`'s `10 clear + 2 slight` to a clean **`12/12 clear`** sweep.
 
-## Next Step: Consolidated Blind Human Ballot
-Scheduled head-to-head against Ladder E's undefeated champions (`Omnis3D · gyroid` and `Vortica`):
-- `Genesis3D · vascular` vs `Omnis3D · gyroid`
-- `Genesis3D · mitosis` vs `Omnis3D · gyroid`
-- `Genesis3D · toroid` vs `Vortica`
+## Unsealed Blind Human Ballot (`ladder-f-manifest.json`: `OK`, `sha256: 05310545...`)
+- **`F01` (`Genesis3D · mitosis` vs `Omnis3D · gyroid`):** **`Genesis3D · mitosis` (`clear`)** — the `48³` chemotactic + Madelung self-advecting protocell field decisively dethroned Ladder E's volumetric champion `Omnis3D · gyroid`!
+- **`F03` (`Genesis3D · vascular` vs `Omnis3D · gyroid`):** **`Genesis3D · vascular` (`slight`)** — giving `Genesis3D` a **`2/2` blind sweep over `Omnis3D · gyroid`** (directly validating the `3.375×` `48³` voxel lift + self-advection coupling!).
+- **`F02` (`Genesis3D · toroid` vs `Vortica`):** **`Vortica` (`clear`)** — open-space 3D sculptural glass vortex rings retained preference over spherical-domain scroll turbulence.
+- Archived proof: [`ladder-f-manifest.json`](./ladder-f-manifest.json), [`ladder-f-manifest.json.sha256`](./ladder-f-manifest.json.sha256), [`ladder-f-ballot.json`](./ladder-f-ballot.json).

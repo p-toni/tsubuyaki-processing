@@ -1,0 +1,35 @@
+{
+  "submittedAt": "2026-12-10T12:50:28.540Z",
+  "part1": {
+    "S01": "a rabbit jumping",
+    "S02": "shape of a rabbit but im probably biased",
+    "S03": "a weird frog"
+  },
+  "part2": {
+    "F01": {
+      "winner": "right",
+      "margin": "clear",
+      "note": ""
+    },
+    "F02": {
+      "winner": "left",
+      "margin": "clear",
+      "note": ""
+    },
+    "F03": {
+      "winner": "left",
+      "margin": "slight",
+      "note": ""
+    },
+    "F04": {
+      "winner": "right",
+      "margin": "slight",
+      "note": ""
+    },
+    "F05": {
+      "winner": "right",
+      "margin": "clear",
+      "note": ""
+    }
+  }
+}

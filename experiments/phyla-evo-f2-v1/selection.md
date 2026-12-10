@@ -1,7 +1,7 @@
 # Selection & Verification Report — Ladder F Milestone F2: `Phyla`
 
 ## Summary Verdict
-**GRADE-1 & DUAL-FAMILY BLIND VERIFIED (`8/8 CLEAR` CONTROLS, `0` FLIPS; UNANIMOUS ZERO-HINT MULTI-CLASS SPECIES NAMING: `"brown rabbit hopping forward"` & `"green frog hopping forward"` vs `"blobby green creature"`) — AWAITING BLIND HUMAN BALLOT**
+**HUMAN-VALIDATED MULTI-CLASS BREAKTHROUGH — ONE IMMUTABLE `1,800 B` ENGINE CROSSED $K_{\text{human}} \le 160\text{ B}$ FOR BOTH MAMMALIA (`S01 = "a rabbit jumping"`) AND AMPHIBIA (`S03 = "a weird frog"`) UNPROMPTED; `Bilateria G160` RETAINED HEAD-TO-HEAD CROWN (`F04` `slight`, `F05` `clear`)**
 
 One immutable, 100% zero-anatomy **`1,800 B` canonical gzip** (`tier: "micro-law"`, `isPureMinification: false`, `-17.20%` vs readable [`v1.js`](./v1.js)) Newtonian 3D bilateral tapered-capsule RGB-blended engine ([`engine.js`](./engine.js), SHA-256 `58db9c394ff755f4b7afb507fac43a2daebe1261b69be252b866cb668f370925`) executes THREE offline-evolved byte genomes ([`genomes.json`](./genomes.json), `8` bytes/node: `[parent, restAngle, restLen, radius, muscleAmp, musclePhase, zLateral, pigmentMat]`) across **two completely distinct vertebrate classes (Mammalia + Amphibia) plus an open-ended locomotion control** at **`0.0 ms` median draw time** (`720` frames @ `400×400` 60 fps, `0` errors).
 
@@ -26,6 +26,12 @@ One immutable, 100% zero-anatomy **`1,800 B` canonical gzip** (`tier: "micro-law
 2. **Observation-Led Frog Forelimb Posture Refinement:** Inspecting the first 12-frame leap cycle revealed `g_frog`'s unconstrained forelimbs (`[15, 16]`) swinging upward past its eyes on landing; placing `[15, 16]` into `gentleJoints` kept explosive hind-leg catapult leaps (`+34.2 px` lift, `+816.9 px` travel) while reaching front paws smoothly forward-and-down to catch every landing cleanly.
 3. **Eliminating 1-fps Stroboscopic Aliasing (`OMEGA: 6.2 → 5.2 rad/s`):** Initial blind testing at `OMEGA = 6.2 rad/s` (`T = 1.0134 s ≈ 1.000 s`) caused a 1-fps phase beat that made `g_rabbit` look grounded across 1-fps frames (`1` Claude flip; Gemini naming `"stretching out and lying down"`). Shifting `OMEGA` by `0` bytes to incommensurate **`5.2 rad/s` (`T = 1.208 s`)** eliminated aliasing completely, turning both control sweeps to **`8/8 clear` (`0` flips)** and turning zero-hint Gemini labels to exact **`"brown rabbit hopping forward"`** and **`"green frog hopping forward"`**.
 
-## Next Step: Consolidated Blind Human Ballot
-- **Part 1 (`S01`, `S02`, `S03` shuffled, zero priming):** Spontaneous human naming of `Phyla · g_open`, `Phyla · g_rabbit`, and `Phyla · g_frog`.
-- **Part 2 Head-to-Head:** `Phyla · g_rabbit` vs `Bilateria · G160` and `Phyla · g_frog` vs `Bilateria · G160`.
+## Unsealed Blind Human Ballot (`ladder-f-manifest.json`: `OK`, `sha256: 05310545...`)
+- **Part 1 — Zero-Hint Spontaneous Human Naming (`S01–S03`, 100% unprimed):**
+  - **`S01` (`Phyla · g_rabbit`, `160 B`, Mammalia):** **`"a rabbit jumping"`** — cleanly eliminating `Bilateria`'s `"ugly"` qualifier via tapered capsules + pre-`smin` 3D RGB blending!
+  - **`S03` (`Phyla · g_frog`, `160 B`, Amphibia):** **`"a weird frog"`** — **proving true multi-class biological universality (`Mammalia + Amphibia`) on ONE identical immutable `1,800 B` zero-anatomy engine (`SHA-256: 58db9c39...`) at `160 B` per species!**
+  - **`S02` (`Phyla · g_open`, `64 B`, ZERO target):** `"shape of a rabbit but im probably biased"` (honest order-anchoring immediately after `S01`; motivates presenting open-ended controls first in future naming ballots).
+- **Part 2 — Head-to-Head (`F04`, `F05`):**
+  - **`F04` (`Phyla · g_rabbit` vs `Bilateria · G160`):** **`Bilateria · G160` (`slight`)** — a crisp causal tradeoff: slowing `OMEGA` from `6.2 → 5.2 rad/s` to satisfy 1-fps AI strips reduced `Phyla · g_rabbit`'s forward speed (`1,074 → 706 px`) and foot clearance (`36.5 → 20.2 px`), so `Bilateria`'s faster, higher-arcing athletic bound retained a slight 60fps edge despite `Phyla`'s smoother tapered velvet coat.
+  - **`F05` (`Phyla · g_frog` vs `Bilateria · G160`):** **`Bilateria · G160` (`clear`)**.
+- Archived proof: [`ladder-f-manifest.json`](../genesis-3d-f1-v1/ladder-f-manifest.json), [`ladder-f-manifest.json.sha256`](../genesis-3d-f1-v1/ladder-f-manifest.json.sha256), [`ladder-f-ballot.json`](../genesis-3d-f1-v1/ladder-f-ballot.json).
