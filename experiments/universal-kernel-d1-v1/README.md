@@ -17,7 +17,8 @@
 - [genomes.json](genomes.json) — Four `8`-float (`32 B`) symmetry/coupling genomes `[Du, Dv, Dx, mu, om, al, be, ga]`
 - [check-unimorph-law.mjs](check-unimorph-law.mjs) — Unified Grade-1 multi-universe verifier (`7/7` pass)
 - [result.json](result.json) — Consolidated metrics & SHA-256 digests
-- [selection.md](selection.md) — Iteration log & `16/16` blind dual-family control verdicts
+- [selection.md](selection.md) — Iteration log, `16/16` blind dual-family control verdicts, & unsealed `4/4` blind human sweep over `Suminagashi`
+- [ladder-d-manifest.json](ladder-d-manifest.json) / [ladder-d-manifest.json.sha256](ladder-d-manifest.json.sha256) / [ladder-d-ballot.json](ladder-d-ballot.json) — Verified SHA-256-sealed Ladder D blind human ballot (`3183eb78...`: `OK`; `Unimorph` swept `Suminagashi` **`4/4`** — `quanta` clear, `spira` clear, `unda` clear, `morpho` slight)
 
 ## Reproducibility
 ```bash

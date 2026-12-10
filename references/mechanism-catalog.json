@@ -2231,7 +2231,8 @@
         "combinedJsGlslTokens": 1464,
         "drawMsMedian": 0.1,
         "genomeBytesPerUniverse": 32,
-        "verdict": "ARCHIVED_LOCAL_PENDING_HUMAN_BALLOT",
+        "verdict": "HUMAN_BLIND_VALIDATED_4_OF_4_SWEEP_VS_SUMINAGASHI",
+        "humanBlindBallot": "4/4 vs Suminagashi (D02 quanta clear, D05 spira clear, D04 unda clear, D01 morpho slight)",
         "grade1": "7/7 pass (quanta 0.048% norm drift, spira 233.5 cross, morpho Turing 3.14x, unda 0.852 decay, ctrl 0)",
         "blindControls": "16/16 clear (4/4 per universe, 0 flips)",
         "kernelSha256": "a55deee63894e67e648a691f3cffaa7a2a6bfaa1aafd40f1674343ea35914471"
@@ -2251,7 +2252,8 @@
         "tokenCountJs": 1745,
         "drawMsMedian": 0.1,
         "genomeBytes": [48, 96],
-        "verdict": "ARCHIVED_LOCAL_PENDING_HUMAN_BALLOT",
+        "verdict": "HUMAN_SEMANTIC_BOUNDARY_NOT_REACHED_AT_96B",
+        "humanBlindBallot": "S01/S02 both labeled 'something moving' (K_human(rabbit) > 96 B uniform metaballs); Vortica won D03 clear",
         "grade1": "7/7 pass (FRICTION=0 exact 0.000000 px drift, G48 528.7 px / 43 hops, G96 925.5 px / 19 hops / 0.885 IoU)",
         "blindControls": "4/4 clear (0 flips)",
         "blindAiSemanticNaming": { "g48": ["squirming blob", "Hopping blob"], "g96": ["Hopping rabbit", "Hopping bunny"] },
@@ -2265,6 +2267,6 @@
   },
   "calibrationPolicy": {
     "engineeringGates": "Hard pass/fail checks cover domain/basin/backend compatibility, micro-law gzip (<= 1800 B) and 60fps runtime (<= 16.6 ms), and numeric Grade-1 conservation/ablation invariants.",
-    "humanAestheticCalibration": "Blind human ballots (F01-F03, M01-M03, N01-N06, L01-L04) override AI-only stylistic preferences. M02 (Aequorea > Mobula despite a 4/4 AI sweep) exposed monochrome blue dark-glow bias; calibrating Rung 9 and Ladder B Worlds 1-3 drove a 6/6 clear human sweep (Glaucus > Noctiluca v2 / Aurelia / Aequorea; Lichena / Chiralis / Caustica > Suminagashi). Extending to Ladder C and the Pareto Frontier (L01-L04) produced 3/4 clear frontier wins crowning three new champions blindly: Vortica (1,791 B 3D) > Glaucus (L02), Nacre (599 B BZ) > Suminagashi (L03, reversing 0-4 AI predictions), and Kuroshio (280-char Biot-Savart) > Shoal (L04), while Caustica held its crown over the denser Atoll hybrid (L01)."
+    "humanAestheticCalibration": "Blind human ballots (F01-F03, M01-M03, N01-N06, L01-L04, D01-D05+S01-S02) override AI-only stylistic preferences. M02 (Aequorea > Mobula despite a 4/4 AI sweep) exposed monochrome blue dark-glow bias; calibrating Rung 9 and Ladder B Worlds 1-3 drove a 6/6 clear human sweep (Glaucus > Noctiluca v2 / Aurelia / Aequorea; Lichena / Chiralis / Caustica > Suminagashi). Ladder C and Pareto (L01-L04) produced 3/4 clear frontier wins crowning Vortica (1,791 B 3D) > Glaucus (L02), Nacre (599 B BZ) > Suminagashi (L03), and Kuroshio (280-char Biot-Savart) > Shoal (L04), while Caustica held its crown over Atoll (L01). Ladder D (S01-S02, D01-D05) proved one immutable 1,266 B kernel + four 32 B genomes sweeps Suminagashi 4/4 (Unimorph: quanta/spira/unda clear, morpho slight), while exposing an AI-vs-human semantic recognition gap on Lagomorph D2: both Gemini ('Hopping rabbit') and Claude ('Hopping bunny') named G96 spontaneously, whereas the blind human labeled both G48 and G96 'something moving' and kept Vortica as overall 3D champion (D03 clear)."
   }
 }

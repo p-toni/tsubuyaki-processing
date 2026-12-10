@@ -1,0 +1,35 @@
+{
+  "savedAt": "2026-12-10T00:32:43.962Z",
+  "naming": {
+    "S01": {
+      "label": "something moving",
+      "note": ""
+    },
+    "S02": {
+      "label": "something moving",
+      "note": ""
+    }
+  },
+  "pairs": {
+    "D01": {
+      "pick": "right_slight",
+      "note": ""
+    },
+    "D02": {
+      "pick": "left_clear",
+      "note": ""
+    },
+    "D03": {
+      "pick": "right_clear",
+      "note": ""
+    },
+    "D04": {
+      "pick": "left_clear",
+      "note": ""
+    },
+    "D05": {
+      "pick": "right_clear",
+      "note": ""
+    }
+  }
+}

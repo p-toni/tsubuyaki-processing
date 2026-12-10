@@ -20,5 +20,11 @@ Can **one immutable `<= 1,800 B` Newtonian articulated physics + 3D ceramic rend
   - **`G48` (`48 B`, zero silhouette target):** Gemini = **`"squirming blob"`**; Claude = **`"Hopping blob"`**
   - **`G96` (`96 B`, Evo-Devo + Newtonian gait):** Gemini = **`"Hopping rabbit"`**; Claude = **`"Hopping bunny"`**
 
+## Unsealed Blind Human Ballot (`ladder-d-ballot.json`, SHA-256 `3183eb78...`: `OK`)
+- **Blind Zero-Hint Semantic Naming:**
+  - `S01` (`G48`, `48 B`): **`"something moving"`** (matches AI non-species verdict).
+  - `S02` (`G96`, `96 B`): **`"something moving"`** (**did NOT trigger spontaneous human rabbit recognition**, reversing both Gemini `"Hopping rabbit"` and Claude `"Hopping bunny"`!).
+- **Blind Face-Off (`D03`, `Lagomorph G96` vs `Vortica`):** **`Vortica` (`clear`)** retained its overall 3D `micro-law` crown.
+
 ## Verdict
-**PROMOTED (local commit pending consolidated Ladder D blind human semantic naming & `Vortica` face-off ballot).**
+**HONEST `HUMAN_SEMANTIC_BOUNDARY_NOT_REACHED_AT_96B` VERDICT:** The physics factorization (`1,772 B` zero-anatomy Newtonian engine, `0.000000 px` frictionless drift, `925.5 px` / `19` evolved hops, `4/4` clear vs `IMPULSE = 0`) succeeded cleanly, while the blind human ballot established an empirical lower bound: `96 B` of uniform-material smooth metaballs crosses the *AI* rabbit-recognition threshold (`2/2` AI families) yet falls **below** the *human* spontaneous semantic threshold (`K_human(rabbit) > 96 B` or requires richer optical/surface cues such as eyes, fur/ear contrast, and crisper limb articulation).

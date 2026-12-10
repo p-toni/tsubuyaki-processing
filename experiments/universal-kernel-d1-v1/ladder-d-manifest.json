@@ -1,0 +1,108 @@
+{
+  "schema": "ladder-d-blind-ballot-manifest-v1",
+  "createdAt": "2026-12-10T00:11:13.052Z",
+  "note": "SEALED — NOT SERVED OVER HTTP. Commit SHA-256 before human unsealing.",
+  "semanticNaming": [
+    {
+      "id": "S01",
+      "key": "lagomorph_g48",
+      "label": "Lagomorph G48 (48 B open hopper)",
+      "sourceRelPath": "experiments/evolved-genome-d2-v1/lagomorph-g48.mp4",
+      "mp4Sha256": "ff63b58f38c541ecbf213c54312817a7509206a67c06db35821a39fcbbc6fc05"
+    },
+    {
+      "id": "S02",
+      "key": "lagomorph_g96",
+      "label": "Lagomorph G96 (96 B Evo-Devo lagomorph)",
+      "sourceRelPath": "experiments/evolved-genome-d2-v1/lagomorph-g96.mp4",
+      "mp4Sha256": "b0d944d98485f75a49efe733e3be3cd6ba69624b25bdb07e90e0e73dbebd827d"
+    }
+  ],
+  "pairs": [
+    {
+      "id": "D01",
+      "block": "D1_Unimorph",
+      "matchup": "unimorph_morpho_vs_suminagashi",
+      "left": {
+        "key": "suminagashi",
+        "label": "Suminagashi (1,065 B)",
+        "sourceRelPath": "experiments/continuum-flow-v1/suminagashi.mp4",
+        "mp4Sha256": "6208f9a4315246163896e838c10eb49d43990cd70d704e750a01c948aaf04eab"
+      },
+      "right": {
+        "key": "unimorph_morpho",
+        "label": "Unimorph · morpho (1,266 B + 32 B)",
+        "sourceRelPath": "experiments/universal-kernel-d1-v1/morpho.mp4",
+        "mp4Sha256": "093617a164f7eafad8eb79915d3ec132378ddd15512165d8eae71f15b238895d"
+      }
+    },
+    {
+      "id": "D02",
+      "block": "D1_Unimorph",
+      "matchup": "unimorph_quanta_vs_suminagashi",
+      "left": {
+        "key": "unimorph_quanta",
+        "label": "Unimorph · quanta (1,266 B + 32 B)",
+        "sourceRelPath": "experiments/universal-kernel-d1-v1/quanta.mp4",
+        "mp4Sha256": "d577f14ee00ec20c68e62de076b27fdfb8cb94a931389e5bae2d9ede31824a89"
+      },
+      "right": {
+        "key": "suminagashi",
+        "label": "Suminagashi (1,065 B)",
+        "sourceRelPath": "experiments/continuum-flow-v1/suminagashi.mp4",
+        "mp4Sha256": "6208f9a4315246163896e838c10eb49d43990cd70d704e750a01c948aaf04eab"
+      }
+    },
+    {
+      "id": "D03",
+      "block": "D2_Lagomorph",
+      "matchup": "lagomorph_g96_vs_vortica",
+      "left": {
+        "key": "lagomorph_g96",
+        "label": "Lagomorph · G96 (1,772 B + 96 B)",
+        "sourceRelPath": "experiments/evolved-genome-d2-v1/lagomorph-g96.mp4",
+        "mp4Sha256": "b0d944d98485f75a49efe733e3be3cd6ba69624b25bdb07e90e0e73dbebd827d"
+      },
+      "right": {
+        "key": "vortica",
+        "label": "Vortica (1,791 B 3D Champion)",
+        "sourceRelPath": "experiments/volumetric-vortex-3d-v1/vortica.mp4",
+        "mp4Sha256": "1f56f935d6906f000e0f29ce817e1a61b5aabd1b5e994eed8312e79b928a5307"
+      }
+    },
+    {
+      "id": "D04",
+      "block": "D1_Unimorph",
+      "matchup": "unimorph_unda_vs_suminagashi",
+      "left": {
+        "key": "unimorph_unda",
+        "label": "Unimorph · unda (1,266 B + 32 B)",
+        "sourceRelPath": "experiments/universal-kernel-d1-v1/unda.mp4",
+        "mp4Sha256": "70f7a5e8a95586c040148a5b605c0586f421c6ddf55d57957902aca542c5dffb"
+      },
+      "right": {
+        "key": "suminagashi",
+        "label": "Suminagashi (1,065 B)",
+        "sourceRelPath": "experiments/continuum-flow-v1/suminagashi.mp4",
+        "mp4Sha256": "6208f9a4315246163896e838c10eb49d43990cd70d704e750a01c948aaf04eab"
+      }
+    },
+    {
+      "id": "D05",
+      "block": "D1_Unimorph",
+      "matchup": "unimorph_spira_vs_suminagashi",
+      "left": {
+        "key": "suminagashi",
+        "label": "Suminagashi (1,065 B)",
+        "sourceRelPath": "experiments/continuum-flow-v1/suminagashi.mp4",
+        "mp4Sha256": "6208f9a4315246163896e838c10eb49d43990cd70d704e750a01c948aaf04eab"
+      },
+      "right": {
+        "key": "unimorph_spira",
+        "label": "Unimorph · spira (1,266 B + 32 B)",
+        "sourceRelPath": "experiments/universal-kernel-d1-v1/spira.mp4",
+        "mp4Sha256": "83f3350fcbf03dad6b664ea4e7c30a40d6bfcbf1a638946c412d1da7015f8c21"
+      }
+    }
+  ]
+}

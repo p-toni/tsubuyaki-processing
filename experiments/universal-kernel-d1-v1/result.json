@@ -3,7 +3,7 @@
   "title": "Unimorph — One 1,266 B Immutable Kernel → Four Physical Universes",
   "rung": "Ladder D · Milestone D1",
   "date": "2026-12-09",
-  "status": "ARCHIVED_LOCAL_PENDING_HUMAN_BALLOT",
+  "status": "HUMAN_BLIND_VALIDATED_4_OF_4_SWEEP",
   "kernel": {
     "file": "kernel.js",
     "sha256": "a55deee63894e67e648a691f3cffaa7a2a6bfaa1aafd40f1674343ea35914471",
@@ -66,12 +66,16 @@
     "undaVsCtrl": { "geminiMp4": "2/2 clear", "claudeStrip": "2/2 clear", "total": "4/4 clear", "flips": 0 }
   },
   "humanBallot": {
-    "status": "PENDING_CONSOLIDATED_LADDER_D_BALLOT",
-    "matchups": [
-      "quanta vs Suminagashi",
-      "spira vs Suminagashi",
-      "morpho vs Suminagashi",
-      "unda vs Suminagashi"
-    ]
+    "status": "UNSEALED_AND_VERIFIED",
+    "manifestFile": "ladder-d-manifest.json",
+    "manifestSha256": "3183eb78bdd231e8d199739ff5d0fdfb97269bc7c60a83b2a082f04eb8c4a161",
+    "ballotFile": "ladder-d-ballot.json",
+    "scoreVsSuminagashi": "4/4",
+    "pairs": {
+      "D01": { "matchup": "morpho vs Suminagashi", "winner": "Unimorph · morpho", "strength": "slight" },
+      "D02": { "matchup": "quanta vs Suminagashi", "winner": "Unimorph · quanta", "strength": "clear" },
+      "D04": { "matchup": "unda vs Suminagashi", "winner": "Unimorph · unda", "strength": "clear" },
+      "D05": { "matchup": "spira vs Suminagashi", "winner": "Unimorph · spira", "strength": "clear" }
+    }
   }
 }

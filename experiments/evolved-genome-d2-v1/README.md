@@ -17,8 +17,8 @@
 - [genomes.json](genomes.json) — Evolved `G48` (`48 B`) and `G96` (`96 B`) uint8 developmental genomes
 - [evolution-log.json](evolution-log.json) — Logged generation-by-generation fitness progression
 - [check-lagomorph-law.mjs](check-lagomorph-law.mjs) — Grade-1 physics, exact Newtonian conservation, ablation & evolution verifier (`7/7` pass)
-- [result.json](result.json) — Consolidated metrics, blind semantic naming verdicts & SHA-256 digests
-- [selection.md](selection.md) — Iteration log & blind verification record
+- [result.json](result.json) — Consolidated metrics, blind semantic naming verdicts (AI vs human) & SHA-256 digests
+- [selection.md](selection.md) — Iteration log, blind AI verification, & unsealed blind human verdict (`HUMAN_SEMANTIC_BOUNDARY_NOT_REACHED_AT_96B`: human labeled both `S01`/`S02` `"something moving"` and preferred `Vortica` `clear` on `D03`; archived in [`ladder-d-ballot.json`](../universal-kernel-d1-v1/ladder-d-ballot.json))
 
 ## Reproducibility
 ```bash

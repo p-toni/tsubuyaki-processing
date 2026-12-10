@@ -21,5 +21,12 @@ Every universe was tested blindly in both left/right orders against the shared `
 - **`morpho` vs control:** `4/4` clear (`0` flips)
 - **`unda` vs control:** `4/4` clear (`0` flips)
 
+## Unsealed Blind Human Ballot (`ladder-d-ballot.json`, SHA-256 `3183eb78...`: `OK`)
+- **`D01` (`morpho` vs `Suminagashi`):** **`Unimorph · morpho` (`slight`)**
+- **`D02` (`quanta` vs `Suminagashi`):** **`Unimorph · quanta` (`clear`)**
+- **`D04` (`unda` vs `Suminagashi`):** **`Unimorph · unda` (`clear`)**
+- **`D05` (`spira` vs `Suminagashi`):** **`Unimorph · spira` (`clear`)**
+- **Score:** **`4/4` sweep over `Suminagashi` (`3` clear, `1` slight)** — exceeding the preregistered `>= 3/4` human gate from one immutable `1,266 B` kernel + four `32 B` genomes.
+
 ## Verdict
-**PROMOTED (local commit pending consolidated Ladder D blind human ballot vs `Suminagashi`).**
+**PROMOTED (HUMAN-VALIDATED `4/4` SWEEP OVER `Suminagashi`).**

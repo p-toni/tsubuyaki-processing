@@ -3,7 +3,7 @@
   "title": "Lagomorph — Immutable 1,772 B Newtonian 3D Engine × Offline-Evolved Byte Genomes (48 B vs 96 B)",
   "rung": "Ladder D · Milestone D2",
   "date": "2026-12-09",
-  "status": "ARCHIVED_LOCAL_PENDING_HUMAN_BALLOT",
+  "status": "HUMAN_SEMANTIC_BOUNDARY_NOT_REACHED_AT_96B",
   "engine": {
     "file": "engine.js",
     "sha256": "e25a90e70b5ceec872639feea2ee1949ac89ee2a61e2a3b3db9cc9709eaa6545",
@@ -83,10 +83,19 @@
     }
   },
   "humanBallot": {
-    "status": "PENDING_CONSOLIDATED_LADDER_D_BALLOT",
-    "tests": [
-      "Blind semantic naming on G48 and G96 (shuffled S01/S02)",
-      "Blind head-to-head face-off: G96 vs Vortica (1,791 B)"
-    ]
+    "status": "UNSEALED_AND_VERIFIED",
+    "manifestFile": "../universal-kernel-d1-v1/ladder-d-manifest.json",
+    "manifestSha256": "3183eb78bdd231e8d199739ff5d0fdfb97269bc7c60a83b2a082f04eb8c4a161",
+    "ballotFile": "../universal-kernel-d1-v1/ladder-d-ballot.json",
+    "blindSemanticNaming": {
+      "S01_g48": { "humanLabel": "something moving", "recognizedRabbit": false },
+      "S02_g96": { "humanLabel": "something moving", "recognizedRabbit": false }
+    },
+    "faceOffD03": {
+      "matchup": "Lagomorph G96 vs Vortica (1,791 B 3D Champion)",
+      "winner": "Vortica",
+      "strength": "clear"
+    },
+    "finding": "Honest lower bound on K(Genome): while 96 B (16 smooth metaballs) achieved 0.885 silhouette IoU, exact Newtonian hopping (925.5 px, 0.000000 px frictionless drift), and fooled both Gemini ('Hopping rabbit') and Claude ('Hopping bunny') blindly, a blind human labeled both G48 and G96 'something moving' and preferred Vortica (clear) — demonstrating both that AI vision models are more charitable than human semantic perception and that K_human(rabbit) > 96 B under uniform monochrome metaballs."
   }
 }
