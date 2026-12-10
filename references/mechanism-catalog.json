@@ -190,6 +190,20 @@
         "basin": "bilateral_newtonian_3d",
         "resolution": 400
       }
+    },
+    "SelfAdvectingVolumetricField48": {
+      "description": "48x48x48 2-component self-advecting 3D field packed into 384x288 (8x6 slices) HALF_FLOAT LINEAR FBO driven by a 40 B (10-float) symmetry+advection genome G",
+      "constraints": {
+        "basin": "volumetric_48_self_advecting",
+        "resolution": 400
+      }
+    },
+    "TaperedMultiSpeciesBody3D": {
+      "description": "M-node (M<=20) 720 Hz Newtonian bilateral tapered-capsule pre-smin RGB-blended multi-species organism decoded from compact 8-B/node uint8 genome G",
+      "constraints": {
+        "basin": "phyla_tapered_newtonian_3d",
+        "resolution": 400
+      }
     }
   },
   "morphisms": [
@@ -2076,6 +2090,80 @@
         "realtimeGpu"
       ],
       "failureModes": []
+    },
+    {
+      "id": "genesis3d_f1_self_advecting_kernel",
+      "role": "universal_kernel",
+      "rung": "Ladder F1",
+      "status": "verified_f1",
+      "gzipBytesEst": 1610,
+      "drawMsEst": 0.1,
+      "inputs": [
+        "RenderBufferConfig"
+      ],
+      "outputs": [
+        "SelfAdvectingVolumetricField48",
+        "FrameStream400"
+      ],
+      "domainConstraints": {
+        "basin": "volumetric_48_self_advecting",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "vascular48TuringUnstableAndGrowth >= 2.5",
+        "advectDeltaL2 >= 0.04All3AndAdvect0ZeroSpeed",
+        "mitosisAndToroidCurl >= 150AndLateFlux >= 0.001",
+        "coupling0ZeroDelta"
+      ],
+      "ablationSwitches": [
+        "COUPLING",
+        "ADVECT"
+      ],
+      "qualities": [
+        "negativeSpacePreserved",
+        "dualToneMineralPalette",
+        "realtimeGpu"
+      ],
+      "failureModes": []
+    },
+    {
+      "id": "phyla_f2_tapered_multispecies_kernel",
+      "role": "universal_kernel",
+      "rung": "Ladder F2",
+      "status": "verified_f2",
+      "gzipBytesEst": 1610,
+      "drawMsEst": 0.0,
+      "inputs": [
+        "RenderBufferConfig"
+      ],
+      "outputs": [
+        "TaperedMultiSpeciesBody3D",
+        "FrameStream400"
+      ],
+      "domainConstraints": {
+        "basin": "phyla_tapered_newtonian_3d",
+        "resolution": 400,
+        "backend": "webgl2"
+      },
+      "requiredInvariants": [
+        "friction0ExactZeroHorizontalDriftAll3",
+        "travelX >= 350AndHops >= 6All3",
+        "postureDisciplineRabbitAndFrogMaxTilt <= 0.55",
+        "multiPhylaPigmentAndAspectDivergence",
+        "impulse0ZeroHopsAll3"
+      ],
+      "ablationSwitches": [
+        "IMPULSE",
+        "FRICTION"
+      ],
+      "qualities": [
+        "articulatedSilhouette",
+        "negativeSpacePreserved",
+        "dualToneMineralPalette",
+        "realtimeGpu"
+      ],
+      "failureModes": []
     }
   ],
   "presets": {
@@ -2391,6 +2479,51 @@
       },
       "morphisms": [
         "bilateria_e2_bilateral_genome_kernel",
+        "shell_webgl_p5_scaffolding"
+      ]
+    },
+    "genesis3d_f1_candidate": {
+      "title": "Ladder F1 Genesis3D (One 1,800 B Immutable 48^3 Self-Advecting 3D Volumetric Kernel -> 3 Worlds from 40 B Genomes)",
+      "targetTier": "micro-law",
+      "experiment": "experiments/genesis-3d-f1-v1",
+      "empiricalMeasured": {
+        "winner": "kernel48.js",
+        "gzipBytes": 1800,
+        "tokenCountJs": 310,
+        "drawMsMedian": 0.1,
+        "genomeBytesPerUniverse": 40,
+        "verdict": "VERIFIED_AWAITING_BLIND_HUMAN_BALLOT",
+        "grade1": "7/7 pass (vascular 3D Turing 2.676x & advectDeltaL2 0.075; mitosis curl3D 4681.9 & advectDeltaL2 0.407; toroid curl3D 6710.5 & advectDeltaL2 0.641; ADVECT=0 speed 0; COUPLING=0 delta 0)",
+        "blindControls": "12/12 clear (0 flips across Gemini MP4 + Claude strips)",
+        "kernelSha256": "8f61f93a2a928e6b282884f00c4124b26a9327a82e4763dcb943a4e390442d14"
+      },
+      "morphisms": [
+        "genesis3d_f1_self_advecting_kernel",
+        "shell_webgl_p5_scaffolding"
+      ]
+    },
+    "phyla_f2_candidate": {
+      "title": "Ladder F2 Phyla (Immutable 1,800 B Tapered RGB-Blended Zero-Anatomy 3D Engine x Evolved g_open 64 B, g_rabbit 160 B, g_frog 160 B)",
+      "targetTier": "micro-law",
+      "experiment": "experiments/phyla-evo-f2-v1",
+      "empiricalMeasured": {
+        "winner": "engine.js",
+        "gzipBytes": 1800,
+        "tokenCountJs": 1772,
+        "drawMsMedian": 0.0,
+        "genomeBytes": [64, 160, 160],
+        "verdict": "VERIFIED_AWAITING_BLIND_HUMAN_BALLOT",
+        "grade1": "7/7 pass (FRICTION=0 exact 0.000000 px all 3; g_open +592 px/29 hops; g_rabbit +705.9 px/20 hops/maxTilt 0.529/60% fawn; g_frog +816.9 px/11 hops/maxTilt 0.406/60% emerald; IMPULSE=0 0 hops all 3)",
+        "blindControls": "8/8 clear (0 flips across g_rabbit & g_frog on Gemini MP4 + Claude strips)",
+        "blindAiSemanticNaming": {
+          "g_open": ["blobby green creature hopping and curling up", "blob creature landing and tumbling on ground"],
+          "g_rabbit": ["brown rabbit hopping forward", "cartoon rabbit hopping and running around"],
+          "g_frog": ["green frog hopping forward", "green cartoon frog tumbling and crawling"]
+        },
+        "engineSha256": "58db9c394ff755f4b7afb507fac43a2daebe1261b69be252b866cb668f370925"
+      },
+      "morphisms": [
+        "phyla_f2_tapered_multispecies_kernel",
         "shell_webgl_p5_scaffolding"
       ]
     }

@@ -225,3 +225,33 @@ test('Ladder E (Omnis3D E1 volumetric 3D kernel & Bilateria E2 bilateral multi-m
   assert.equal(illegalCrossE.pass, false);
   assert.ok(illegalCrossE.domainErrors.some((e) => e.includes('DOMAIN_BASIN_MISMATCH')));
 });
+
+test('Ladder F (Genesis3D F1 48^3 self-advecting kernel & Phyla F2 tapered multi-species engine) presets pass strict micro-law checks', () => {
+  const genesis = verifyComposition(catalog, catalog.presets.genesis3d_f1_candidate);
+  assert.equal(genesis.pass, true);
+  assert.equal(genesis.actualTier, 'micro-law');
+  assert.ok(genesis.totalGzipBytes <= 1800);
+  assert.ok(genesis.ablationSwitches.includes('COUPLING'));
+  assert.ok(genesis.ablationSwitches.includes('ADVECT'));
+  assert.ok(genesis.qualities.includes('dualToneMineralPalette'));
+
+  const phyla = verifyComposition(catalog, catalog.presets.phyla_f2_candidate);
+  assert.equal(phyla.pass, true);
+  assert.equal(phyla.actualTier, 'micro-law');
+  assert.ok(phyla.totalGzipBytes <= 1800);
+  assert.ok(phyla.ablationSwitches.includes('IMPULSE'));
+  assert.ok(phyla.ablationSwitches.includes('FRICTION'));
+  assert.ok(phyla.qualities.includes('articulatedSilhouette'));
+
+  const illegalCrossF = verifyComposition(catalog, {
+    title: 'Illegal F1 48^3 self-advecting field spliced into F2 tapered multi-species body',
+    targetTier: 'micro-law',
+    morphisms: [
+      'genesis3d_f1_self_advecting_kernel',
+      'phyla_f2_tapered_multispecies_kernel',
+      'shell_webgl_p5_scaffolding',
+    ],
+  });
+  assert.equal(illegalCrossF.pass, false);
+  assert.ok(illegalCrossF.domainErrors.some((e) => e.includes('DOMAIN_BASIN_MISMATCH')));
+});
