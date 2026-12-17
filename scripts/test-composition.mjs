@@ -276,3 +276,28 @@ test('Ladder G2 zero-rescue unseen presets (B1 convection, B2 spinodal, B3 3D RF
   assert.equal(illegalCrossG.pass, false);
   assert.ok(illegalCrossG.domainErrors.some((e) => e.includes('DOMAIN_BASIN_MISMATCH')));
 });
+
+test('Ladder H2 Pelagios coupled 3D wave-PDE <-> RFT swimmer preset passes strict micro-law checks', () => {
+  const pelagios = verifyComposition(catalog, catalog.presets.pelagios_h2_candidate);
+  assert.equal(pelagios.pass, true, 'pelagios_h2_candidate should pass');
+  assert.equal(pelagios.actualTier, 'micro-law');
+  assert.ok(pelagios.totalGzipBytes <= 1800, 'pelagios gzip <= 1800');
+  assert.ok(pelagios.ablationSwitches.includes('BODY_TO_FIELD'));
+  assert.ok(pelagios.ablationSwitches.includes('FIELD_TO_BODY'));
+  assert.ok(pelagios.ablationSwitches.includes('ANISO'));
+  assert.ok(pelagios.ablationSwitches.includes('IMPULSE'));
+  assert.ok(pelagios.qualities.includes('articulatedSilhouette'));
+  assert.ok(pelagios.qualities.includes('dualToneMineralPalette'));
+
+  const illegalCrossH2 = verifyComposition(catalog, {
+    title: 'Illegal Pelagios coupled wave-swimmer spliced into B3 uncoupled RFT serpent',
+    targetTier: 'micro-law',
+    morphisms: [
+      'pelagios_h2_coupled_wave_swimmer_kernel',
+      'g2_b3_rft_serpent_3d_kernel',
+      'shell_webgl_p5_scaffolding',
+    ],
+  });
+  assert.equal(illegalCrossH2.pass, false);
+  assert.ok(illegalCrossH2.domainErrors.some((e) => e.includes('DOMAIN_BASIN_MISMATCH')));
+});
