@@ -24,6 +24,10 @@ export const LOCKED_BOUNDS = Object.freeze({
   maxControlToIntactMotionRatio: 0.25,
   minScale1xRetention: 0.75,
   minVarianceRetention4xTo1x: 0.92,
+  maxHighlightClipDelta: 0.02,
+  minHighlightClipCeiling: 0.03,
+  maxMeanLumaIncrease: 0.07,
+  maxP95LumaIncrease: 0.10,
 });
 
 export const ALLOWED_MODES = Object.freeze(['scalar', 'archive']);
@@ -92,9 +96,14 @@ export function evaluateCausalVitalityGate(intactVit, controlVit, intactSha, con
   };
 }
 
-export function evaluateVisualFloor(intactVit, run0Scale1x, opts = {}) {
+export function evaluateVisualFloor(intactVit, run0Scale1x, opts = {}, run0Optical = null) {
   const minScaleRet = opts.minScale1xRetention ?? LOCKED_BOUNDS.minScale1xRetention;
   const minVarRet = opts.minVarianceRetention4xTo1x ?? LOCKED_BOUNDS.minVarianceRetention4xTo1x;
+  const maxClipDelta = opts.maxHighlightClipDelta ?? LOCKED_BOUNDS.maxHighlightClipDelta;
+  const minClipCeil = opts.minHighlightClipCeiling ?? LOCKED_BOUNDS.minHighlightClipCeiling;
+  const maxMeanInc = opts.maxMeanLumaIncrease ?? LOCKED_BOUNDS.maxMeanLumaIncrease;
+  const maxP95Inc = opts.maxP95LumaIncrease ?? LOCKED_BOUNDS.maxP95LumaIncrease;
+
   const reasons = [];
   const mc = intactVit?.multiscaleComplexity || {};
   const scale1x = mc.scale1x ?? 0;
@@ -107,7 +116,27 @@ export function evaluateVisualFloor(intactVit, run0Scale1x, opts = {}) {
   if (varRet < minVarRet) {
     reasons.push(`VISUAL_FLOOR: varianceRetention4xTo1x=${varRet.toFixed(4)} < ${minVarRet}`);
   }
-  return { pass: reasons.length === 0, reasons, scale1x, varianceRetention4xTo1x: varRet };
+
+  const opt = intactVit?.optical || null;
+  if (opt && run0Optical) {
+    const clipCeil = Math.max((run0Optical.highlightClipFrac ?? 0) + maxClipDelta, minClipCeil);
+    if (opt.highlightClipFrac > clipCeil) {
+      reasons.push(
+        `OPTICAL_CLIP: highlightClipFrac=${opt.highlightClipFrac.toFixed(4)} > ${clipCeil.toFixed(4)} (run0=${(run0Optical.highlightClipFrac ?? 0).toFixed(4)})`
+      );
+    }
+    if (run0Optical.meanLuma != null && opt.meanLuma - run0Optical.meanLuma > maxMeanInc) {
+      reasons.push(
+        `OPTICAL_LUMA: meanLuma=${opt.meanLuma.toFixed(4)} exceeds run0=${run0Optical.meanLuma.toFixed(4)} by +${(opt.meanLuma - run0Optical.meanLuma).toFixed(4)} (> +${maxMeanInc})`
+      );
+    }
+    if (run0Optical.p95Luma != null && opt.p95Luma - run0Optical.p95Luma > maxP95Inc) {
+      reasons.push(
+        `OPTICAL_P95: p95Luma=${opt.p95Luma.toFixed(4)} exceeds run0=${run0Optical.p95Luma.toFixed(4)} by +${(opt.p95Luma - run0Optical.p95Luma).toFixed(4)} (> +${maxP95Inc})`
+      );
+    }
+  }
+  return { pass: reasons.length === 0, reasons, scale1x, varianceRetention4xTo1x: varRet, optical: opt };
 }
 
 export function stripHtmlToVisibleText(html) {
@@ -436,7 +465,7 @@ export function runFixedRun0VisualGuard(run0DualPath, candDualPath, outDir) {
   fs.copyFileSync(run0DualPath, path.join(blindDir, 'rev_B.jpg'));
 
   const q =
-    'Visual craft & non-regression check: compare form readability, lighting/shading richness, environmental depth (floor/caustics/shadows), and sustained organic motion across both sheets. Pick the stronger visual result (or tie if substantially equivalent).';
+    'Structural glitch & pathology veto ONLY (explicitly DISCOUNT global brightness, saturation, or caustic intensity). Compare form continuity, geometry smoothness, absence of mechanical segmentation/tearing/clipping blowout, and sustained organic motion. Pick a winner ONLY if one sheet has a clear structural or motion defect; otherwise reply tie.';
   const fwd = askClaudePair(path.join(blindDir, 'fwd_A.jpg'), path.join(blindDir, 'fwd_B.jpg'), q);
   const rev = askClaudePair(path.join(blindDir, 'rev_A.jpg'), path.join(blindDir, 'rev_B.jpg'), q);
   const result = evaluateFixedRun0GuardVerdict(fwd, rev);
@@ -534,6 +563,9 @@ export function verifyLocks(expDir, config) {
   };
   check('baseline', config.baselinePath, config.locks?.baselineSha256);
   check('check-law', config.checkLawPath, config.locks?.checkLawSha256);
+  if (config.locks?.run0PhysicsSha256) {
+    check('run0_physics', path.join('.auto', 'run0', 'physics.json'), config.locks.run0PhysicsSha256);
+  }
   if (config.locks?.run0DualSha256) {
     check('run0_dual', path.join('.auto', 'run0', 'intact_dual.jpg'), config.locks.run0DualSha256);
   }
@@ -629,14 +661,18 @@ export function buildSummaryMarkdown(config, entries) {
 }
 
 function getBestFromLog(entries) {
-  const kept = entries.filter((e) => e.status === 'keep' || e.status === 'baseline');
-  return kept[kept.length - 1] || null;
+  const active = entries.filter((e) => e.status === 'keep' || e.status === 'baseline' || e.status === 'rollback');
+  return active[active.length - 1] || null;
 }
 
-function runPhysicsVerifier(expDir, checkLawPath, candidatePath) {
+function runPhysicsVerifier(expDir, checkLawPath, candidatePath, run0PhysicsPath = null) {
   const absCheck = path.isAbsolute(checkLawPath) ? checkLawPath : path.join(expDir, checkLawPath);
   const absCand = path.isAbsolute(candidatePath) ? candidatePath : path.join(expDir, candidatePath);
-  const res = spawnSync('node', [absCheck, absCand], {
+  const cliArgs = [absCheck, absCand];
+  if (run0PhysicsPath && fs.existsSync(run0PhysicsPath)) {
+    cliArgs.push('--run0', run0PhysicsPath);
+  }
+  const res = spawnSync('node', cliArgs, {
     cwd: expDir,
     encoding: 'utf8',
     timeout: 60000,
@@ -662,10 +698,63 @@ function runPhysicsVerifier(expDir, checkLawPath, candidatePath) {
   return { pass, reasons, result: parsed };
 }
 
+function shouldRunClaudeStructuralVeto(entries, candidateMetric, config) {
+  const everyN = config.visualGuard?.claudeEveryNKeeps ?? 4;
+  const minPct = config.visualGuard?.claudeMinPctDelta ?? 5;
+  if (everyN <= 1 && minPct <= 0) return true;
+  let lastIdx = -1;
+  for (let i = entries.length - 1; i >= 0; i--) {
+    if (entries[i].visualGuard) { lastIdx = i; break; }
+  }
+  const refEntry = lastIdx >= 0 ? entries[lastIdx] : entries.find((e) => e.run === 0);
+  const keepsSince = entries.slice(lastIdx + 1).filter((e) => e.status === 'keep').length + 1;
+  if (keepsSince >= everyN) return true;
+  if (refEntry?.metricValue && candidateMetric != null) {
+    const pct = (Math.abs(candidateMetric - refEntry.metricValue) / Math.abs(refEntry.metricValue)) * 100;
+    if (pct >= minPct) return true;
+  }
+  return false;
+}
+
+function pruneRunDir(runDir, keepDualJpg = false) {
+  if (!runDir || !fs.existsSync(runDir)) return;
+  for (const name of fs.readdirSync(runDir)) {
+    const p = path.join(runDir, name);
+    const st = fs.statSync(p);
+    if (st.isDirectory() && name.startsWith('_blind_')) {
+      fs.rmSync(p, { recursive: true, force: true });
+    } else if (st.isFile()) {
+      const drop =
+        name.endsWith('.mp4') ||
+        name.startsWith('_run_') ||
+        name.endsWith('_macro_1fps.jpg') ||
+        name.endsWith('_micro_12fps.jpg') ||
+        (!keepDualJpg && name.endsWith('.jpg'));
+      if (drop) fs.unlinkSync(p);
+    }
+  }
+}
+
+function pruneAllRunsMedia(autoDir) {
+  const runsRoot = path.join(autoDir, 'runs');
+  if (!fs.existsSync(runsRoot)) return;
+  for (const d of fs.readdirSync(runsRoot)) {
+    const p = path.join(runsRoot, d);
+    if (fs.statSync(p).isDirectory()) pruneRunDir(p, false);
+  }
+}
+
+function copyTreeSync(srcDir, dstDir) {
+  if (!fs.existsSync(srcDir)) return;
+  fs.rmSync(dstDir, { recursive: true, force: true });
+  fs.cpSync(srcDir, dstDir, { recursive: true });
+}
+
 function executeFiveStages({
   expDir,
   config,
   runIndex,
+  entries = [],
   isBaseline = false,
   bestEntry = null,
   keepOnTie = false,
@@ -722,7 +811,8 @@ function executeFiveStages({
   let stage2Ok = true;
   if (config.checkLawPath) {
     timed('stage2_grade1_physics', () => {
-      const phys = runPhysicsVerifier(expDir, config.checkLawPath, candidatePath);
+      const run0PhysPath = isBaseline ? null : path.join(autoDir, 'run0', 'physics.json');
+      const phys = runPhysicsVerifier(expDir, config.checkLawPath, candidatePath, run0PhysPath);
       data.physics = phys.result;
       if (!phys.pass) {
         stage2Ok = false;
@@ -782,7 +872,12 @@ function executeFiveStages({
       return;
     }
     if (!isBaseline && config.visualGuard?.enabled) {
-      const vf = evaluateVisualFloor(vIntact, config.locks?.run0Scale1x, config.visualGuard);
+      const vf = evaluateVisualFloor(
+        vIntact,
+        config.locks?.run0Scale1x,
+        config.visualGuard,
+        config.locks?.run0Optical || null
+      );
       data.visualFloor = vf;
       if (!vf.pass) {
         reasons.push(...vf.reasons);
@@ -872,8 +967,9 @@ function executeFiveStages({
     data.media = { intact: mIntact, control: mCtrl };
 
     if (!isBaseline && !skipAiGuard && config.visualGuard?.enabled && config.visualGuard?.useFixedRun0SwapPair) {
+      const mValCur = getNestedValue(data, config.metric);
       const run0Dual = path.join(autoDir, 'run0', 'intact_dual.jpg');
-      if (fs.existsSync(run0Dual)) {
+      if (fs.existsSync(run0Dual) && shouldRunClaudeStructuralVeto(entries, mValCur, config)) {
         const vg = runFixedRun0VisualGuard(run0Dual, mIntact.dualPath, runDir);
         data.visualGuard = vg;
         if (!vg.pass) {
@@ -917,6 +1013,9 @@ export function initSession({
   controlPreamble = '',
   visualGuard = true,
   useFixedRun0SwapPair = true,
+  requireVideoGuard = false,
+  claudeEveryNKeeps = 4,
+  claudeMinPctDelta = 5,
   claudeCausalKillGate = false,
   archive = null,
   gitEnabled = true,
@@ -976,26 +1075,37 @@ export function initSession({
       enabled: Boolean(visualGuard),
       minScale1xRetention: LOCKED_BOUNDS.minScale1xRetention,
       minVarianceRetention4xTo1x: LOCKED_BOUNDS.minVarianceRetention4xTo1x,
+      maxHighlightClipDelta: LOCKED_BOUNDS.maxHighlightClipDelta,
+      minHighlightClipCeiling: LOCKED_BOUNDS.minHighlightClipCeiling,
+      maxMeanLumaIncrease: LOCKED_BOUNDS.maxMeanLumaIncrease,
+      maxP95LumaIncrease: LOCKED_BOUNDS.maxP95LumaIncrease,
       useFixedRun0SwapPair: Boolean(useFixedRun0SwapPair),
+      requireVideoGuard: Boolean(requireVideoGuard),
+      claudeEveryNKeeps,
+      claudeMinPctDelta,
     },
     archive: archive || null,
     locks: {
       baselineSha256: sha256File(absBase),
       checkLawSha256: absCheck ? sha256File(absCheck) : null,
       run0LawSha256: sha256File(absPrimary),
+      run0PhysicsSha256: null,
       run0DualSha256: null,
       run0Scale1x: null,
+      run0Optical: null,
     },
   };
 
   copyMutableFiles(absExp, mutableFiles, path.join(autoDir, 'run0'));
   copyMutableFiles(absExp, mutableFiles, path.join(autoDir, 'best'));
+  copyMutableFiles(absExp, mutableFiles, path.join(autoDir, 'verified-best'));
   writeJson(path.join(autoDir, 'config.json'), config);
 
   const res = executeFiveStages({
     expDir: absExp,
     config,
     runIndex: 0,
+    entries: [],
     isBaseline: true,
     skipRender,
     skipAiGuard: true,
@@ -1003,6 +1113,12 @@ export function initSession({
 
   if (res.status !== 'baseline') {
     throw new Error(`Run 0 baseline failed verification: ${res.reasons.join('; ')}`);
+  }
+
+  if (res.data.physics) {
+    const physPath = path.join(autoDir, 'run0', 'physics.json');
+    writeJson(physPath, res.data.physics);
+    config.locks.run0PhysicsSha256 = sha256File(physPath);
   }
 
   if (!skipRender && res.data.media?.intact?.dualPath) {
@@ -1014,10 +1130,13 @@ export function initSession({
     fs.copyFileSync(path.join(res.runDir, 'control.mp4'), path.join(autoDir, 'best', 'media', 'control.mp4'));
     fs.copyFileSync(res.data.media.intact.dualPath, path.join(autoDir, 'best', 'media', 'intact_dual.jpg'));
     fs.copyFileSync(res.data.media.intact.rowPath, path.join(autoDir, 'best', 'media', 'intact_keyframes_5x1.jpg'));
+    copyTreeSync(path.join(autoDir, 'best'), path.join(autoDir, 'verified-best'));
     config.locks.run0DualSha256 = sha256File(path.join(autoDir, 'run0', 'intact_dual.jpg'));
     config.locks.run0Scale1x = res.data.vitality?.intact?.multiscaleComplexity?.scale1x ?? null;
-    writeJson(path.join(autoDir, 'config.json'), config);
+    config.locks.run0Optical = res.data.vitality?.intact?.optical ?? null;
+    pruneRunDir(res.runDir, false);
   }
+  writeJson(path.join(autoDir, 'config.json'), config);
 
   const totalMs = Object.values(res.stagesMs).reduce((a, b) => a + b, 0);
   const entry = {
@@ -1092,6 +1211,7 @@ export function runIteration({
       expDir: absExp,
       config,
       runIndex,
+      entries,
       isBaseline: false,
       bestEntry,
       keepOnTie,
@@ -1134,8 +1254,10 @@ export function runIteration({
       writeJson(cellsPath, cells);
       copyMutableFiles(absExp, config.mutableFiles, path.join(autoDir, 'archive', res.archiveCell));
     }
+    pruneRunDir(res.runDir, false);
   } else {
     restoreMutableFiles(absExp, config.mutableFiles, path.join(autoDir, 'best'));
+    pruneRunDir(res.runDir, false);
   }
 
   const entry = {
@@ -1234,7 +1356,81 @@ export function resumeSession(expDir) {
   return { resumed: true, status: getStatus(absExp), summary };
 }
 
-export function finalizeSession({ expDir, merge = false, deleteBranch = false }) {
+export function recordVideoGuard({ expDir, fwd, rev, judge = 'gemini-mp4-subagent' }) {
+  const absExp = resolveExpDir(expDir);
+  const autoDir = autoDirOf(absExp);
+  const config = readJson(path.join(autoDir, 'config.json'));
+  const entries = readLogEntries(absExp);
+  const primaryRel = config.mutableFiles[0];
+  const bestLawPath = path.join(autoDir, 'best', primaryRel);
+  const run0Mp4 = path.join(autoDir, 'run0', 'intact.mp4');
+  const bestMp4 = path.join(autoDir, 'best', 'media', 'intact.mp4');
+
+  const verdict = evaluateFixedRun0GuardVerdict(fwd, rev);
+  const record = {
+    schema: 'autoresearch-video-guard-v1',
+    recordedAt: new Date().toISOString(),
+    judge,
+    run0Mp4Sha256: fs.existsSync(run0Mp4) ? sha256File(run0Mp4) : null,
+    bestMp4Sha256: fs.existsSync(bestMp4) ? sha256File(bestMp4) : null,
+    bestLawSha256: fs.existsSync(bestLawPath) ? sha256File(bestLawPath) : null,
+    verdict,
+    rolledBack: false,
+  };
+
+  if (verdict.pass) {
+    copyTreeSync(path.join(autoDir, 'best'), path.join(autoDir, 'verified-best'));
+    const curBest = getBestFromLog(entries);
+    writeJson(path.join(autoDir, 'verified-best', 'meta.json'), {
+      run: curBest?.run ?? 0,
+      metricValue: curBest?.metricValue ?? null,
+      tieValue: curBest?.tieValue ?? null,
+    });
+  } else {
+    record.rolledBack = true;
+    const verifiedDir = path.join(autoDir, 'verified-best');
+    let restoredMeta = entries.find((e) => e.run === 0) || null;
+    if (fs.existsSync(path.join(verifiedDir, 'meta.json'))) {
+      restoredMeta = readJson(path.join(verifiedDir, 'meta.json'));
+    }
+    if (fs.existsSync(verifiedDir)) {
+      copyTreeSync(verifiedDir, path.join(autoDir, 'best'));
+      restoreMutableFiles(absExp, config.mutableFiles, path.join(autoDir, 'best'));
+    }
+    const rollbackEntry = {
+      run: entries.length,
+      timestamp: new Date().toISOString(),
+      status: 'rollback',
+      hypothesis: `Native-video promotion guard (${judge}) rollback to verified-best (run #${restoredMeta?.run ?? 0})`,
+      metricValue: restoredMeta?.metricValue ?? null,
+      tieValue: restoredMeta?.tieValue ?? null,
+      deltaFromBest: null,
+      deltaFromRun0: null,
+      videoGuard: verdict,
+      stagesMs: {},
+      longestStage: { stage: 'video_guard', ms: 0 },
+      totalMs: 0,
+      reasons: [
+        `VIDEO_REGRESSION: fixed Run-0 beat candidate 2/2 clear on native video (fwd="${fwd?.reason || ''}", rev="${rev?.reason || ''}")`,
+      ],
+    };
+    appendLogEntry(absExp, rollbackEntry);
+    fs.writeFileSync(path.join(autoDir, 'summary.md'), buildSummaryMarkdown(config, [...entries, rollbackEntry]));
+  }
+
+  writeJson(path.join(autoDir, 'video-guard.json'), record);
+  if (config.gitEnabled) {
+    const gitRoot = findGitRoot(absExp);
+    if (gitRoot) {
+      const relExp = path.relative(gitRoot, absExp);
+      const label = verdict.pass ? 'pass' : 'rollback';
+      commitPathsIfChanged(gitRoot, [relExp], `auto(${config.name}): record native-video guard (${label})`);
+    }
+  }
+  return record;
+}
+
+export function finalizeSession({ expDir, merge = false, deleteBranch = false, requireVideoGuard = null }) {
   const absExp = resolveExpDir(expDir);
   const autoDir = autoDirOf(absExp);
   const config = readJson(path.join(autoDir, 'config.json'));
@@ -1242,7 +1438,26 @@ export function finalizeSession({ expDir, merge = false, deleteBranch = false })
   const run0 = entries.find((e) => e.run === 0) || null;
   const best = getBestFromLog(entries);
 
+  const mustCheckVideo = requireVideoGuard ?? Boolean(config.visualGuard?.requireVideoGuard);
+  if (merge && mustCheckVideo) {
+    const vgPath = path.join(autoDir, 'video-guard.json');
+    if (!fs.existsSync(vgPath)) {
+      throw new Error('Cannot --merge: missing native-video promotion verdict (.auto/video-guard.json). Run record-video-guard first.');
+    }
+    const vg = readJson(vgPath);
+    const bestLawSha = sha256File(path.join(autoDir, 'best', config.mutableFiles[0]));
+    const bestMp4Path = path.join(autoDir, 'best', 'media', 'intact.mp4');
+    const bestMp4Sha = fs.existsSync(bestMp4Path) ? sha256File(bestMp4Path) : null;
+    if (!vg.verdict?.pass) {
+      throw new Error('Cannot --merge: native-video promotion guard did not pass.');
+    }
+    if (vg.bestLawSha256 !== bestLawSha || (bestMp4Sha && vg.bestMp4Sha256 !== bestMp4Sha)) {
+      throw new Error('Cannot --merge: .auto/video-guard.json is stale (SHA-256 mismatch with current .auto/best/). Re-run record-video-guard.');
+    }
+  }
+
   restoreMutableFiles(absExp, config.mutableFiles, path.join(autoDir, 'best'));
+  pruneAllRunsMedia(autoDir);
 
   const bestMediaDir = path.join(autoDir, 'best', 'media');
   if (fs.existsSync(path.join(bestMediaDir, 'intact.mp4'))) {
@@ -1354,6 +1569,9 @@ function main() {
       controlPreamble: args['preamble-js'] || '',
       visualGuard: !args['no-visual-guard'],
       useFixedRun0SwapPair: !args['no-swap-guard'],
+      requireVideoGuard: Boolean(args['require-video-guard']),
+      claudeEveryNKeeps: args['claude-every'] ? Number(args['claude-every']) : 4,
+      claudeMinPctDelta: args['claude-min-pct'] ? Number(args['claude-min-pct']) : 5,
       claudeCausalKillGate: Boolean(args['claude-causal']),
       gitEnabled: !args['no-git'],
       skipRender: Boolean(args['skip-render']),
@@ -1369,6 +1587,16 @@ function main() {
       force: Boolean(args.force),
     });
     console.log(JSON.stringify(entry, null, 2));
+  } else if (cmd === 'record-video-guard') {
+    const payload = args.file ? readJson(args.file) : { fwd: JSON.parse(args.fwd), rev: JSON.parse(args.rev) };
+    const rec = recordVideoGuard({
+      expDir: args.dir || args['exp-dir'] || '.',
+      fwd: payload.fwd,
+      rev: payload.rev,
+      judge: args.judge || payload.judge || 'gemini-mp4-subagent',
+    });
+    console.log(JSON.stringify(rec, null, 2));
+    if (!rec.verdict.pass) process.exit(1);
   } else if (cmd === 'status') {
     console.log(JSON.stringify(getStatus(args.dir || args['exp-dir'] || '.'), null, 2));
   } else if (cmd === 'pause') {
@@ -1382,6 +1610,7 @@ function main() {
       expDir: args.dir || args['exp-dir'] || '.',
       merge: Boolean(args.merge),
       deleteBranch: Boolean(args['delete-branch']),
+      requireVideoGuard: args['require-video-guard'] ? true : (args['no-video-guard'] ? false : null),
     });
     console.log(JSON.stringify(out, null, 2));
   } else if (cmd === 'verify') {

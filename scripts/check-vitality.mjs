@@ -39,10 +39,13 @@ if (isMain) {
 
 function lumaArray({ w, h, rgba }) {
   const out = new Uint8Array(w * h);
+  let clipCount = 0;
   for (let i = 0, p = 0; i < out.length; i++, p += 4) {
-    out[i] = Math.round(0.2126 * rgba[p] + 0.7152 * rgba[p + 1] + 0.0722 * rgba[p + 2]);
+    const r = rgba[p], g = rgba[p + 1], b = rgba[p + 2];
+    out[i] = Math.round(0.2126 * r + 0.7152 * g + 0.0722 * b);
+    if (r >= 248 || g >= 248 || b >= 248) clipCount++;
   }
-  return { w, h, luma: out };
+  return { w, h, luma: out, highlightClipFrac: out.length ? clipCount / out.length : 0 };
 }
 
 function downsample2x({ w, h, luma }) {
@@ -136,9 +139,10 @@ function lumaVariance(luma) {
   return v / luma.length;
 }
 
-  // Multi-scale spatial compression complexity and variance retention on 6 evenly spaced frames.
+  // Multi-scale spatial compression complexity, variance retention, and optical stats on 6 evenly spaced frames.
   const complexityFrames = pickEvenly(frames, Math.min(6, n));
   const c1s = [], c2s = [], c4s = [], vRets = [];
+  const meanLs = [], stdLs = [], p95Ls = [], clipFs = [];
   for (const f1 of complexityFrames) {
     const f2 = downsample2x(f1);
     const f4 = downsample2x(f2);
@@ -148,12 +152,36 @@ function lumaVariance(luma) {
     const v1 = lumaVariance(f1.luma);
     const v4 = lumaVariance(f4.luma);
     vRets.push(v1 > 1e-6 ? v4 / v1 : 0);
+
+    const hist = new Uint32Array(256);
+    let lSum = 0, lClip = 0;
+    for (let i = 0; i < f1.luma.length; i++) {
+      const lv = f1.luma[i];
+      hist[lv]++;
+      lSum += lv;
+      if (lv >= 248) lClip++;
+    }
+    const totalPx = f1.luma.length || 1;
+    const target95 = Math.floor(0.95 * (totalPx - 1));
+    let acc = 0, p95Bin = 255;
+    for (let b = 0; b < 256; b++) {
+      acc += hist[b];
+      if (acc > target95) { p95Bin = b; break; }
+    }
+    meanLs.push(lSum / (totalPx * 255));
+    stdLs.push(Math.sqrt(v1) / 255);
+    p95Ls.push(p95Bin / 255);
+    clipFs.push(f1.highlightClipFrac != null ? f1.highlightClipFrac : lClip / totalPx);
   }
   const c1 = avg(c1s);
   const c2 = avg(c2s);
   const c4 = avg(c4s);
   const scaleRetention = c1 > 1e-9 ? c4 / c1 : 0;
   const varianceRetention = avg(vRets);
+  const meanLuma = avg(meanLs);
+  const lumaStd = avg(stdLs);
+  const p95Luma = avg(p95Ls);
+  const highlightClipFrac = avg(clipFs);
 
   // Frame-to-frame motion jerk/spikiness (max step / median step).
   const sortedSteps = [...stepDiffs].sort((a, b) => a - b);
@@ -198,6 +226,12 @@ function lumaVariance(luma) {
       scale4x: +c4.toFixed(4),
       scaleRetention4xTo1x: +scaleRetention.toFixed(3),
       varianceRetention4xTo1x: +varianceRetention.toFixed(3),
+    },
+    optical: {
+      meanLuma: +meanLuma.toFixed(4),
+      lumaStd: +lumaStd.toFixed(4),
+      p95Luma: +p95Luma.toFixed(4),
+      highlightClipFrac: +highlightClipFrac.toFixed(4),
     },
     vetoes,
     warnings,
