@@ -1,0 +1,78 @@
+{
+  "schema": "autoresearch-result-v2",
+  "finalizedAt": "2026-12-10T14:40:57.156Z",
+  "name": "serpent-h1",
+  "mode": "scalar",
+  "metric": "gzipBytes",
+  "direction": "lower",
+  "branch": "auto/serpent-h1",
+  "baseBranch": "research/embodied-living-physics",
+  "locks": {
+    "baselineSha256": "8fa0c6a737ab02a832ae50ac9731a3475f8939e5e296e60117d86122d04c9c29",
+    "checkLawSha256": "db2e39b6dcfb70de417928a092dc3914de7fa20c0cbe0b52a293a98b4635b8b7",
+    "run0LawSha256": "2c64f2eefcdfa8a03acb5861ce9453b2448ba2d37d12f885ffde6c06a87bd087",
+    "run0DualSha256": "5cfeaa9ca302a6887a15cd820d913cc160e69a37924642180ab1fe97e0489f79",
+    "run0Scale1x": 0.1939
+  },
+  "counts": {
+    "iterations": 15,
+    "kept": 12,
+    "discarded": 0,
+    "checksFailed": 3,
+    "crashed": 0
+  },
+  "run0": {
+    "run": 0,
+    "timestamp": "2026-12-10T14:17:28.920Z",
+    "status": "baseline",
+    "hypothesis": "Run 0 baseline",
+    "metricValue": 1796,
+    "tieValue": 1035,
+    "deltaFromBest": 0,
+    "deltaFromRun0": 0,
+    "gzipBytes": 1796,
+    "tokenCount": 1035,
+    "canonicalBytes": 3523,
+    "drawMsMedian": 0.1,
+    "scale1x": 0.1939,
+    "varianceRetention4xTo1x": 0.973,
+    "candidateSha256": "2c64f2eefcdfa8a03acb5861ce9453b2448ba2d37d12f885ffde6c06a87bd087"
+  },
+  "best": {
+    "run": 13,
+    "timestamp": "2026-12-10T14:36:20.253Z",
+    "status": "keep",
+    "hypothesis": "Eliminate global S/F via geometric |Q|<=0.024 fin identity, unify dorsal-ventral jade/gold gradient via max(N.y,0), and simplify seabed/caustics",
+    "keepOnTie": true,
+    "metricValue": 1072,
+    "tieValue": 701,
+    "deltaFromBest": -47,
+    "deltaFromRun0": -724,
+    "gzipBytes": 1072,
+    "tokenCount": 701,
+    "canonicalBytes": 2022,
+    "drawMsMedian": 0.1,
+    "scale1x": 0.2034,
+    "varianceRetention4xTo1x": 0.963,
+    "candidateSha256": "8e256e7cdf0870a75a04f39a244fc4732cba07bc5babf3d10ad00f4f7a7cd903"
+  },
+  "improvement": {
+    "absolute": -724,
+    "percent": -40.31
+  },
+  "stageTotalsMs": {
+    "stage1_complexity_and_locks": 604,
+    "stage2_grade1_physics": 6747,
+    "stage3_render_intact_vitality": 71530,
+    "stage4_render_control_collapse": 68270,
+    "stage5_selective_media_and_guard": 441264
+  },
+  "cumulativeBottleneck": {
+    "stage": "stage5_selective_media_and_guard",
+    "ms": 441264
+  },
+  "finalSha256": {
+    "law": "8e256e7cdf0870a75a04f39a244fc4732cba07bc5babf3d10ad00f4f7a7cd903",
+    "bestMp4": "68915f786026090f4316b7e09b6cb60347cfcac485c22fb29ac6b7e20dcf0cec"
+  }
+}

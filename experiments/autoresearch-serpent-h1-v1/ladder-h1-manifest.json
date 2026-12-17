@@ -1,0 +1,53 @@
+{
+  "schema": "blind-ballot-manifest-v1",
+  "round": "ladder-h1-autoresearch-serpent",
+  "sealedAt": "2026-12-10T14:42:04.674Z",
+  "leakCount": 0,
+  "pairs": [
+    {
+      "id": "H01",
+      "key": "vs_suminagashi",
+      "category": "one_kb_pareto",
+      "left": {
+        "label": "suminagashi_1065B",
+        "file": "h01_l_413745.mp4",
+        "sha256": "6208f9a4315246163896e838c10eb49d43990cd70d704e750a01c948aaf04eab"
+      },
+      "right": {
+        "label": "serpent_h1_1072B",
+        "file": "h01_r_2b55a0.mp4",
+        "sha256": "68915f786026090f4316b7e09b6cb60347cfcac485c22fb29ac6b7e20dcf0cec"
+      }
+    },
+    {
+      "id": "H02",
+      "key": "vs_vortica",
+      "category": "crown_defense",
+      "left": {
+        "label": "vortica_1781B",
+        "file": "h02_l_257544.mp4",
+        "sha256": "1f56f935d6906f000e0f29ce817e1a61b5aabd1b5e994eed8312e79b928a5307"
+      },
+      "right": {
+        "label": "serpent_h1_1072B",
+        "file": "h02_r_1b3a95.mp4",
+        "sha256": "68915f786026090f4316b7e09b6cb60347cfcac485c22fb29ac6b7e20dcf0cec"
+      }
+    },
+    {
+      "id": "H03",
+      "key": "compression_audit",
+      "category": "same_law_compression",
+      "left": {
+        "label": "serpent_h1_1072B",
+        "file": "h03_l_8d30fe.mp4",
+        "sha256": "68915f786026090f4316b7e09b6cb60347cfcac485c22fb29ac6b7e20dcf0cec"
+      },
+      "right": {
+        "label": "b3_serpent_run0_1796B",
+        "file": "h03_r_57d05d.mp4",
+        "sha256": "31683182b63c864904cb145e40dd4f11ee30d99caa556c33b68989ba6eb39de9"
+      }
+    }
+  ]
+}
