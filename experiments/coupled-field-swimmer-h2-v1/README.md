@@ -46,5 +46,17 @@ All five physical regimes execute the live candidate [`law.js`](law.js) across `
 - **Mandatory `record-video-guard` (`Run 0` `1,794 B` vs `Run 10 Best` `1,656 B`, `.auto/video-guard.json`):** **`2/2` (`0` flips) in favor of `1,656 B` Best** (`fwd`: `clear` for `1,656 B`; `rev`: `slight` for `1,656 B`) — both blind 60 fps video judges independently noted crisper sweeping concentric ripples and better-sculpted non-clipped caustics at `00:08` compared to Run 0, validating the post-`H03` locks end-to-end.
 - **Blind Causal `BODY_TO_FIELD=0` Swap-Pair (`Intact` vs `BODY_TO_FIELD=0`):** **`2/2 clear` (`0` flips)** favoring Intact (`pelagios-h2-best.mp4`).
 
+## Unsealed Blind Human Ballot (`ladder-h2-manifest.json`: `OK`, `sha256: f5910ea1...`)
+Archived in [`ladder-h2-ballot.json`](ladder-h2-ballot.json) and [`ladder-h2-manifest.json`](ladder-h2-manifest.json) (`scanBallotLeaks = 0`, cryptographically shuffled order & randomized sides):
+
+| Pair | Left | Right | Blind Vote | Margin | Outcome |
+|---|---|---|---|---|---|
+| **`H2_01`** | **`Pelagios` (`1,656 B`)** | `Caustica` (`1,795 B`) | Left | **`clear`** | **`Pelagios` dethrones undefeated wave-caustics champion `Caustica`** |
+| **`H2_02`** | `Genesis3D · mitosis` (`1,800 B`) | **`Pelagios` (`1,656 B`)** | Right | **`clear`** | **`Pelagios` dethrones `48³` volumetric 3D field champion `Genesis3D · mitosis`** |
+| **`H2_03`** | `G2-B3 Serpent Run 0` (`1,796 B`) | **`Pelagios` (`1,656 B`)** | Right | **`clear`** | **`Pelagios` dethrones pure 3D RFT swimmer champion `b3-serpent`** |
+| **`H2_04`** | **`Pelagios` (`1,656 B`, Run 10)** | `Pelagios Run 0` (`1,794 B`) | **`tie`** | **`tie`** | **Post-`H03` compression non-regression verified (`-138 B` / `-282` tokens, zero perceptual loss)** |
+
+**Verdict:** **`HUMAN_BLIND_VALIDATED_UNIFIED_OVERALL_CHAMPION_3_OF_3_CLEAR_AND_LOSSLESS_COMPRESSION_TIE`** — `Pelagios` (`1,656 B`) sweeps all three reigning champions (`Caustica`, `Genesis3D · mitosis`, and `G2-B3 Serpent Run 0`) **`3/3 clear`** while tying its own `1,794 B` Run 0 baseline blindly.
+
 ## Dual-Timescale Reference Sheet
 ![Pelagios dual-timescale sheet](pelagios-h2-best-dual.jpg)

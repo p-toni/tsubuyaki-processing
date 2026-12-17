@@ -1,0 +1,29 @@
+{
+  "submittedAt": "2026-12-17T19:20:50.096Z",
+  "votes": [
+    {
+      "id": "H2_01",
+      "choice": "left",
+      "margin": "clear",
+      "note": ""
+    },
+    {
+      "id": "H2_02",
+      "choice": "right",
+      "margin": "clear",
+      "note": ""
+    },
+    {
+      "id": "H2_03",
+      "choice": "right",
+      "margin": "clear",
+      "note": ""
+    },
+    {
+      "id": "H2_04",
+      "choice": "tie",
+      "margin": "tie",
+      "note": ""
+    }
+  ]
+}

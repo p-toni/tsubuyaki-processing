@@ -1,0 +1,71 @@
+{
+  "schema": "blind-ballot-manifest-v1",
+  "ballotId": "ladder-h2-pelagios",
+  "createdAt": "2026-12-17T19:16:24.254Z",
+  "pairs": [
+    {
+      "id": "H2_01",
+      "key": "pelagios_vs_caustica",
+      "left": {
+        "file": "ce72f98a60e9.mp4",
+        "label": "Pelagios Best (1,656 B, H2 Coupled 3D Wave-Swimmer)",
+        "source": "experiments/coupled-field-swimmer-h2-v1/pelagios-h2-best.mp4",
+        "sha256": "926cedb5bd28df6a15acb6f0b59bc20bf4fea7153bdc5b92d29f652fb8606ac8"
+      },
+      "right": {
+        "file": "3d492ffabada.mp4",
+        "label": "Caustica (1,795 B, 2D Pilot-Wave Caustics Champion)",
+        "source": "experiments/wave-caustics-webgl-v1/caustica.mp4",
+        "sha256": "78dffe9c20cb2a2ee1f8d2178e4b85e53db92fae896e6a2946e1d9e82c57a0c1"
+      }
+    },
+    {
+      "id": "H2_02",
+      "key": "pelagios_vs_genesis3d_mitosis",
+      "left": {
+        "file": "ec14980a7768.mp4",
+        "label": "Genesis3D mitosis (1,800 B, 48^3 Volumetric Field Champion)",
+        "source": "experiments/genesis-3d-f1-v1/mitosis.mp4",
+        "sha256": "6c9e30a11a84fbc25ba01413dce2024f8bbffe9bf506034da8719bb0b1cf2fb9"
+      },
+      "right": {
+        "file": "4f835e86a551.mp4",
+        "label": "Pelagios Best (1,656 B, H2 Coupled 3D Wave-Swimmer)",
+        "source": "experiments/coupled-field-swimmer-h2-v1/pelagios-h2-best.mp4",
+        "sha256": "926cedb5bd28df6a15acb6f0b59bc20bf4fea7153bdc5b92d29f652fb8606ac8"
+      }
+    },
+    {
+      "id": "H2_03",
+      "key": "pelagios_vs_b3serpent",
+      "left": {
+        "file": "56fa74ea3d05.mp4",
+        "label": "G2-B3 Serpent Run 0 (1,796 B, 3D RFT Swimmer Champion)",
+        "source": "experiments/modeb-unseen-g2-v1/b3-serpent/b3-serpent.mp4",
+        "sha256": "31683182b63c864904cb145e40dd4f11ee30d99caa556c33b68989ba6eb39de9"
+      },
+      "right": {
+        "file": "21644988d45e.mp4",
+        "label": "Pelagios Best (1,656 B, H2 Coupled 3D Wave-Swimmer)",
+        "source": "experiments/coupled-field-swimmer-h2-v1/pelagios-h2-best.mp4",
+        "sha256": "926cedb5bd28df6a15acb6f0b59bc20bf4fea7153bdc5b92d29f652fb8606ac8"
+      }
+    },
+    {
+      "id": "H2_04",
+      "key": "pelagios_vs_run0",
+      "left": {
+        "file": "e10aa853be99.mp4",
+        "label": "Pelagios Best (1,656 B, H2 Run 10)",
+        "source": "experiments/coupled-field-swimmer-h2-v1/pelagios-h2-best.mp4",
+        "sha256": "926cedb5bd28df6a15acb6f0b59bc20bf4fea7153bdc5b92d29f652fb8606ac8"
+      },
+      "right": {
+        "file": "7ff2f0ddac33.mp4",
+        "label": "Pelagios Run 0 (1,794 B, H2 Baseline)",
+        "source": "experiments/coupled-field-swimmer-h2-v1/pelagios-h2-run0.mp4",
+        "sha256": "3d55d70cf4b8bad4efefe70de6755a0f2238a62f8019744ee308dcebafcf74f6"
+      }
+    }
+  ]
+}
