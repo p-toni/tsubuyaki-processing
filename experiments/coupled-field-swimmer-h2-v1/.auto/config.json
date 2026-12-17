@@ -1,0 +1,50 @@
+{
+  "schema": "autoresearch-config-v2",
+  "name": "pelagios-h2",
+  "createdAt": "2026-12-17T18:55:31.105Z",
+  "expDir": "/Users/ptoni/.gemini/antigravity/scratch/tsubuyaki-processing/experiments/coupled-field-swimmer-h2-v1",
+  "gitEnabled": true,
+  "baseBranch": "research/embodied-living-physics",
+  "branch": "auto/pelagios-h2",
+  "mode": "scalar",
+  "metric": "gzipBytes",
+  "direction": "lower",
+  "tieBreaker": "tokenCount",
+  "tieDirection": "lower",
+  "mutableFiles": [
+    "law.js"
+  ],
+  "baselinePath": "v1.js",
+  "checkLawPath": "check-law.mjs",
+  "controlVar": "IMPULSE",
+  "controlPreamble": "",
+  "claudeCausalKillGate": false,
+  "visualGuard": {
+    "enabled": true,
+    "minScale1xRetention": 0.75,
+    "minVarianceRetention4xTo1x": 0.92,
+    "maxHighlightClipDelta": 0.02,
+    "minHighlightClipCeiling": 0.03,
+    "maxMeanLumaIncrease": 0.07,
+    "maxP95LumaIncrease": 0.1,
+    "useFixedRun0SwapPair": true,
+    "requireVideoGuard": true,
+    "claudeEveryNKeeps": 4,
+    "claudeMinPctDelta": 5
+  },
+  "archive": null,
+  "locks": {
+    "baselineSha256": "ce13346d9e02692feea196a7764f720540369c10dc2eee9eb0f6a19980122297",
+    "checkLawSha256": "067aca1ee437ddd1336da04877567e66fb80f024cb2d86a2d0e073036c118094",
+    "run0LawSha256": "92a9d42362eb3e76964065c2702a3de73cce8fce5065b46dee3752db5a57bb43",
+    "run0PhysicsSha256": "7327c6037567ecc26a49ebde097b75373b1d8c5f663c1d75a0373c3c0ba36bba",
+    "run0DualSha256": "a45007da2332d52670fc3fc586cec8f19e196971a2639f6616f4e9b59e9eed60",
+    "run0Scale1x": 0.0934,
+    "run0Optical": {
+      "meanLuma": 0.1154,
+      "lumaStd": 0.0928,
+      "p95Luma": 0.2431,
+      "highlightClipFrac": 0.0013
+    }
+  }
+}

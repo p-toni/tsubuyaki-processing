@@ -1,0 +1,17 @@
+{
+  "pass": true,
+  "visualRegression": false,
+  "run0Wins": 0,
+  "candWins": 0,
+  "flips": 0,
+  "fwd": {
+    "winner": "error",
+    "margin": "error",
+    "reason": "Claude Code can't use your Claude subscription, usually because a payment is past due · Pay or renew at https://claude.ai/settings/billing (if you just paid, try again shortly), or use an Anthropic AP"
+  },
+  "rev": {
+    "winner": "error",
+    "margin": "error",
+    "reason": "Claude Code can't use your Claude subscription, usually because a payment is past due · Pay or renew at https://claude.ai/settings/billing (if you just paid, try again shortly), or use an Anthropic AP"
+  }
+}

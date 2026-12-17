@@ -1,0 +1,26 @@
+{
+  "schema": "autoresearch-video-guard-v1",
+  "recordedAt": "2026-12-17T19:11:45.712Z",
+  "judge": "gemini-native-mp4",
+  "run0Mp4Sha256": "3d55d70cf4b8bad4efefe70de6755a0f2238a62f8019744ee308dcebafcf74f6",
+  "bestMp4Sha256": "926cedb5bd28df6a15acb6f0b59bc20bf4fea7153bdc5b92d29f652fb8606ac8",
+  "bestLawSha256": "8af7e9b5836f695ca1d81e4bc5e43550aa48e64525f2d5ae633dc53b5441e841",
+  "verdict": {
+    "pass": true,
+    "visualRegression": false,
+    "run0Wins": 0,
+    "candWins": 2,
+    "flips": 0,
+    "fwd": {
+      "winner": "B",
+      "margin": "clear",
+      "reason": "Both videos share the same articulated eel motion and cast shadow, but B delivers noticeably crisper, finer sweeping water ripples and structured optical caustics across the entire sequence. In contrast, A water surface looks softer and hazier, with highlight blowout into a flat white blob under the tail around 00:08 and a blurry glare washing over the eel head around 00:06."
+    },
+    "rev": {
+      "winner": "A",
+      "margin": "slight",
+      "reason": "Both share identical 3D eel motion, dorsal fin craft, and cast shadow depth, but A delivers noticeably crisper sweeping concentric ripples and better-sculpted, non-clipped caustics across most of the sequence (especially at 00:01, 00:08, 00:09, and 00:11), whereas B softens away ripple/caustic detail and blows out the 00:08 caustic into a clipped white disc."
+    }
+  },
+  "rolledBack": false
+}

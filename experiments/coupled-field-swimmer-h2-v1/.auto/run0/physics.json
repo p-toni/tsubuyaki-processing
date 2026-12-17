@@ -1,0 +1,180 @@
+{
+  "pass": true,
+  "checks": {
+    "switchesPresent": true,
+    "sufficientNodesAndLength": true,
+    "zeroNaN": true,
+    "inextensibleIntact": true,
+    "inextensibleIso": true,
+    "aboveFloorAndInsideBasin": true,
+    "genuine3DPitchUndulation": true,
+    "substantialSwimmingPath": true,
+    "liveWavePdeExcited": true,
+    "bodyToFieldZeroFlatField": true,
+    "fieldToBodyReciprocity": true,
+    "anisoZeroNewton3rdLaw": true,
+    "impulseZeroFrozenBodyAndField": true,
+    "run0YSpanRetained": true,
+    "run0PathRetained": true,
+    "run0FeedbackRetained": true
+  },
+  "feedback": {
+    "fieldFeedbackDisp_px": 13.6398,
+    "fieldFeedbackPitchDelta": 0.19017
+  },
+  "intact": {
+    "flags": {
+      "IMPULSE": 1,
+      "ANISO": 1,
+      "BODY_TO_FIELD": 1,
+      "FIELD_TO_BODY": 1
+    },
+    "N": 18,
+    "frames": 720,
+    "nanCount": 0,
+    "bodyLen": 2.125,
+    "fragChars": 1752,
+    "waveTexDim": [
+      64,
+      64
+    ],
+    "pxPerUnit": 115.69,
+    "netDisp3D_px": 208.735595,
+    "totalPath_px": 635.9599,
+    "maxNodeMotion_px": 320.760924,
+    "maxLenErr": 0.04151,
+    "yRange": [
+      0.3943,
+      0.7763
+    ],
+    "ySpan": 0.382,
+    "maxR": 1.8822,
+    "maxWaveAmp": 1.00787,
+    "lateWaveRms": 0.10509,
+    "finalT": null
+  },
+  "noBodyToField": {
+    "flags": {
+      "IMPULSE": 1,
+      "ANISO": 1,
+      "BODY_TO_FIELD": 0,
+      "FIELD_TO_BODY": 1
+    },
+    "N": 18,
+    "frames": 720,
+    "nanCount": 0,
+    "bodyLen": 2.125,
+    "fragChars": 1752,
+    "waveTexDim": [
+      64,
+      64
+    ],
+    "pxPerUnit": 115.69,
+    "netDisp3D_px": 202.71258,
+    "totalPath_px": 629.7282,
+    "maxNodeMotion_px": 321.038479,
+    "maxLenErr": 0.03687,
+    "yRange": [
+      0.4822,
+      0.6658
+    ],
+    "ySpan": 0.1836,
+    "maxR": 1.8644,
+    "maxWaveAmp": 0,
+    "lateWaveRms": 0,
+    "finalT": null
+  },
+  "noFieldToBody": {
+    "flags": {
+      "IMPULSE": 1,
+      "ANISO": 1,
+      "BODY_TO_FIELD": 1,
+      "FIELD_TO_BODY": 0
+    },
+    "N": 18,
+    "frames": 720,
+    "nanCount": 0,
+    "bodyLen": 2.125,
+    "fragChars": 1752,
+    "waveTexDim": [
+      64,
+      64
+    ],
+    "pxPerUnit": 115.69,
+    "netDisp3D_px": 202.71258,
+    "totalPath_px": 629.7282,
+    "maxNodeMotion_px": 321.038479,
+    "maxLenErr": 0.03687,
+    "yRange": [
+      0.4822,
+      0.6658
+    ],
+    "ySpan": 0.1836,
+    "maxR": 1.8644,
+    "maxWaveAmp": 1.00787,
+    "lateWaveRms": 0.10114,
+    "finalT": null
+  },
+  "isotropicAniso0": {
+    "flags": {
+      "IMPULSE": 1,
+      "ANISO": 0,
+      "BODY_TO_FIELD": 1,
+      "FIELD_TO_BODY": 0
+    },
+    "N": 18,
+    "frames": 720,
+    "nanCount": 0,
+    "bodyLen": 2.125,
+    "fragChars": 1752,
+    "waveTexDim": [
+      64,
+      64
+    ],
+    "pxPerUnit": 115.69,
+    "netDisp3D_px": 0,
+    "totalPath_px": 0,
+    "maxNodeMotion_px": 227.27276,
+    "maxLenErr": 0.03725,
+    "yRange": [
+      0.4109,
+      0.7339
+    ],
+    "ySpan": 0.323,
+    "maxR": 1.5299,
+    "maxWaveAmp": 1.00787,
+    "lateWaveRms": 0.24015,
+    "finalT": null
+  },
+  "frozenImpulse0": {
+    "flags": {
+      "IMPULSE": 0,
+      "ANISO": 1,
+      "BODY_TO_FIELD": 1,
+      "FIELD_TO_BODY": 1
+    },
+    "N": 18,
+    "frames": 720,
+    "nanCount": 0,
+    "bodyLen": 2.125,
+    "fragChars": 1752,
+    "waveTexDim": [
+      64,
+      64
+    ],
+    "pxPerUnit": 115.69,
+    "netDisp3D_px": 0,
+    "totalPath_px": 0,
+    "maxNodeMotion_px": 0,
+    "maxLenErr": 0,
+    "yRange": [
+      0.58,
+      0.58
+    ],
+    "ySpan": 0,
+    "maxR": 1.2302,
+    "maxWaveAmp": 0,
+    "lateWaveRms": 0,
+    "finalT": null
+  }
+}
